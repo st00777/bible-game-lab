@@ -1,0 +1,75 @@
+{
+  "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
+  "versions": [
+    {
+      "id": "2026-12-19-phase2-yunqi",
+      "title": "曠野行記・雲起之時",
+      "stage": "第二階段",
+      "date": "2026-12-19",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "以第一階段 D「交織旅程」深化。書桌即時 3D 與曲面翻頁，進場後是分層插畫；三種入書節奏；聲音；旅人別針、手記、留頁。民數記 6、9、10 章，另有第 13 章試作。",
+      "links": [
+        { "label": "開始試玩", "href": "v/2026-12-19-phase2-yunqi/app/", "primary": true },
+        { "label": "民 9・完整入書", "href": "v/2026-12-19-phase2-yunqi/app/?chapter=9&pace=full" },
+        { "label": "民 9・快速翻頁", "href": "v/2026-12-19-phase2-yunqi/app/?chapter=9&pace=fast" },
+        { "label": "民 9・直接閱讀", "href": "v/2026-12-19-phase2-yunqi/app/?chapter=9&pace=read" },
+        { "label": "這部裝置的翻頁測試", "href": "v/2026-12-19-phase2-yunqi/app/probe.html" }
+      ],
+      "notes": "v/2026-12-19-phase2-yunqi/試玩與驗證.md",
+      "deploy": "v/2026-12-19-phase2-yunqi.DEPLOY.md"
+    },
+    {
+      "id": "2026-12-18-phase1-abcd",
+      "title": "曠野行記・第一階段 A 版：水粉畫冊",
+      "stage": "第一階段",
+      "date": "2026-12-18",
+      "author": "叩叩（Codex）",
+      "latest": false,
+      "summary": "定格水粉與近景。",
+      "links": [{ "label": "開始試玩 A", "href": "v/2026-12-18-phase1-abcd/app/?v=A", "primary": true }],
+      "notes": "v/2026-12-18-phase1-abcd/試玩與驗證.md",
+      "deploy": "v/2026-12-18-phase1-abcd.DEPLOY.md"
+    },
+    {
+      "id": "2026-12-18-phase1-abcd#B",
+      "title": "曠野行記・第一階段 B 版：分層繪本",
+      "stage": "第一階段",
+      "date": "2026-12-18",
+      "author": "叩叩（Codex）",
+      "latest": false,
+      "summary": "可打斷的遠景、光線、旅人、帳棚及雲彩分層。",
+      "links": [{ "label": "開始試玩 B", "href": "v/2026-12-18-phase1-abcd/app/?v=B", "primary": true }],
+      "notes": "v/2026-12-18-phase1-abcd/試玩與驗證.md",
+      "deploy": "v/2026-12-18-phase1-abcd.DEPLOY.md"
+    },
+    {
+      "id": "2026-12-18-phase1-abcd#C",
+      "title": "曠野行記・第一階段 C 版：立體書桌",
+      "stage": "第一階段",
+      "date": "2026-12-18",
+      "author": "叩叩（Codex）",
+      "latest": false,
+      "summary": "即時三維書桌；可另選 Godot 渲染（約多下載 53 MB）。",
+      "links": [{ "label": "開始試玩 C", "href": "v/2026-12-18-phase1-abcd/app/?v=C", "primary": true }],
+      "notes": "v/2026-12-18-phase1-abcd/試玩與驗證.md",
+      "deploy": "v/2026-12-18-phase1-abcd.DEPLOY.md"
+    },
+    {
+      "id": "2026-12-18-phase1-abcd#D",
+      "title": "曠野行記・第一階段 D 版：交織旅程",
+      "stage": "第一階段",
+      "date": "2026-12-18",
+      "author": "叩叩（Codex）",
+      "latest": false,
+      "summary": "從書桌翻入分層章畫，收尾再回到桌邊。第二階段即由此深化。",
+      "links": [{ "label": "開始試玩 D", "href": "v/2026-12-18-phase1-abcd/app/?v=D", "primary": true }],
+      "notes": "v/2026-12-18-phase1-abcd/試玩與驗證.md",
+      "deploy": "v/2026-12-18-phase1-abcd.DEPLOY.md"
+    }
+  ],
+  "reserved": [
+    { "title": "精修版", "summary": "預留位置：第二階段之後的精修作品。" },
+    { "title": "後續研究版", "summary": "預留位置：新的研究候選或比較版本。" }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "device": "Chrome touch emulation · 390x844 DPR 2 · not a physical phone",
+  "network": "10 Mbps down, 5 Mbps up, 80 ms latency",
+  "open": [
+    {
+      "cache": "cold",
+      "homeImageMs": 1577,
+      "verseAfterTapMs": 59,
+      "deskAfterTapMs": 1002,
+      "bytes": 2441549
+    },
+    {
+      "cache": "repeat",
+      "homeImageMs": 1574,
+      "verseAfterTapMs": 46,
+      "deskAfterTapMs": 977,
+      "bytes": 2441549
+    },
+    {
+      "cache": "repeat",
+      "homeImageMs": 1577,
+      "verseAfterTapMs": 42,
+      "deskAfterTapMs": 980,
+      "bytes": 2441549
+    }
+  ],
+  "errors": [],
+  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M2, Unspecified Version)",
+  "drag": [
+    "729",
+    "322"
+  ],
+  "frames": {
+    "samples": 41,
+    "p50ms": 16.7,
+    "p95ms": 18.6
+  },
+  "pass": true
+}

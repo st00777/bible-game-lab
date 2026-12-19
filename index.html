@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>靈修冒險・產品實驗站</title>
+<style>
+  :root { --bg:#f6f1e7; --ink:#2b2620; --muted:#6f6556; --line:#e3d9c6; --card:#fffdf8; --gold:#b07a2e; --gold-ink:#fff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system, "PingFang TC", "Noto Sans TC", sans-serif; padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
+  main { max-width:760px; margin:0 auto; padding:28px 18px 48px; }
+  h1 { font-size:1.5rem; margin:0 0 4px; letter-spacing:.02em; }
+  .lead { color:var(--muted); margin:0 0 20px; font-size:.95rem; }
+  .warn { background:#fff6e5; border:1px solid #ecd6a8; border-radius:10px; padding:10px 14px; font-size:.9rem; margin-bottom:24px; }
+  h2 { font-size:1rem; color:var(--muted); margin:28px 0 10px; font-weight:600; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:12px; }
+  .card.latest { border-color:var(--gold); box-shadow:0 0 0 1px var(--gold) inset; }
+  .card.reserved { background:transparent; border-style:dashed; color:var(--muted); }
+  .meta { font-size:.8rem; color:var(--muted); display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .badge { background:var(--gold); color:var(--gold-ink); border-radius:99px; padding:1px 9px; font-weight:600; }
+  .card h3 { margin:4px 0 6px; font-size:1.1rem; }
+  .card p { margin:0 0 12px; font-size:.95rem; }
+  .links { display:flex; flex-wrap:wrap; gap:8px; }
+  .links a { display:inline-block; padding:9px 14px; border-radius:10px; border:1px solid var(--line); color:var(--ink); text-decoration:none; font-size:.9rem; min-height:40px; }
+  .links a.primary { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .sub { font-size:.8rem; margin-top:10px; }
+  .sub a { color:var(--muted); }
+  footer { color:var(--muted); font-size:.8rem; margin-top:32px; }
+  footer a { color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>靈修冒險・產品實驗站</h1>
+  <p class="lead">研究用試玩作品。與《靈修冒險》正式站、測試站完全分開，不登入、不連任何資料庫。</p>
+  <div class="warn">進度與收藏只存在這支手機的這個瀏覽器裡，不會同步。第一階段 A–D 是同一份作品的四種媒材，<b>共用同一份進度</b>（原作設計）；第二階段另存一份，互不影響。請只寫虛構內容。</div>
+  <div id="list"><p class="lead">載入版本清單中…</p></div>
+  <footer>
+    <a href="https://github.com/st00777/bible-game-lab">GitHub 儲存庫</a>（程式碼、驗證紀錄、版本差異）・<a href="latest/">直接開最新版</a>
+  </footer>
+</main>
+<script>
+const REPO = 'https://github.com/st00777/bible-game-lab/blob/main/';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+fetch('versions.json', { cache: 'no-cache' }).then(r => r.json()).then(data => {
+  const groups = {};
+  for (const v of data.versions) (groups[v.stage] ||= []).push(v);
+  let html = '';
+  for (const [stage, list] of Object.entries(groups)) {
+    html += '<h2>' + esc(stage) + '</h2>';
+    for (const v of list) {
+      html += '<section class="card' + (v.latest ? ' latest' : '') + '">'
+        + '<div class="meta">' + (v.latest ? '<span class="badge">目前最新</span>' : '') + '<span>' + esc(v.date) + '</span><span>' + esc(v.author) + '</span></div>'
+        + '<h3>' + esc(v.title) + '</h3><p>' + esc(v.summary) + '</p>'
+        + '<div class="links">' + v.links.map(l => '<a class="' + (l.primary ? 'primary' : '') + '" href="' + esc(l.href) + '">' + esc(l.label) + '</a>').join('') + '</div>'
+        + '<div class="sub"><a href="' + REPO + esc(v.notes) + '">作者的試玩與驗證說明</a>・<a href="' + REPO + esc(v.deploy) + '">部署差異紀錄</a></div>'
+        + '</section>';
+    }
+  }
+  html += '<h2>預留</h2>' + data.reserved.map(r => '<section class="card reserved"><h3>' + esc(r.title) + '</h3><p>' + esc(r.summary) + '</p></section>').join('');
+  document.getElementById('list').innerHTML = html;
+}).catch(() => {
+  document.getElementById('list').innerHTML = '<p class="lead">版本清單載入失敗，請重新整理。</p>';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-18T11:57:25.519Z",
+  "chrome": "159.0.8154.108",
+  "cases": [
+    "A6",
+    "A9",
+    "A10",
+    "B6",
+    "B9",
+    "B10",
+    "C6",
+    "C9",
+    "C10",
+    "D6",
+    "D9",
+    "D10"
+  ],
+  "network": [],
+  "errors": [],
+  "overflows": [],
+  "seconds": {
+    "C6": 0.221,
+    "C9": 0.162,
+    "C10": 0.22,
+    "D6": 0.159,
+    "D9": 0.147,
+    "D10": 0.213
+  },
+  "rubric": [
+    "Read-only root, QR page & blocked POST",
+    "LAN address from host",
+    "Draft retained through mode switch, equips and recalls, three completions, revision of choice, journal recovery",
+    "5 viewport sizes, normal and large text, P1 alternate question and closure",
+    "Twenty reversals per desk renderer including Godot, chapter IX",
+    "Standalone file with network disabled, live and precomputed turn",
+    "Quota error leaves text editable",
+    "Engine load failure labelled, fallback can finish"
+  ],
+  "pass": true
+}
