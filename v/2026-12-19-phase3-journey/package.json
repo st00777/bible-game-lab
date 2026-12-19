@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"verify:scripture":"node tools/scripture.cjs","test":"node --test tools/*.test.cjs"}}

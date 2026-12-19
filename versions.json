@@ -2,12 +2,50 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-19-phase3-journey",
+      "title": "曠野行記・水與曠野",
+      "stage": "第三階段 · 完整靈修體驗整合",
+      "date": "2026-12-19",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "從今天的教會進度啟程，讀整章、走入畫裡、寫一句默想，再把這一頁帶走。十幅民數記插畫，另可讀全部 315 章。帳號、AI 回覆、曠野呼聲均為本機模擬，請用虛構內容。",
+      "links": [
+        {
+          "label": "開始試玩",
+          "href": "v/2026-12-19-phase3-journey/app/",
+          "primary": true
+        },
+        {
+          "label": "民 20 · 磐石旁的水",
+          "href": "v/2026-12-19-phase3-journey/app/?chapter=20&pace=fast"
+        },
+        {
+          "label": "民 26 · 名單與土地",
+          "href": "v/2026-12-19-phase3-journey/app/?chapter=26&pace=read"
+        },
+        {
+          "label": "民 18 · 合併日上篇",
+          "href": "v/2026-12-19-phase3-journey/app/?chapter=18&pace=full"
+        },
+        {
+          "label": "民 19 · 合併日下篇",
+          "href": "v/2026-12-19-phase3-journey/app/?chapter=19&pace=fast"
+        },
+        {
+          "label": "CC 逐項驗收",
+          "href": "https://github.com/st00777/bible-game-lab/blob/main/v/2026-12-19-phase3-journey/驗收對照.md"
+        }
+      ],
+      "notes": "v/2026-12-19-phase3-journey/試玩與驗證.md",
+      "deploy": "v/2026-12-19-phase3-journey.DEPLOY.md"
+    },
+    {
       "id": "2026-12-19-phase2-yunqi-r2",
       "title": "曠野行記・雲起之時",
       "stage": "第二階段精修",
       "date": "2026-12-19",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "跟著紅圍巾旅人，從祭司的祝福走到雲起出發。試著留一句祝福、在第九章選一處風景，或隨隊走三天。四章都能單獨讀。",
       "links": [
         {
