@@ -25,6 +25,7 @@ latest/index.html          轉址到目前最新版
 v/<日期>-<代號>/           一個版本一個資料夾，作者交付的原樣
 v/<日期>-<代號>.DEPLOY.md  這個版本和作者原檔的差異、線上限制
 v/<日期>-<代號>.files.sha256  上線時的逐檔指紋
+docs/phase3/               第三階段文件（原有產品基準與整合規格等）
 ```
 
 ## 版本管理規則
@@ -77,6 +78,7 @@ git push origin main
 ## 給審查者（小居）
 
 - 上線驗證紀錄：`VERIFY-2026-12-19.md`（自動化／瀏覽器模擬／真機分開寫）。
+- 第三階段原有產品基準與整合規格：[`docs/phase3/legacy-baseline.md`](docs/phase3/legacy-baseline.md)（CC 2026-12-19；盤點與規格，不是決策）。
 
 - 作品作者的說明：各版資料夾內的 `試玩與驗證.md`，原始數據在 `checks/`。
 - 部署時的改動：`v/*.DEPLOY.md`。
