@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>閱讀風格比較台（實驗・CC 2026-12-20）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="reading.css">
+</head>
+<body>
+<header class="lab-head">
+  <h1>閱讀風格比較台</h1>
+  <p class="lab-sub">實驗樣品・不是正式站・不連任何雲端。設定只存在這個瀏覽器（前綴 <code>cc.readinglab.20261220:</code>）。</p>
+  <p class="lab-sub"><b>新版內容＝內容生產標準 3.0 草案的樣品，畫面上是獨立主編審查「之前」的稿。</b>主編結果：代表章 3 過 4 不過、民 21–27 七章都未直接放行；修改建議見 GitHub <code>docs/phase3/samples/editor-review.md</code> 與 <code>docs/phase3/pilot/editor-review.md</code>。不是正式內容。</p>
+</header>
+
+<section class="panel" id="controls" aria-label="閱讀設定">
+  <div class="group" role="group" aria-labelledby="g-font">
+    <div class="g-title" id="g-font">① 字型風格</div>
+    <div class="seg" id="seg-font"></div>
+  </div>
+  <div class="group" role="group" aria-labelledby="g-size">
+    <div class="g-title" id="g-size">② 字級（和字型互相獨立）</div>
+    <div class="seg" id="seg-size"></div>
+  </div>
+  <div class="group row">
+    <button type="button" class="tog" id="btn-elder" aria-pressed="false">👓 長輩視角（特大字＋高對比）</button>
+    <button type="button" class="tog" id="btn-old" aria-pressed="false">🕰 對照：正式版現行樣式</button>
+  </div>
+  <div class="group" id="old-size-wrap" hidden>
+    <div class="g-title">正式版字級（現行 fs-sm／md／lg）</div>
+    <div class="seg" id="seg-oldsize"></div>
+  </div>
+  <div class="group row">
+    <label class="sel">章節
+      <select id="sel-chapter"></select>
+    </label>
+    <label class="sel" id="wrap-view">內容版本
+      <select id="sel-view">
+        <option value="old">舊版</option>
+        <option value="new">新版</option>
+        <option value="both">並排</option>
+      </select>
+    </label>
+  </div>
+  <div class="group row">
+    <label class="chk"><input type="checkbox" id="chk-offline"> 模擬弱網／離線：不下載網路字型，只用系統字</label>
+  </div>
+</section>
+
+<section class="panel fontbox" aria-live="polite">
+  <div class="g-title">字型載入實況</div>
+  <div id="font-status">尚未載入。</div>
+</section>
+
+<main id="stage" class="stage"></main>
+
+<section class="panel" id="howto">
+  <details>
+    <summary>這頁怎麼看</summary>
+    <ol>
+      <li>上方兩組選擇<b>互相獨立</b>：「字型風格」決定標題、經文、導讀、題目各用哪種字；「字級」只決定大小。</li>
+      <li>內容是正式專案 content.js 的真實章節（舊版原文，未改動）。每個區塊右上角標示字數。點選項會看到對應回應，也可點上方 A–D 切換。</li>
+      <li>「對照：正式版現行樣式」會用正式版目前的字型（Noto Sans／Serif TC）、字級（14／16／19px）、色彩與小字模擬，便於並排感受差異。</li>
+      <li>「長輩視角」一鍵切到特大字、較高對比、較鬆行距。再按一次回復原設定。</li>
+      <li>勾選「模擬弱網」可看到只用系統字時的樣子（真實弱網會先出現系統字，字型到了才換字）。</li>
+      <li>若某章有新版（<code>data/new-reps.json</code>、<code>data/new-pilot.json</code>），可切換舊版／新版／並排；新增的欄位會原樣列在「其他欄位」。</li>
+      <li>請用手機、並請長輩試讀：用「哪個讀起來不累」而不是「哪個好看」來選。這頁<b>沒有</b>在 LINE 內建瀏覽器實測過。</li>
+    </ol>
+  </details>
+  <details>
+    <summary>各風格的設計理由與對照表</summary>
+    <div id="style-table"></div>
+  </details>
+</section>
+
+<script src="reading.js"></script>
+</body>
+</html>

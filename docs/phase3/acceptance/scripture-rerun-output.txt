@@ -1,0 +1,27 @@
+exit=0
+{
+  count: 315,
+  spots: 23,
+  quotations: 3,
+  legacyMismatch: 102,
+  projections: 73,
+  fail: 0
+} [] [
+  [ 'ACT10', 'verse' ],
+  [ 'ACT10', 'bonus' ],
+  [ 'ACT11', 'base' ],
+  [ 'ACT11', 'bonus' ],
+  [ 'ACT12', 'verse' ],
+  [ 'ACT12', 'base' ],
+  [ 'ACT12', 'bonus' ],
+  [ 'ACT13', 'base' ],
+  [ 'ACT13', 'bonus' ],
+  [ 'ACT14', 'base' ],
+  [ 'ACT16', 'verse' ],
+  [ 'ACT16', 'base' ]
+]
+VERSES-SAME
+DIFFS-SAME
+     316
+
+[exited with code 0]

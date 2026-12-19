@@ -1,0 +1,4141 @@
+{
+ "_說明": "自動結果只用來篩選待人工審查的章節，不代表內容品質或神學正確。字數＝去空白後字元數（含標點）。",
+ "generatedFor": {
+  "chapters": 315,
+  "source": "content.js（唯讀）",
+  "scriptDate": "2026-12-19"
+ },
+ "口徑600": "依 .claude/skills/bible-content-generator/SKILL.md 第 56 行：intro＋focus＋scene＋q＋四選項＋一則回應＋reflection；seen600_avg 用四則回應平均、seen600_max 用最長那則；互動題章改算 interact 的 prompt＋題項＋hint＋一則 doneText。收合區 outline／hard 不計。",
+ "seen600": {
+  "avg": {
+   "n": 315,
+   "min": 425,
+   "p25": 595,
+   "median": 786,
+   "mean": 770.4,
+   "p75": 919,
+   "p90": 1022,
+   "max": 1269
+  },
+  "max": {
+   "n": 315,
+   "min": 437,
+   "p25": 603.5,
+   "median": 797,
+   "mean": 784.8,
+   "p75": 939.5,
+   "p90": 1044.6,
+   "max": 1282
+  },
+  "over600_avg": 232,
+  "over700_avg": 189,
+  "over800_avg": 145,
+  "over600_max": 236,
+  "over800_max": 155,
+  "over600_list": [
+   "PHM1:1269",
+   "GEN22:1235",
+   "TIT2:1222",
+   "TIM2_4:1209",
+   "GEN38:1145",
+   "EXO14:1131",
+   "EXO40:1126",
+   "EXO15:1124",
+   "EXO20:1116",
+   "EXO21:1115",
+   "GEN46:1105",
+   "LEV7:1103",
+   "GEN50:1097",
+   "EXO1:1097",
+   "HEB7:1093",
+   "EXO36:1088",
+   "TIM1_5:1064",
+   "GEN39:1063",
+   "TH2_3:1059",
+   "EXO4:1059",
+   "EXO22:1058",
+   "GEN41:1056",
+   "PHP1:1051",
+   "GEN49:1047",
+   "JAS5:1042",
+   "PE2_2:1040",
+   "GEN30:1040",
+   "EXO17:1032",
+   "EXO7:1031",
+   "GEN35:1030",
+   "GEN47:1029",
+   "EXO12:1024",
+   "GEN45:1019",
+   "EXO19:1017",
+   "LEV27:1016",
+   "GEN43:1015",
+   "PE1_2:1014",
+   "GEN25:1011",
+   "PHP2:1006",
+   "EXO32:1002",
+   "GEN32:1001",
+   "PE2_3:997",
+   "EXO24:992",
+   "NUM7:991",
+   "EXO5:990",
+   "GEN33:989",
+   "LEV13:981",
+   "LEV16:980",
+   "GEN27:979",
+   "EPH3:976",
+   "HEB6:973",
+   "GEN21:973",
+   "EXO8:972",
+   "NUM3:971",
+   "TH1_5:970",
+   "GEN34:967",
+   "LEV24:965",
+   "EXO3:961",
+   "GEN42:958",
+   "PE2_1:950",
+   "LEV10:949",
+   "HEB8:948",
+   "GEN40:946",
+   "EXO6:944",
+   "PE1_3:943",
+   "GEN26:943",
+   "PE1_4:942",
+   "GEN29:941",
+   "EPH6:940",
+   "GEN28:939",
+   "LEV26:938",
+   "JUD1:935",
+   "GEN36:931",
+   "GEN37:931",
+   "LEV22:931",
+   "TH1_4:929",
+   "EXO11:928",
+   "LEV11:921",
+   "GEN31:919",
+   "NUM19:919",
+   "EPH4:918",
+   "EXO2:915",
+   "EXO10:914",
+   "EXO35:914",
+   "LEV14:913",
+   "EXO34:909",
+   "GAL5:907",
+   "GEN44:907",
+   "EXO33:905",
+   "EXO25:903",
+   "PE1_5:902",
+   "PE1_1:899",
+   "NUM16:899",
+   "EXO18:896",
+   "NUM18:895",
+   "LEV15:887",
+   "HEB10:886",
+   "EXO23:886",
+   "EXO9:884",
+   "LEV19:882",
+   "NUM11:880",
+   "LEV18:876",
+   "GEN23:875",
+   "LEV4:875",
+   "LEV3:874",
+   "JN1_3:872",
+   "NUM6:872",
+   "NUM4:870",
+   "GEN24:867",
+   "EXO28:862",
+   "EXO31:860",
+   "NUM1:860",
+   "JN1_5:852",
+   "GEN19:851",
+   "JN3_1:850",
+   "HEB13:849",
+   "LEV25:848",
+   "NUM8:846",
+   "EXO27:845",
+   "LEV23:845",
+   "NUM2:844",
+   "NUM15:841",
+   "LEV12:839",
+   "GEN48:838",
+   "EXO13:837",
+   "LEV6:835",
+   "JN1_4:829",
+   "GEN10:829",
+   "LEV21:828",
+   "EXO30:827",
+   "LEV20:827",
+   "JAS3:823",
+   "EPH2:822",
+   "NUM9:821",
+   "HEB9:820",
+   "TIM2_2:819",
+   "EXO16:819",
+   "LEV9:816",
+   "GEN18:810",
+   "GEN9:808",
+   "JN2_1:807",
+   "EPH5:806",
+   "HEB12:806",
+   "NUM12:804",
+   "PHP4:802",
+   "JN1_1:800",
+   "NUM13:800",
+   "NUM14:797",
+   "PHP3:794",
+   "JN1_2:793",
+   "EXO29:793",
+   "EXO39:793",
+   "NUM10:793",
+   "GEN20:792",
+   "TIM1_4:789",
+   "EXO37:789",
+   "JAS4:788",
+   "EPH1:786",
+   "EXO38:785",
+   "LEV5:784",
+   "GEN8:779",
+   "LEV8:777",
+   "LEV17:776",
+   "JAS1:770",
+   "GEN7:770",
+   "GEN6:769",
+   "NUM5:762",
+   "TH1_2:759",
+   "COL3:756",
+   "GEN3:756",
+   "EXO26:755",
+   "TIM2_1:752",
+   "GEN11:747",
+   "GEN4:744",
+   "TIM1_6:740",
+   "LEV1:740",
+   "COL1:739",
+   "HEB11:738",
+   "JAS2:738",
+   "TH1_3:736",
+   "TH2_1:734",
+   "LEV2:732",
+   "TIM1_3:731",
+   "GEN17:719",
+   "TIT3:717",
+   "COR2_6:707",
+   "GEN16:703",
+   "GEN15:702",
+   "GEN14:701",
+   "TIT1:699",
+   "HEB4:698",
+   "TIM1_1:696",
+   "TH2_2:695",
+   "TH1_1:694",
+   "ROM11:686",
+   "HEB5:685",
+   "GEN12:676",
+   "COR1_7:668",
+   "COR1_9:668",
+   "NUM25:668",
+   "NUM17:658",
+   "GAL2:656",
+   "GEN13:656",
+   "GAL6:653",
+   "GEN5:653",
+   "COR2_5:651",
+   "COR1_1:647",
+   "COR1_10:646",
+   "COR1_15:646",
+   "GEN2:646",
+   "COR1_11:645",
+   "HEB1:644",
+   "GEN1:637",
+   "REV6:635",
+   "COL4:633",
+   "ROM16:629",
+   "COR1_5:623",
+   "HEB3:623",
+   "COR2_4:622",
+   "COR1_6:621",
+   "TIM1_2:617",
+   "COR1_2:616",
+   "COR2_12:615",
+   "28:613",
+   "ROM14:613",
+   "COR1_4:612",
+   "ROM8:607",
+   "COR1_16:607",
+   "NUM29:606",
+   "GAL3:605",
+   "NUM36:605",
+   "REV5:601"
+  ]
+ },
+ "totalPerChapter": {
+  "n": 315,
+  "min": 730,
+  "p25": 1098,
+  "median": 1473,
+  "mean": 1506.4,
+  "p75": 1853,
+  "p90": 2087.2,
+  "max": 3147
+ },
+ "qPlusOneResp": {
+  "n": 315,
+  "min": 0,
+  "p25": 234.5,
+  "median": 275,
+  "mean": 272.6,
+  "p75": 325.5,
+  "p90": 355,
+  "max": 439
+ },
+ "fieldDist": {
+  "L_intro": {
+   "n": 315,
+   "min": 58,
+   "p25": 94,
+   "median": 117,
+   "mean": 120.2,
+   "p75": 140,
+   "p90": 165.2,
+   "max": 282
+  },
+  "L_outline": {
+   "n": 315,
+   "min": 71,
+   "p25": 141,
+   "median": 198,
+   "mean": 226.4,
+   "p75": 278,
+   "p90": 387.6,
+   "max": 693
+  },
+  "L_focus": {
+   "n": 315,
+   "min": 17,
+   "p25": 38,
+   "median": 46,
+   "mean": 51,
+   "p75": 60,
+   "p90": 74.2,
+   "max": 144
+  },
+  "L_hard": {
+   "n": 127,
+   "min": 63,
+   "p25": 118,
+   "median": 156,
+   "mean": 160,
+   "p75": 193,
+   "p90": 240.6,
+   "max": 329
+  },
+  "L_verse": {
+   "n": 315,
+   "min": 14,
+   "p25": 29,
+   "median": 36,
+   "mean": 38,
+   "p75": 45,
+   "p90": 55,
+   "max": 106
+  },
+  "L_scene": {
+   "n": 315,
+   "min": 44,
+   "p25": 90,
+   "median": 106,
+   "mean": 112.2,
+   "p75": 131,
+   "p90": 152.6,
+   "max": 254
+  },
+  "L_q": {
+   "n": 315,
+   "min": 0,
+   "p25": 38,
+   "median": 51,
+   "mean": 56,
+   "p75": 74,
+   "p90": 91.6,
+   "max": 130
+  },
+  "L_cA": {
+   "n": 315,
+   "min": 0,
+   "p25": 22,
+   "median": 27,
+   "mean": 26.6,
+   "p75": 32,
+   "p90": 36,
+   "max": 51
+  },
+  "L_cB": {
+   "n": 315,
+   "min": 0,
+   "p25": 23,
+   "median": 27,
+   "mean": 26.1,
+   "p75": 31,
+   "p90": 35,
+   "max": 49
+  },
+  "L_cC": {
+   "n": 315,
+   "min": 0,
+   "p25": 22,
+   "median": 26,
+   "mean": 26.7,
+   "p75": 32,
+   "p90": 37,
+   "max": 67
+  },
+  "L_cD": {
+   "n": 315,
+   "min": 0,
+   "p25": 22,
+   "median": 26,
+   "mean": 26.5,
+   "p75": 31,
+   "p90": 36,
+   "max": 56
+  },
+  "L_rA": {
+   "n": 315,
+   "min": 0,
+   "p25": 80,
+   "median": 113,
+   "mean": 112.7,
+   "p75": 147,
+   "p90": 168,
+   "max": 205
+  },
+  "L_rB": {
+   "n": 315,
+   "min": 0,
+   "p25": 76.5,
+   "median": 111,
+   "mean": 109.1,
+   "p75": 141,
+   "p90": 164,
+   "max": 203
+  },
+  "L_rC": {
+   "n": 315,
+   "min": 0,
+   "p25": 79,
+   "median": 110,
+   "mean": 108.8,
+   "p75": 140,
+   "p90": 159.6,
+   "max": 210
+  },
+  "L_rD": {
+   "n": 315,
+   "min": 0,
+   "p25": 80,
+   "median": 114,
+   "mean": 112.2,
+   "p75": 143,
+   "p90": 169,
+   "max": 271
+  },
+  "L_refl": {
+   "n": 315,
+   "min": 23,
+   "p25": 138,
+   "median": 207,
+   "mean": 206.6,
+   "p75": 276,
+   "p90": 325.2,
+   "max": 440
+  },
+  "L_baseDesc": {
+   "n": 315,
+   "min": 6,
+   "p25": 23,
+   "median": 33,
+   "mean": 33.6,
+   "p75": 42,
+   "p90": 50,
+   "max": 107
+  },
+  "L_bonusDesc": {
+   "n": 315,
+   "min": 9,
+   "p25": 22,
+   "median": 30,
+   "mean": 31.5,
+   "p75": 38,
+   "p90": 50,
+   "max": 78
+  },
+  "所有選項": {
+   "n": 1260,
+   "min": 0,
+   "p25": 22,
+   "median": 27,
+   "mean": 26.5,
+   "p75": 31,
+   "p90": 36,
+   "max": 67
+  },
+  "所有回應": {
+   "n": 1260,
+   "min": 0,
+   "p25": 79,
+   "median": 113,
+   "mean": 110.7,
+   "p75": 143,
+   "p90": 164,
+   "max": 271
+  }
+ },
+ "byBook": {
+  "ACT": {
+   "name": "使徒行傳",
+   "chapters": 19,
+   "total": {
+    "n": 19,
+    "min": 730,
+    "p25": 807,
+    "median": 857,
+    "mean": 860.4,
+    "p75": 899,
+    "p90": 951,
+    "max": 1038
+   },
+   "seen600_avg": {
+    "n": 19,
+    "min": 454,
+    "p25": 463,
+    "median": 497,
+    "mean": 499.5,
+    "p75": 511.5,
+    "p90": 531.8,
+    "max": 613
+   },
+   "over600": 1,
+   "over800": 0,
+   "judgPerChapter": 0.6,
+   "respTaskLastShare": 0.01,
+   "longSentPerChapter": 1.8,
+   "reflLenMedian": 76,
+   "sceneMedian": 76,
+   "absDensity": 0.8
+  },
+  "ROM": {
+   "name": "羅馬書",
+   "chapters": 16,
+   "total": {
+    "n": 16,
+    "min": 884,
+    "p25": 928,
+    "median": 975,
+    "mean": 989.7,
+    "p75": 1052.8,
+    "p90": 1100,
+    "max": 1132
+   },
+   "seen600_avg": {
+    "n": 16,
+    "min": 494,
+    "p25": 537.8,
+    "median": 549.5,
+    "mean": 565.2,
+    "p75": 600.3,
+    "p90": 621,
+    "max": 686
+   },
+   "over600": 4,
+   "over800": 0,
+   "judgPerChapter": 0.4,
+   "respTaskLastShare": 0.05,
+   "longSentPerChapter": 3.6,
+   "reflLenMedian": 88,
+   "sceneMedian": 86,
+   "absDensity": 1.3
+  },
+  "COR1": {
+   "name": "哥林多前書",
+   "chapters": 16,
+   "total": {
+    "n": 16,
+    "min": 982,
+    "p25": 1025.5,
+    "median": 1060,
+    "mean": 1060,
+    "p75": 1097.5,
+    "p90": 1113,
+    "max": 1168
+   },
+   "seen600_avg": {
+    "n": 16,
+    "min": 570,
+    "p25": 599.3,
+    "median": 618.5,
+    "mean": 620.6,
+    "p75": 646,
+    "p90": 657.5,
+    "max": 668
+   },
+   "over600": 11,
+   "over800": 0,
+   "judgPerChapter": 0.9,
+   "respTaskLastShare": 0.13,
+   "longSentPerChapter": 3.9,
+   "reflLenMedian": 141.5,
+   "sceneMedian": 92,
+   "absDensity": 0.4
+  },
+  "COR2": {
+   "name": "哥林多後書",
+   "chapters": 13,
+   "total": {
+    "n": 13,
+    "min": 972,
+    "p25": 998,
+    "median": 1026,
+    "mean": 1049.4,
+    "p75": 1065,
+    "p90": 1110.2,
+    "max": 1264
+   },
+   "seen600_avg": {
+    "n": 13,
+    "min": 546,
+    "p25": 569,
+    "median": 585,
+    "mean": 596.4,
+    "p75": 615,
+    "p90": 645.2,
+    "max": 707
+   },
+   "over600": 4,
+   "over800": 0,
+   "judgPerChapter": 1.5,
+   "respTaskLastShare": 0.04,
+   "longSentPerChapter": 3,
+   "reflLenMedian": 111,
+   "sceneMedian": 92,
+   "absDensity": 0.6
+  },
+  "GAL": {
+   "name": "加拉太書",
+   "chapters": 6,
+   "total": {
+    "n": 6,
+    "min": 1030,
+    "p25": 1070.8,
+    "median": 1084,
+    "mean": 1154.8,
+    "p75": 1131,
+    "p90": 1330.5,
+    "max": 1518
+   },
+   "seen600_avg": {
+    "n": 6,
+    "min": 591,
+    "p25": 597.5,
+    "median": 629,
+    "mean": 667.8,
+    "p75": 655.3,
+    "p90": 781.5,
+    "max": 907
+   },
+   "over600": 4,
+   "over800": 1,
+   "judgPerChapter": 0.5,
+   "respTaskLastShare": 0.08,
+   "longSentPerChapter": 5.3,
+   "reflLenMedian": 137,
+   "sceneMedian": 119.5,
+   "absDensity": 0.8
+  },
+  "EPH": {
+   "name": "以弗所書",
+   "chapters": 6,
+   "total": {
+    "n": 6,
+    "min": 1435,
+    "p25": 1508.3,
+    "median": 1538,
+    "mean": 1574.3,
+    "p75": 1671.3,
+    "p90": 1713.5,
+    "max": 1721
+   },
+   "seen600_avg": {
+    "n": 6,
+    "min": 786,
+    "p25": 810,
+    "median": 870,
+    "mean": 874.7,
+    "p75": 934.5,
+    "p90": 958,
+    "max": 976
+   },
+   "over600": 6,
+   "over800": 5,
+   "judgPerChapter": 0.3,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 10.8,
+   "reflLenMedian": 180.5,
+   "sceneMedian": 139,
+   "absDensity": 0.6
+  },
+  "PHP": {
+   "name": "腓立比書",
+   "chapters": 4,
+   "total": {
+    "n": 4,
+    "min": 1482,
+    "p25": 1515.8,
+    "median": 1626.5,
+    "mean": 1648,
+    "p75": 1758.8,
+    "p90": 1817.7,
+    "max": 1857
+   },
+   "seen600_avg": {
+    "n": 4,
+    "min": 794,
+    "p25": 800,
+    "median": 904,
+    "mean": 913.3,
+    "p75": 1017.3,
+    "p90": 1037.5,
+    "max": 1051
+   },
+   "over600": 4,
+   "over800": 3,
+   "judgPerChapter": 1,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 11,
+   "reflLenMedian": 218.5,
+   "sceneMedian": 157.5,
+   "absDensity": 0.3
+  },
+  "COL": {
+   "name": "歌羅西書",
+   "chapters": 4,
+   "total": {
+    "n": 4,
+    "min": 1065,
+    "p25": 1129.5,
+    "median": 1308.5,
+    "mean": 1296.5,
+    "p75": 1475.5,
+    "p90": 1492.6,
+    "max": 1504
+   },
+   "seen600_avg": {
+    "n": 4,
+    "min": 547,
+    "p25": 611.5,
+    "median": 686,
+    "mean": 668.8,
+    "p75": 743.3,
+    "p90": 750.9,
+    "max": 756
+   },
+   "over600": 3,
+   "over800": 0,
+   "judgPerChapter": 1.3,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 5.5,
+   "reflLenMedian": 163,
+   "sceneMedian": 119.5,
+   "absDensity": 0.5
+  },
+  "TH1": {
+   "name": "帖撒羅尼迦前書",
+   "chapters": 5,
+   "total": {
+    "n": 5,
+    "min": 1237,
+    "p25": 1245,
+    "median": 1473,
+    "mean": 1470.4,
+    "p75": 1581,
+    "p90": 1722,
+    "max": 1816
+   },
+   "seen600_avg": {
+    "n": 5,
+    "min": 694,
+    "p25": 736,
+    "median": 759,
+    "mean": 817.6,
+    "p75": 929,
+    "p90": 953.6,
+    "max": 970
+   },
+   "over600": 5,
+   "over800": 2,
+   "judgPerChapter": 0.4,
+   "respTaskLastShare": 0.1,
+   "longSentPerChapter": 6.8,
+   "reflLenMedian": 185,
+   "sceneMedian": 116,
+   "absDensity": 0.1
+  },
+  "TH2": {
+   "name": "帖撒羅尼迦後書",
+   "chapters": 3,
+   "total": {
+    "n": 3,
+    "min": 1290,
+    "p25": 1317,
+    "median": 1344,
+    "mean": 1513,
+    "p75": 1624.5,
+    "p90": 1792.8,
+    "max": 1905
+   },
+   "seen600_avg": {
+    "n": 3,
+    "min": 695,
+    "p25": 714.5,
+    "median": 734,
+    "mean": 829.3,
+    "p75": 896.5,
+    "p90": 994,
+    "max": 1059
+   },
+   "over600": 3,
+   "over800": 1,
+   "judgPerChapter": 0.3,
+   "respTaskLastShare": 0.08,
+   "longSentPerChapter": 9.3,
+   "reflLenMedian": 189,
+   "sceneMedian": 126,
+   "absDensity": 0.1
+  },
+  "TIM1": {
+   "name": "提摩太前書",
+   "chapters": 6,
+   "total": {
+    "n": 6,
+    "min": 1061,
+    "p25": 1229.8,
+    "median": 1271,
+    "mean": 1357.3,
+    "p75": 1346.8,
+    "p90": 1659,
+    "max": 1953
+   },
+   "seen600_avg": {
+    "n": 6,
+    "min": 617,
+    "p25": 704.8,
+    "median": 735.5,
+    "mean": 772.8,
+    "p75": 776.8,
+    "p90": 926.5,
+    "max": 1064
+   },
+   "over600": 6,
+   "over800": 1,
+   "judgPerChapter": 0.5,
+   "respTaskLastShare": 0.21,
+   "longSentPerChapter": 8,
+   "reflLenMedian": 159.5,
+   "sceneMedian": 109.5,
+   "absDensity": 0.3
+  },
+  "TIM2": {
+   "name": "提摩太後書",
+   "chapters": 4,
+   "total": {
+    "n": 4,
+    "min": 994,
+    "p25": 1270,
+    "median": 1372,
+    "mean": 1456.5,
+    "p75": 1558.5,
+    "p90": 1876.2,
+    "max": 2088
+   },
+   "seen600_avg": {
+    "n": 4,
+    "min": 566,
+    "p25": 705.5,
+    "median": 785.5,
+    "mean": 836.5,
+    "p75": 916.5,
+    "p90": 1092,
+    "max": 1209
+   },
+   "over600": 3,
+   "over800": 2,
+   "judgPerChapter": 0.5,
+   "respTaskLastShare": 0.38,
+   "longSentPerChapter": 7.5,
+   "reflLenMedian": 188,
+   "sceneMedian": 135.5,
+   "absDensity": 0.1
+  },
+  "TIT": {
+   "name": "提多書",
+   "chapters": 3,
+   "total": {
+    "n": 3,
+    "min": 1263,
+    "p25": 1276.5,
+    "median": 1290,
+    "mean": 1569.3,
+    "p75": 1722.5,
+    "p90": 1982,
+    "max": 2155
+   },
+   "seen600_avg": {
+    "n": 3,
+    "min": 699,
+    "p25": 708,
+    "median": 717,
+    "mean": 879.3,
+    "p75": 969.5,
+    "p90": 1121,
+    "max": 1222
+   },
+   "over600": 3,
+   "over800": 1,
+   "judgPerChapter": 0.3,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 11.3,
+   "reflLenMedian": 196,
+   "sceneMedian": 119,
+   "absDensity": 0.5
+  },
+  "PHM": {
+   "name": "腓利門書",
+   "chapters": 1,
+   "total": {
+    "n": 1,
+    "min": 2063,
+    "p25": 2063,
+    "median": 2063,
+    "mean": 2063,
+    "p75": 2063,
+    "p90": 2063,
+    "max": 2063
+   },
+   "seen600_avg": {
+    "n": 1,
+    "min": 1269,
+    "p25": 1269,
+    "median": 1269,
+    "mean": 1269,
+    "p75": 1269,
+    "p90": 1269,
+    "max": 1269
+   },
+   "over600": 1,
+   "over800": 1,
+   "judgPerChapter": 0,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 19,
+   "reflLenMedian": 326,
+   "sceneMedian": 239,
+   "absDensity": 0.4
+  },
+  "HEB": {
+   "name": "希伯來書",
+   "chapters": 13,
+   "total": {
+    "n": 13,
+    "min": 1091,
+    "p25": 1218,
+    "median": 1492,
+    "mean": 1457.6,
+    "p75": 1665,
+    "p90": 1829.4,
+    "max": 1915
+   },
+   "seen600_avg": {
+    "n": 13,
+    "min": 554,
+    "p25": 685,
+    "median": 806,
+    "mean": 793.6,
+    "p75": 886,
+    "p90": 968,
+    "max": 1093
+   },
+   "over600": 12,
+   "over800": 7,
+   "judgPerChapter": 0.8,
+   "respTaskLastShare": 0.27,
+   "longSentPerChapter": 9.1,
+   "reflLenMedian": 231,
+   "sceneMedian": 111,
+   "absDensity": 0.4
+  },
+  "JAS": {
+   "name": "雅各書",
+   "chapters": 5,
+   "total": {
+    "n": 5,
+    "min": 1278,
+    "p25": 1373,
+    "median": 1437,
+    "mean": 1505.4,
+    "p75": 1547,
+    "p90": 1754,
+    "max": 1892
+   },
+   "seen600_avg": {
+    "n": 5,
+    "min": 738,
+    "p25": 770,
+    "median": 788,
+    "mean": 832.2,
+    "p75": 823,
+    "p90": 954.4,
+    "max": 1042
+   },
+   "over600": 5,
+   "over800": 2,
+   "judgPerChapter": 1.4,
+   "respTaskLastShare": 0.15,
+   "longSentPerChapter": 10.8,
+   "reflLenMedian": 210,
+   "sceneMedian": 125,
+   "absDensity": 0.2
+  },
+  "PE1": {
+   "name": "彼得前書",
+   "chapters": 5,
+   "total": {
+    "n": 5,
+    "min": 1623,
+    "p25": 1625,
+    "median": 1643,
+    "mean": 1689.8,
+    "p75": 1698,
+    "p90": 1795.2,
+    "max": 1860
+   },
+   "seen600_avg": {
+    "n": 5,
+    "min": 899,
+    "p25": 902,
+    "median": 942,
+    "mean": 940,
+    "p75": 943,
+    "p90": 985.6,
+    "max": 1014
+   },
+   "over600": 5,
+   "over800": 5,
+   "judgPerChapter": 0.8,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 14.2,
+   "reflLenMedian": 284,
+   "sceneMedian": 133,
+   "absDensity": 0.5
+  },
+  "PE2": {
+   "name": "彼得後書",
+   "chapters": 3,
+   "total": {
+    "n": 3,
+    "min": 1723,
+    "p25": 1725.5,
+    "median": 1728,
+    "mean": 1758.3,
+    "p75": 1776,
+    "p90": 1804.8,
+    "max": 1824
+   },
+   "seen600_avg": {
+    "n": 3,
+    "min": 950,
+    "p25": 973.5,
+    "median": 997,
+    "mean": 995.7,
+    "p75": 1018.5,
+    "p90": 1031.4,
+    "max": 1040
+   },
+   "over600": 3,
+   "over800": 3,
+   "judgPerChapter": 0.3,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 14.3,
+   "reflLenMedian": 313,
+   "sceneMedian": 128,
+   "absDensity": 0.5
+  },
+  "JN1": {
+   "name": "約翰一書",
+   "chapters": 5,
+   "total": {
+    "n": 5,
+    "min": 1399,
+    "p25": 1411,
+    "median": 1472,
+    "mean": 1465.2,
+    "p75": 1508,
+    "p90": 1524.8,
+    "max": 1536
+   },
+   "seen600_avg": {
+    "n": 5,
+    "min": 793,
+    "p25": 800,
+    "median": 829,
+    "mean": 829.2,
+    "p75": 852,
+    "p90": 864,
+    "max": 872
+   },
+   "over600": 5,
+   "over800": 3,
+   "judgPerChapter": 2.6,
+   "respTaskLastShare": 0.05,
+   "longSentPerChapter": 9,
+   "reflLenMedian": 231,
+   "sceneMedian": 152,
+   "absDensity": 0.2
+  },
+  "JN2": {
+   "name": "約翰二書",
+   "chapters": 1,
+   "total": {
+    "n": 1,
+    "min": 1425,
+    "p25": 1425,
+    "median": 1425,
+    "mean": 1425,
+    "p75": 1425,
+    "p90": 1425,
+    "max": 1425
+   },
+   "seen600_avg": {
+    "n": 1,
+    "min": 807,
+    "p25": 807,
+    "median": 807,
+    "mean": 807,
+    "p75": 807,
+    "p90": 807,
+    "max": 807
+   },
+   "over600": 1,
+   "over800": 1,
+   "judgPerChapter": 1,
+   "respTaskLastShare": 0.25,
+   "longSentPerChapter": 11,
+   "reflLenMedian": 226,
+   "sceneMedian": 140,
+   "absDensity": 0.1
+  },
+  "JN3": {
+   "name": "約翰三書",
+   "chapters": 1,
+   "total": {
+    "n": 1,
+    "min": 1446,
+    "p25": 1446,
+    "median": 1446,
+    "mean": 1446,
+    "p75": 1446,
+    "p90": 1446,
+    "max": 1446
+   },
+   "seen600_avg": {
+    "n": 1,
+    "min": 850,
+    "p25": 850,
+    "median": 850,
+    "mean": 850,
+    "p75": 850,
+    "p90": 850,
+    "max": 850
+   },
+   "over600": 1,
+   "over800": 1,
+   "judgPerChapter": 0,
+   "respTaskLastShare": 0,
+   "longSentPerChapter": 13,
+   "reflLenMedian": 239,
+   "sceneMedian": 161,
+   "absDensity": 0
+  },
+  "JUD": {
+   "name": "猶大書",
+   "chapters": 1,
+   "total": {
+    "n": 1,
+    "min": 1632,
+    "p25": 1632,
+    "median": 1632,
+    "mean": 1632,
+    "p75": 1632,
+    "p90": 1632,
+    "max": 1632
+   },
+   "seen600_avg": {
+    "n": 1,
+    "min": 935,
+    "p25": 935,
+    "median": 935,
+    "mean": 935,
+    "p75": 935,
+    "p90": 935,
+    "max": 935
+   },
+   "over600": 1,
+   "over800": 1,
+   "judgPerChapter": 4,
+   "respTaskLastShare": 0.25,
+   "longSentPerChapter": 13,
+   "reflLenMedian": 282,
+   "sceneMedian": 164,
+   "absDensity": 0.8
+  },
+  "REV": {
+   "name": "啟示錄",
+   "chapters": 22,
+   "total": {
+    "n": 22,
+    "min": 960,
+    "p25": 1064,
+    "median": 1090,
+    "mean": 1102.8,
+    "p75": 1137.8,
+    "p90": 1210.8,
+    "max": 1238
+   },
+   "seen600_avg": {
+    "n": 22,
+    "min": 469,
+    "p25": 529,
+    "median": 547.5,
+    "mean": 548.1,
+    "p75": 565.3,
+    "p90": 577.8,
+    "max": 635
+   },
+   "over600": 2,
+   "over800": 0,
+   "judgPerChapter": 0.3,
+   "respTaskLastShare": 0.17,
+   "longSentPerChapter": 2.7,
+   "reflLenMedian": 150.5,
+   "sceneMedian": 97.5,
+   "absDensity": 0.5
+  },
+  "GEN": {
+   "name": "創世記",
+   "chapters": 50,
+   "total": {
+    "n": 50,
+    "min": 1184,
+    "p25": 1473.3,
+    "median": 1757.5,
+    "mean": 1722.8,
+    "p75": 1952,
+    "p90": 2087.2,
+    "max": 2455
+   },
+   "seen600_avg": {
+    "n": 50,
+    "min": 637,
+    "p25": 769.3,
+    "median": 925,
+    "mean": 890.9,
+    "p75": 1008.5,
+    "p90": 1056.7,
+    "max": 1235
+   },
+   "over600": 50,
+   "over800": 34,
+   "judgPerChapter": 0.7,
+   "respTaskLastShare": 0.41,
+   "longSentPerChapter": 10.9,
+   "reflLenMedian": 275,
+   "sceneMedian": 134,
+   "absDensity": 0.1
+  },
+  "EXO": {
+   "name": "出埃及記",
+   "chapters": 40,
+   "total": {
+    "n": 40,
+    "min": 1618,
+    "p25": 1936.5,
+    "median": 2057,
+    "mean": 2119.6,
+    "p75": 2276.3,
+    "p90": 2510,
+    "max": 3147
+   },
+   "seen600_avg": {
+    "n": 40,
+    "min": 755,
+    "p25": 861.5,
+    "median": 921.5,
+    "mean": 947.5,
+    "p75": 1031.3,
+    "p90": 1115.1,
+    "max": 1131
+   },
+   "over600": 40,
+   "over800": 35,
+   "judgPerChapter": 0.7,
+   "respTaskLastShare": 0.42,
+   "longSentPerChapter": 13.3,
+   "reflLenMedian": 296,
+   "sceneMedian": 125.5,
+   "absDensity": 0.1
+  },
+  "LEV": {
+   "name": "利未記",
+   "chapters": 27,
+   "total": {
+    "n": 27,
+    "min": 1365,
+    "p25": 1672,
+    "median": 1789,
+    "mean": 1821.2,
+    "p75": 2023,
+    "p90": 2196,
+    "max": 2260
+   },
+   "seen600_avg": {
+    "n": 27,
+    "min": 732,
+    "p25": 827.5,
+    "median": 875,
+    "mean": 879.2,
+    "p75": 934.5,
+    "p90": 980.4,
+    "max": 1103
+   },
+   "over600": 27,
+   "over800": 22,
+   "judgPerChapter": 0.7,
+   "respTaskLastShare": 0.18,
+   "longSentPerChapter": 9,
+   "reflLenMedian": 239,
+   "sceneMedian": 95,
+   "absDensity": 0.5
+  },
+  "NUM": {
+   "name": "民數記",
+   "chapters": 36,
+   "total": {
+    "n": 36,
+    "min": 941,
+    "p25": 1277.8,
+    "median": 1491.5,
+    "mean": 1515.6,
+    "p75": 1793.5,
+    "p90": 1890.5,
+    "max": 2041
+   },
+   "seen600_avg": {
+    "n": 36,
+    "min": 425,
+    "p25": 540.5,
+    "median": 715,
+    "mean": 701.6,
+    "p75": 849.5,
+    "p90": 897,
+    "max": 991
+   },
+   "over600": 22,
+   "over800": 14,
+   "judgPerChapter": 0.2,
+   "respTaskLastShare": 0.35,
+   "longSentPerChapter": 5.6,
+   "reflLenMedian": 196,
+   "sceneMedian": 91.5,
+   "absDensity": 0.1
+  }
+ },
+ "era": {
+  "新約_使徒行傳到啟示錄": {
+   "chapters": 162,
+   "seen600_median": 622.5,
+   "seen600_p90": 947.5,
+   "refl_median": 151.5,
+   "scene_median": 100,
+   "intro_median": 97,
+   "resp_median": 88,
+   "choice_median": 27,
+   "judg_mean": 0.7,
+   "respTaskLast_share": 0.1,
+   "longSent_mean": 6,
+   "hasHard_share": 0
+  },
+  "創出利_舊約前三卷": {
+   "chapters": 117,
+   "seen600_median": 913,
+   "seen600_p90": 1073,
+   "refl_median": 274,
+   "scene_median": 121,
+   "intro_median": 126,
+   "resp_median": 140,
+   "choice_median": 26,
+   "judg_mean": 0.7,
+   "respTaskLast_share": 0.36,
+   "longSent_mean": 11.3,
+   "hasHard_share": 0.78
+  },
+  "民數記": {
+   "chapters": 36,
+   "seen600_median": 715,
+   "seen600_p90": 897,
+   "refl_median": 196,
+   "scene_median": 91.5,
+   "intro_median": 135.5,
+   "resp_median": 93,
+   "choice_median": 27,
+   "judg_mean": 0.2,
+   "respTaskLast_share": 0.35,
+   "longSent_mean": 5.6,
+   "hasHard_share": 1
+  }
+ },
+ "genreStats": {
+  "敘事": {
+   "chapters": 101,
+   "low": 12,
+   "seen600median": 867,
+   "judgMean": 0.6
+  },
+  "講道／講論": {
+   "chapters": 4,
+   "low": 4,
+   "seen600median": 491.5,
+   "judgMean": 0.5
+  },
+  "書信論述": {
+   "chapters": 121,
+   "low": 5,
+   "seen600median": 698,
+   "judgMean": 0.9
+  },
+  "異象／啟示": {
+   "chapters": 22,
+   "low": 2,
+   "seen600median": 547.5,
+   "judgMean": 0.3
+  },
+  "族譜／名單": {
+   "chapters": 9,
+   "low": 5,
+   "seen600median": 860,
+   "judgMean": 0
+  },
+  "詩歌": {
+   "chapters": 4,
+   "low": 3,
+   "seen600median": 777,
+   "judgMean": 0.5
+  },
+  "律法／條例": {
+   "chapters": 51,
+   "low": 16,
+   "seen600median": 860,
+   "judgMean": 0.5
+  },
+  "地理／路線": {
+   "chapters": 3,
+   "low": 2,
+   "seen600median": 533,
+   "judgMean": 0
+  }
+ },
+ "選項結構": {
+  "choiceSpreadMedian": 7,
+  "choiceRatioP90": 1.7,
+  "longestChoiceByPosition": {
+   "A": 93,
+   "B": 69,
+   "C": 73,
+   "D": 80
+  },
+  "quotaLooksOkChapters": 160,
+  "quotaFailChapters": [
+   "10",
+   "11",
+   "13",
+   "14",
+   "15",
+   "17",
+   "20",
+   "23",
+   "24",
+   "25",
+   "26",
+   "28",
+   "ROM1",
+   "ROM2",
+   "ROM4",
+   "ROM5",
+   "ROM6",
+   "ROM7",
+   "ROM8",
+   "ROM9",
+   "ROM10",
+   "ROM13",
+   "ROM14",
+   "ROM16",
+   "COR1_1",
+   "COR1_3",
+   "COR1_4",
+   "COR1_5",
+   "COR1_7",
+   "COR1_8",
+   "COR1_9",
+   "COR1_12",
+   "COR1_14",
+   "COR1_15",
+   "COR1_16",
+   "COR2_2",
+   "COR2_4",
+   "COR2_5",
+   "COR2_6",
+   "COR2_10",
+   "COR2_12",
+   "COR2_13",
+   "GAL1",
+   "GAL2",
+   "GAL3",
+   "GAL4",
+   "GAL5",
+   "EPH2",
+   "EPH5",
+   "EPH6",
+   "COL1",
+   "COL2",
+   "COL4",
+   "TH1_1",
+   "TIM1_1",
+   "TIM1_2",
+   "TIM1_3",
+   "TIM1_4",
+   "TIM2_1",
+   "TIM2_2",
+   "TIM2_3",
+   "TIM2_4",
+   "TIT2",
+   "HEB4",
+   "HEB5",
+   "HEB6",
+   "HEB8",
+   "HEB11",
+   "HEB12",
+   "JAS1",
+   "JAS2",
+   "JAS3",
+   "JAS4",
+   "PE1_1",
+   "PE1_3",
+   "PE1_4",
+   "PE2_1",
+   "PE2_2",
+   "PE2_3",
+   "JN1_2",
+   "JN1_3",
+   "REV3",
+   "REV5",
+   "REV6",
+   "REV7",
+   "REV8",
+   "REV11",
+   "REV12",
+   "REV13",
+   "REV15",
+   "REV16",
+   "REV17",
+   "REV18",
+   "REV20",
+   "REV21",
+   "REV22",
+   "GEN3",
+   "GEN4",
+   "GEN5",
+   "GEN6",
+   "GEN7",
+   "GEN8",
+   "GEN12",
+   "GEN13",
+   "GEN14",
+   "GEN15",
+   "GEN16",
+   "GEN18",
+   "GEN22",
+   "GEN23",
+   "GEN24",
+   "GEN26",
+   "GEN28",
+   "GEN31",
+   "GEN35",
+   "GEN40",
+   "EXO1",
+   "EXO4",
+   "EXO6",
+   "EXO13",
+   "EXO14",
+   "EXO23",
+   "EXO26",
+   "EXO27",
+   "EXO31",
+   "EXO35",
+   "EXO37",
+   "EXO39",
+   "EXO40",
+   "LEV5",
+   "LEV9",
+   "LEV12",
+   "LEV13",
+   "LEV15",
+   "LEV18",
+   "LEV20",
+   "LEV26",
+   "NUM1",
+   "NUM3",
+   "NUM4",
+   "NUM5",
+   "NUM7",
+   "NUM8",
+   "NUM12",
+   "NUM13",
+   "NUM14",
+   "NUM19",
+   "NUM20",
+   "NUM24",
+   "NUM25",
+   "NUM26",
+   "NUM28",
+   "NUM29",
+   "NUM33",
+   "NUM36"
+  ],
+  "dupChoiceStartChapters": 96,
+  "topChoiceOpeners2chars": [
+   {
+    "text": "老實",
+    "chapters": 248
+   },
+   {
+    "text": "有，",
+    "chapters": 94
+   },
+   {
+    "text": "我會",
+    "chapters": 48
+   },
+   {
+    "text": "有—",
+    "chapters": 35
+   },
+   {
+    "text": "我不",
+    "chapters": 33
+   },
+   {
+    "text": "我比",
+    "chapters": 26
+   },
+   {
+    "text": "我覺",
+    "chapters": 22
+   },
+   {
+    "text": "我知",
+    "chapters": 20
+   },
+   {
+    "text": "我想",
+    "chapters": 18
+   },
+   {
+    "text": "有過",
+    "chapters": 16
+   },
+   {
+    "text": "我現",
+    "chapters": 16
+   },
+   {
+    "text": "沒有",
+    "chapters": 11
+   }
+  ],
+  "說明": "立場配額用關鍵字偵測，只是粗篩（軟弱詞≤2 格且至少 1 格「已在做／無感」）；實際立場要人讀。"
+ },
+ "重複": {
+  "top30Phrases": [
+   {
+    "phrase": "今日情境題聚焦在",
+    "chapters": 140,
+    "sample": [
+     "10",
+     "11",
+     "12",
+     "13"
+    ]
+   },
+   {
+    "phrase": "情境題聚焦在#",
+    "chapters": 135,
+    "sample": [
+     "10",
+     "11",
+     "12",
+     "13"
+    ]
+   },
+   {
+    "phrase": "今日情境題聚焦在#",
+    "chapters": 134,
+    "sample": [
+     "10",
+     "11",
+     "12",
+     "13"
+    ]
+   },
+   {
+    "phrase": "對自己說一句",
+    "chapters": 77,
+    "sample": [
+     "EPH5",
+     "EPH6",
+     "EXO28",
+     "EXO35"
+    ]
+   },
+   {
+    "phrase": "今天，你願不願意",
+    "chapters": 46,
+    "sample": [
+     "ROM6",
+     "ROM8",
+     "ROM9",
+     "ROM10"
+    ]
+   },
+   {
+    "phrase": "今天什麼都不用",
+    "chapters": 43,
+    "sample": [
+     "EPH2",
+     "EPH3",
+     "EPH5",
+     "TH1_2"
+    ]
+   },
+   {
+    "phrase": "今天什麼都不用做",
+    "chapters": 30,
+    "sample": [
+     "EPH2",
+     "EPH5",
+     "GEN38",
+     "GEN47"
+    ]
+   },
+   {
+    "phrase": "可以對自己說一句",
+    "chapters": 29,
+    "sample": [
+     "JN1_5",
+     "GEN34",
+     "GEN39",
+     "EXO18"
+    ]
+   },
+   {
+    "phrase": "今天什麼都不用做，只",
+    "chapters": 26,
+    "sample": [
+     "EPH2",
+     "EPH5",
+     "GEN38",
+     "GEN47"
+    ]
+   },
+   {
+    "phrase": "今天可以對自己說一句",
+    "chapters": 25,
+    "sample": [
+     "GEN34",
+     "GEN39",
+     "EXO13",
+     "EXO15"
+    ]
+   },
+   {
+    "phrase": "今天聚焦在第#節",
+    "chapters": 23,
+    "sample": [
+     "GEN8",
+     "GEN49",
+     "EXO4",
+     "EXO11"
+    ]
+   },
+   {
+    "phrase": "今天聚焦在#節",
+    "chapters": 22,
+    "sample": [
+     "REV14",
+     "REV16",
+     "GEN7",
+     "GEN10"
+    ]
+   },
+   {
+    "phrase": "今天，你願不願意把",
+    "chapters": 20,
+    "sample": [
+     "ROM8",
+     "COR1_4",
+     "COR1_5",
+     "COR1_10"
+    ]
+   },
+   {
+    "phrase": "今天聚焦在#到#節",
+    "chapters": 19,
+    "sample": [
+     "REV8",
+     "REV10",
+     "REV12",
+     "REV13"
+    ]
+   },
+   {
+    "phrase": "今天，有沒有一",
+    "chapters": 19,
+    "sample": [
+     "ROM9",
+     "ROM13",
+     "ROM14",
+     "ROM15"
+    ]
+   },
+   {
+    "phrase": "你有沒有過那種",
+    "chapters": 19,
+    "sample": [
+     "REV17",
+     "GEN11",
+     "GEN25",
+     "GEN28"
+    ]
+   },
+   {
+    "phrase": "老實說我做不到",
+    "chapters": 17,
+    "sample": [
+     "PHP4",
+     "TIM1_2",
+     "HEB8",
+     "JAS5"
+    ]
+   },
+   {
+    "phrase": "謝謝你這麼誠實",
+    "chapters": 17,
+    "sample": [
+     "TH1_5",
+     "TH2_3",
+     "TIM1_5",
+     "TIT2"
+    ]
+   },
+   {
+    "phrase": "問自己一個問題",
+    "chapters": 17,
+    "sample": [
+     "TIT3",
+     "GEN39",
+     "GEN45",
+     "EXO4"
+    ]
+   },
+   {
+    "phrase": "有沒有一件事，是",
+    "chapters": 16,
+    "sample": [
+     "TIM1_1",
+     "TIT1",
+     "HEB4",
+     "JAS5"
+    ]
+   },
+   {
+    "phrase": "今天可以問自己一",
+    "chapters": 16,
+    "sample": [
+     "TIT3",
+     "GEN26",
+     "GEN39",
+     "GEN42"
+    ]
+   },
+   {
+    "phrase": "你心裡有沒有一",
+    "chapters": 16,
+    "sample": [
+     "COR2_2",
+     "COR2_10",
+     "TIM1_1",
+     "HEB6"
+    ]
+   },
+   {
+    "phrase": "今日情境題聚焦在#節",
+    "chapters": 15,
+    "sample": [
+     "ROM2",
+     "ROM6",
+     "ROM8",
+     "COR1_10"
+    ]
+   },
+   {
+    "phrase": "沒有特別的感覺",
+    "chapters": 15,
+    "sample": [
+     "GEN34",
+     "GEN41",
+     "EXO2",
+     "EXO29"
+    ]
+   },
+   {
+    "phrase": "今日情境題聚焦在#:",
+    "chapters": 14,
+    "sample": [
+     "JAS1",
+     "PE1_1",
+     "PE1_2",
+     "PE1_3"
+    ]
+   },
+   {
+    "phrase": "今天，你願不願意問",
+    "chapters": 14,
+    "sample": [
+     "ROM8",
+     "ROM9",
+     "ROM13",
+     "COR1_3"
+    ]
+   },
+   {
+    "phrase": "今天，有沒有一個",
+    "chapters": 14,
+    "sample": [
+     "ROM9",
+     "ROM13",
+     "ROM14",
+     "ROM15"
+    ]
+   },
+   {
+    "phrase": "今天，你願不願意把那",
+    "chapters": 13,
+    "sample": [
+     "ROM8",
+     "COR1_4",
+     "COR1_5",
+     "COR1_11"
+    ]
+   },
+   {
+    "phrase": "對自己說一句：我",
+    "chapters": 13,
+    "sample": [
+     "GEN34",
+     "GEN43",
+     "GEN45",
+     "GEN50"
+    ]
+   },
+   {
+    "phrase": "你生命中有沒有",
+    "chapters": 13,
+    "sample": [
+     "10",
+     "13",
+     "14",
+     "15"
+    ]
+   }
+  ],
+  "topResponseOpeners4chars": [
+   {
+    "text": "沒有特別",
+    "chapters": 15
+   },
+   {
+    "text": "謝謝你這",
+    "chapters": 13
+   },
+   {
+    "text": "這個誠實",
+    "chapters": 11
+   },
+   {
+    "text": "這個問題",
+    "chapters": 9
+   },
+   {
+    "text": "想先弄清",
+    "chapters": 8
+   },
+   {
+    "text": "謝謝你沒",
+    "chapters": 5
+   },
+   {
+    "text": "謝謝你說",
+    "chapters": 5
+   },
+   {
+    "text": "經文沒有",
+    "chapters": 5
+   },
+   {
+    "text": "說不清楚",
+    "chapters": 4
+   },
+   {
+    "text": "不確定自",
+    "chapters": 4
+   },
+   {
+    "text": "不確定有",
+    "chapters": 4
+   },
+   {
+    "text": "這個張力",
+    "chapters": 3
+   },
+   {
+    "text": "這個懷疑",
+    "chapters": 3
+   },
+   {
+    "text": "你說得很",
+    "chapters": 3
+   },
+   {
+    "text": "你看見了",
+    "chapters": 3
+   }
+  ],
+  "topLastSentenceStarts_resp": [
+   {
+    "text": "今天你願不",
+    "chapters": 35
+   },
+   {
+    "text": "今天什麼都",
+    "chapters": 29
+   },
+   {
+    "text": "今天有沒有",
+    "chapters": 18
+   },
+   {
+    "text": "今天可以做",
+    "chapters": 17
+   },
+   {
+    "text": "今天可以問",
+    "chapters": 15
+   },
+   {
+    "text": "今天可以把",
+    "chapters": 14
+   },
+   {
+    "text": "今天可以對",
+    "chapters": 12
+   },
+   {
+    "text": "今天不用做",
+    "chapters": 10
+   },
+   {
+    "text": "今天可以跟",
+    "chapters": 8
+   },
+   {
+    "text": "今天挑一件",
+    "chapters": 7
+   },
+   {
+    "text": "今天想一個",
+    "chapters": 7
+   },
+   {
+    "text": "今天可以只",
+    "chapters": 7
+   },
+   {
+    "text": "今天找一個",
+    "chapters": 7
+   },
+   {
+    "text": "今天不用想",
+    "chapters": 6
+   },
+   {
+    "text": "今天不用勉",
+    "chapters": 6
+   }
+  ],
+  "topReflectionLastSentence6chars": [
+   {
+    "text": "今天你願不願",
+    "chapters": 18
+   },
+   {
+    "text": "",
+    "chapters": 10
+   },
+   {
+    "text": "今天可以想一",
+    "chapters": 6
+   },
+   {
+    "text": "今天不用急著",
+    "chapters": 4
+   },
+   {
+    "text": "那個過程是什",
+    "chapters": 2
+   },
+   {
+    "text": "此刻你願意把",
+    "chapters": 2
+   },
+   {
+    "text": "你願意把那個",
+    "chapters": 2
+   },
+   {
+    "text": "今晚就先做一",
+    "chapters": 2
+   },
+   {
+    "text": "你今晚願意怎",
+    "chapters": 2
+   },
+   {
+    "text": "把它寫下來—",
+    "chapters": 2
+   },
+   {
+    "text": "不用現在就想",
+    "chapters": 2
+   },
+   {
+    "text": "今天可以先問",
+    "chapters": 2
+   }
+  ]
+ },
+ "小步與隱性功課": {
+  "responsesTotal": 1260,
+  "responsesLastSentenceHasTask": 284,
+  "responsesLastSentenceTaskOrInvite": 552,
+  "chaptersAllFourEndAsk": 50,
+  "說明2": "任務＝TASK_RE（今天可以／試著／寫下…）；邀請＝END_RE（你願不願意／有沒有一件／今天不用…）；皆為字串偵測，偏低估",
+  "responsesAnyTask": 509,
+  "chaptersAllFourEndWithTask": 6,
+  "reflEndsWithTaskChapters": 153,
+  "reflOver220Chapters": 146,
+  "reflLenDist": {
+   "n": 315,
+   "min": 23,
+   "p25": 138,
+   "median": 207,
+   "mean": 206.6,
+   "p75": 276,
+   "p90": 325.2,
+   "max": 440
+  }
+ },
+ "評判語氣": {
+  "說明": "只標記，不判定。「罪」分開統計；「你有沒有」另計為邀請句型；「不是你不夠…」這類否定式安撫不算命中（negatedHitsSkipped）。",
+  "negatedHitsSkipped": 126,
+  "categories": {
+   "自我審判提問": {
+    "hitChapters": 23,
+    "totalHits": 26,
+    "topWords": [
+     [
+      "檢討",
+      9
+     ],
+     [
+      "是否",
+      7
+     ],
+     [
+      "真的有",
+      5
+     ],
+     [
+      "省察",
+      4
+     ],
+     [
+      "有沒有真",
+      1
+     ]
+    ],
+    "examples": [
+     {
+      "key": "COR1_11",
+      "field": "q",
+      "word": "省察",
+      "s": "保羅說聖餐前——如果今天要你在領聖餐之前安靜省察，你心裡最先浮現的是什麼"
+     },
+     {
+      "key": "11",
+      "field": "resp_B",
+      "word": "是否",
+      "s": "這是巴拿巴精神的核心：以人的生命改變為優先，而不是形式是否符合傳統"
+     },
+     {
+      "key": "27",
+      "field": "resp_D",
+      "word": "是否",
+      "s": "這不是否認危險，而是宣告神比危險更大"
+     },
+     {
+      "key": "ROM5",
+      "field": "resp_C",
+      "word": "是否",
+      "s": "保羅說的不是否認痛苦，而是因為有一個比痛苦更大的真實——神的愛已經藉聖靈澆灌在我們心裡"
+     }
+    ]
+   },
+   "失敗軟弱標籤": {
+    "hitChapters": 22,
+    "totalHits": 34,
+    "topWords": [
+     [
+      "軟弱",
+      19
+     ],
+     [
+      "不信",
+      9
+     ],
+     [
+      "失敗",
+      4
+     ],
+     [
+      "悔改",
+      2
+     ]
+    ],
+    "examples": [
+     {
+      "key": "COR2_11",
+      "field": "refl",
+      "word": "軟弱",
+      "s": "保羅說——世界說強者才值得被聽見，保羅說軟弱的人才讓神的能力被看見"
+     },
+     {
+      "key": "JAS5",
+      "field": "refl",
+      "word": "軟弱",
+      "s": "神看重的，是在軟弱裡不再有人孤單"
+     },
+     {
+      "key": "EXO4",
+      "field": "refl",
+      "word": "不信",
+      "s": "他一連推辭四次：他們必不信我、我本是拙口笨舌的、主啊你願意打發誰就打發誰去吧"
+     },
+     {
+      "key": "COR1_2",
+      "field": "refl",
+      "word": "軟弱",
+      "s": "你生命中有沒有一件事，你是帶著軟弱和懼怕去做的"
+     }
+    ]
+   },
+   "罪(自己的話)": {
+    "hitChapters": 44,
+    "totalHits": 65,
+    "topWords": [
+     [
+      "罪",
+      65
+     ]
+    ],
+    "examples": [
+     {
+      "key": "HEB8",
+      "field": "q",
+      "word": "罪",
+      "s": "神說祂你的罪愆，可是你自己一直記得"
+     },
+     {
+      "key": "HEB9",
+      "field": "refl",
+      "word": "罪",
+      "s": "希伯來書第九章先帶我們看舊約的敬拜：大祭司一年一次，獨自帶著血進入至聖所，為百姓贖罪，年年重複"
+     },
+     {
+      "key": "LEV4",
+      "field": "refl",
+      "word": "罪",
+      "s": "每一段都從開頭，每一段的次序都差不多：誤犯了罪，知道了，把供物帶到神面前，祭司贖罪"
+     },
+     {
+      "key": "LEV6",
+      "field": "q",
+      "word": "罪",
+      "s": "前半說，人在鄰舍的東西上行了詭詐，要如數歸還、再加五分之一，然後到耶和華面前，由祭司贖罪，經文說"
+     }
+    ]
+   },
+   "隱性功課": {
+    "hitChapters": 235,
+    "totalHits": 509,
+    "topWords": [
+     [
+      "今天可以",
+      183
+     ],
+     [
+      "試著",
+      41
+     ],
+     [
+      "說出口",
+      36
+     ],
+     [
+      "寫下",
+      35
+     ],
+     [
+      "今天只",
+      33
+     ],
+     [
+      "今天就",
+      30
+     ],
+     [
+      "今天把",
+      19
+     ],
+     [
+      "今天先",
+      17
+     ]
+    ],
+    "examples": [
+     {
+      "key": "TIM2_1",
+      "field": "resp_A",
+      "word": "寫下",
+      "s": "保羅也是在鎖鍊裡寫下那句話的，他不是不痛，是知道「交付」的那一位接得住"
+     },
+     {
+      "key": "HEB3",
+      "field": "resp_A",
+      "word": "今天先",
+      "s": "今天先不急著逼自己重新有感覺"
+     },
+     {
+      "key": "HEB4",
+      "field": "resp_A",
+      "word": "今天可以",
+      "s": "今天可以對祂說一句：「我還沒整理好，但我就這樣來了"
+     },
+     {
+      "key": "JAS2",
+      "field": "resp_A",
+      "word": "說出口",
+      "s": "你願意讓那句話，這禮拜真的說出口嗎"
+     }
+    ]
+   },
+   "不足評價": {
+    "hitChapters": 34,
+    "totalHits": 39,
+    "topWords": [
+     [
+      "不夠",
+      27
+     ],
+     [
+      "還不",
+      10
+     ],
+     [
+      "不足",
+      1
+     ],
+     [
+      "太少",
+      1
+     ]
+    ],
+    "examples": [
+     {
+      "key": "JN1_3",
+      "field": "q",
+      "word": "不夠",
+      "s": "你會不會常常覺得自己——不夠愛，不夠好，不夠付出"
+     },
+     {
+      "key": "JN1_4",
+      "field": "refl",
+      "word": "不夠",
+      "s": "他很清楚，很多人跟神的關係其實一直繃著一根弦——怕做錯，怕不夠好，怕祂哪天就不要自己了"
+     },
+     {
+      "key": "LEV7",
+      "field": "refl",
+      "word": "不夠",
+      "s": "這一週你讀了按手蒙悅納、配鹽的素祭、在耶和華面前的平安祭、不知道而犯的錯也有路、力量不夠可以改獻、歸還之後的赦免和常燒的火"
+     },
+     {
+      "key": "LEV12",
+      "field": "refl",
+      "word": "不夠",
+      "s": "經文特別寫了，帶來的是同一樣；又寫了第八節：力量若不夠獻一隻羊羔，取兩隻斑鳩或兩隻雛鴿也可以，祭司一樣為她贖罪"
+     }
+    ]
+   },
+   "成熟度暗示": {
+    "hitChapters": 19,
+    "totalHits": 20,
+    "topWords": [
+     [
+      "成熟",
+      10
+     ],
+     [
+      "更深",
+      4
+     ],
+     [
+      "長大",
+      4
+     ],
+     [
+      "屬靈的人",
+      1
+     ],
+     [
+      "進深",
+      1
+     ]
+    ],
+    "examples": [
+     {
+      "key": "GEN37",
+      "field": "q",
+      "word": "更深",
+      "s": "約瑟把心裡的夢老老實實說了出來，得到的不是驚奇，是哥哥們更深的恨，甚至不再跟他說一句和睦的話"
+     },
+     {
+      "key": "19",
+      "field": "refl",
+      "word": "更深",
+      "s": "那個決定讓你對信仰有什麼更深的理解"
+     },
+     {
+      "key": "ROM1",
+      "field": "resp_B",
+      "word": "成熟",
+      "s": "這是很成熟的理解"
+     },
+     {
+      "key": "ROM9",
+      "field": "resp_C",
+      "word": "成熟",
+      "s": "——這是一種成熟的信仰姿態，不是逃避問題，而是承認有些問題的答案在我們能理解的範圍之外"
+     }
+    ]
+   },
+   "人格診斷": {
+    "hitChapters": 31,
+    "totalHits": 36,
+    "topWords": [
+     [
+      "你其實",
+      13
+     ],
+     [
+      "逃避",
+      9
+     ],
+     [
+      "藉口",
+      6
+     ],
+     [
+      "你只是",
+      5
+     ],
+     [
+      "其實你",
+      2
+     ],
+     [
+      "自欺",
+      1
+     ]
+    ],
+    "examples": [
+     {
+      "key": "JUD1",
+      "field": "refl",
+      "word": "藉口",
+      "s": "猶大本來想寫救恩，卻改成勸大家為真道爭辯，因為有人把神的恩典當成了放縱的藉口"
+     },
+     {
+      "key": "JN1_1",
+      "field": "resp_B",
+      "word": "你其實",
+      "s": "還沒準備好，心裡有點怕——這很正常，攤開從來不容易，會怕表示你其實在乎"
+     },
+     {
+      "key": "GEN25",
+      "field": "q",
+      "word": "你其實",
+      "s": "你有沒有過那種——為了讓眼前的難受快一點結束，把一個你其實很看重、卻不是用得上的東西，很輕易地讓掉的時候"
+     },
+     {
+      "key": "GEN38",
+      "field": "refl",
+      "word": "你其實",
+      "s": "今天可以想一件事：有沒有一件事，你其實知道自己欠了誰一個交代，只是一直沒有講出口"
+     }
+    ]
+   },
+   "默想引導要求": {
+    "hitChapters": 149,
+    "totalHits": 149,
+    "topWords": [
+     [
+      "寫下",
+      78
+     ],
+     [
+      "今天可以",
+      22
+     ],
+     [
+      "試著",
+      15
+     ],
+     [
+      "說出口",
+      8
+     ],
+     [
+      "這一週",
+      5
+     ],
+     [
+      "今天把",
+      4
+     ],
+     [
+      "去做",
+      3
+     ],
+     [
+      "今天找",
+      2
+     ]
+    ],
+    "examples": [
+     {
+      "key": "22",
+      "field": "reflection",
+      "word": "試著",
+      "s": "試著用這個框架想想你的故事——你願意把它寫下來嗎，哪怕只是給自己看"
+     },
+     {
+      "key": "ROM3",
+      "field": "reflection",
+      "word": "試著",
+      "s": "你最近有沒有一個地方，你還在試著「證明自己夠格」被神愛"
+     },
+     {
+      "key": "ROM13",
+      "field": "reflection",
+      "word": "今天可以",
+      "s": "今天可以做什麼具體的小事，朝著那個方向走一步"
+     },
+     {
+      "key": "ROM15",
+      "field": "reflection",
+      "word": "試著",
+      "s": "今天，你願不願意把基督接納你的方式，試著用在那個人身上——哪怕只是心裡先說一聲「我願意試試」"
+     }
+    ]
+   },
+   "應然要求": {
+    "hitChapters": 15,
+    "totalHits": 16,
+    "topWords": [
+     [
+      "一定要",
+      9
+     ],
+     [
+      "應該",
+      5
+     ],
+     [
+      "不可以",
+      2
+     ]
+    ],
+    "examples": [
+     {
+      "key": "EXO2",
+      "field": "q",
+      "word": "應該",
+      "s": "你有沒有過那種歎息了很久，覺得應該沒有人聽見的時候"
+     },
+     {
+      "key": "COR2_2",
+      "field": "resp_C",
+      "word": "應該",
+      "s": "保羅說教會應該——你也值得被安慰"
+     },
+     {
+      "key": "EPH5",
+      "field": "resp_B",
+      "word": "一定要",
+      "s": "今天，挑一件你正在做、但其實沒人逼你做的事，誠實問一句：答案不一定要馬上動手改，光是看見就夠了"
+     },
+     {
+      "key": "PHP4",
+      "field": "refl",
+      "word": "應該",
+      "s": "保羅在獄裡寫下的時候，他自己手腳上應該還銬著鎖鏈"
+     }
+    ]
+   },
+   "羞愧虧欠": {
+    "hitChapters": 14,
+    "totalHits": 16,
+    "topWords": [
+     [
+      "丟臉",
+      5
+     ],
+     [
+      "自責",
+      5
+     ],
+     [
+      "愧疚",
+      2
+     ],
+     [
+      "虧欠",
+      2
+     ],
+     [
+      "內疚",
+      1
+     ],
+     [
+      "羞愧",
+      1
+     ]
+    ],
+    "examples": [
+     {
+      "key": "JN1_3",
+      "field": "q",
+      "word": "自責",
+      "s": "當這種自責冒出來，你比較靠近哪一種"
+     },
+     {
+      "key": "PHP2",
+      "field": "resp_A",
+      "word": "內疚",
+      "s": "今天不必修補整段關係，只做一件最小的事：傳一句訊息，或撥一通電話，問他一句——三秒鐘的動作，比一個禮拜的內疚有用"
+     },
+     {
+      "key": "COL1",
+      "field": "resp_D",
+      "word": "丟臉",
+      "s": "會想等人拉一把，不丟臉——保羅自己也是在監獄裡靠著代禱活下來的"
+     },
+     {
+      "key": "HEB7",
+      "field": "resp_A",
+      "word": "愧疚",
+      "s": "被安慰到，是因為這句話正好接住了你心裡那個一直過不去的愧疚——"
+     }
+    ]
+   }
+  },
+  "sin": {
+   "chaptersWithOwnVoice": 44,
+   "totalOwnVoice": 79,
+   "totalInQuote": 95
+  },
+  "top30ByJudgTotal": [
+   {
+    "chapter": "COR2_11",
+    "hits": 8,
+    "genre": "書信論述",
+    "seen600": 569
+   },
+   {
+    "chapter": "JN1_3",
+    "hits": 8,
+    "genre": "書信論述",
+    "seen600": 872
+   },
+   {
+    "chapter": "COR1_2",
+    "hits": 5,
+    "genre": "書信論述",
+    "seen600": 616
+   },
+   {
+    "chapter": "GEN37",
+    "hits": 5,
+    "genre": "敘事",
+    "seen600": 931
+   },
+   {
+    "chapter": "COR1_11",
+    "hits": 4,
+    "genre": "書信論述",
+    "seen600": 645
+   },
+   {
+    "chapter": "EXO4",
+    "hits": 4,
+    "genre": "敘事",
+    "seen600": 1059
+   },
+   {
+    "chapter": "GEN12",
+    "hits": 4,
+    "genre": "敘事",
+    "seen600": 676
+   },
+   {
+    "chapter": "GEN38",
+    "hits": 4,
+    "genre": "敘事",
+    "seen600": 1145
+   },
+   {
+    "chapter": "JAS5",
+    "hits": 4,
+    "genre": "書信論述",
+    "seen600": 1042
+   },
+   {
+    "chapter": "JUD1",
+    "hits": 4,
+    "genre": "書信論述",
+    "seen600": 935
+   },
+   {
+    "chapter": "18",
+    "hits": 3,
+    "genre": "敘事",
+    "seen600": 514
+   },
+   {
+    "chapter": "COL1",
+    "hits": 3,
+    "genre": "書信論述",
+    "seen600": 739
+   },
+   {
+    "chapter": "COR2_4",
+    "hits": 3,
+    "genre": "書信論述",
+    "seen600": 622
+   },
+   {
+    "chapter": "GEN43",
+    "hits": 3,
+    "genre": "敘事",
+    "seen600": 1015
+   },
+   {
+    "chapter": "HEB4",
+    "hits": 3,
+    "genre": "書信論述",
+    "seen600": 698
+   },
+   {
+    "chapter": "LEV12",
+    "hits": 3,
+    "genre": "律法／條例",
+    "seen600": 839
+   },
+   {
+    "chapter": "LEV14",
+    "hits": 3,
+    "genre": "律法／條例",
+    "seen600": 913
+   },
+   {
+    "chapter": "LEV7",
+    "hits": 3,
+    "genre": "律法／條例",
+    "seen600": 1103
+   },
+   {
+    "chapter": "NUM5",
+    "hits": 3,
+    "genre": "律法／條例",
+    "seen600": 762
+   },
+   {
+    "chapter": "PE1_5",
+    "hits": 3,
+    "genre": "書信論述",
+    "seen600": 902
+   },
+   {
+    "chapter": "COR2_10",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 591
+   },
+   {
+    "chapter": "COR2_2",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 553
+   },
+   {
+    "chapter": "EXO11",
+    "hits": 2,
+    "genre": "敘事",
+    "seen600": 928
+   },
+   {
+    "chapter": "EXO12",
+    "hits": 2,
+    "genre": "敘事",
+    "seen600": 1024
+   },
+   {
+    "chapter": "EXO2",
+    "hits": 2,
+    "genre": "敘事",
+    "seen600": 915
+   },
+   {
+    "chapter": "EXO20",
+    "hits": 2,
+    "genre": "律法／條例",
+    "seen600": 1116
+   },
+   {
+    "chapter": "EXO31",
+    "hits": 2,
+    "genre": "律法／條例",
+    "seen600": 860
+   },
+   {
+    "chapter": "GAL5",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 907
+   },
+   {
+    "chapter": "GEN25",
+    "hits": 2,
+    "genre": "敘事",
+    "seen600": 1011
+   },
+   {
+    "chapter": "GEN9",
+    "hits": 2,
+    "genre": "敘事",
+    "seen600": 808
+   }
+  ],
+  "top10ByCategory": {
+   "應然要求": [
+    {
+     "chapter": "EXO2",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 915
+    },
+    {
+     "chapter": "COL1",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 739
+    },
+    {
+     "chapter": "COR2_2",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 553
+    },
+    {
+     "chapter": "EPH5",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 806
+    },
+    {
+     "chapter": "EXO32",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 1002
+    },
+    {
+     "chapter": "EXO34",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 909
+    },
+    {
+     "chapter": "GEN43",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 1015
+    },
+    {
+     "chapter": "GEN44",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 907
+    },
+    {
+     "chapter": "LEV11",
+     "hits": 1,
+     "genre": "律法／條例",
+     "seen600": 921
+    },
+    {
+     "chapter": "LEV2",
+     "hits": 1,
+     "genre": "律法／條例",
+     "seen600": 732
+    }
+   ],
+   "不足評價": [
+    {
+     "chapter": "JN1_3",
+     "hits": 3,
+     "genre": "書信論述",
+     "seen600": 872
+    },
+    {
+     "chapter": "LEV12",
+     "hits": 3,
+     "genre": "律法／條例",
+     "seen600": 839
+    },
+    {
+     "chapter": "LEV14",
+     "hits": 3,
+     "genre": "律法／條例",
+     "seen600": 913
+    },
+    {
+     "chapter": "LEV7",
+     "hits": 3,
+     "genre": "律法／條例",
+     "seen600": 1103
+    },
+    {
+     "chapter": "18",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 514
+    },
+    {
+     "chapter": "JN1_4",
+     "hits": 2,
+     "genre": "書信論述",
+     "seen600": 829
+    },
+    {
+     "chapter": "LEV5",
+     "hits": 2,
+     "genre": "律法／條例",
+     "seen600": 784
+    },
+    {
+     "chapter": "COR1_2",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 616
+    },
+    {
+     "chapter": "COR2_4",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 622
+    },
+    {
+     "chapter": "EPH2",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 822
+    }
+   ],
+   "自我審判提問": [
+    {
+     "chapter": "COR1_11",
+     "hits": 4,
+     "genre": "書信論述",
+     "seen600": 645
+    },
+    {
+     "chapter": "GEN37",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 931
+    },
+    {
+     "chapter": "11",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 457
+    },
+    {
+     "chapter": "27",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 497
+    },
+    {
+     "chapter": "COR1_12",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 585
+    },
+    {
+     "chapter": "COR2_4",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 622
+    },
+    {
+     "chapter": "EXO1",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 1097
+    },
+    {
+     "chapter": "EXO11",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 928
+    },
+    {
+     "chapter": "EXO12",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 1024
+    },
+    {
+     "chapter": "EXO20",
+     "hits": 1,
+     "genre": "律法／條例",
+     "seen600": 1116
+    }
+   ],
+   "羞愧虧欠": [
+    {
+     "chapter": "JN1_3",
+     "hits": 4,
+     "genre": "書信論述",
+     "seen600": 872
+    },
+    {
+     "chapter": "HEB9",
+     "hits": 2,
+     "genre": "書信論述",
+     "seen600": 820
+    },
+    {
+     "chapter": "NUM5",
+     "hits": 2,
+     "genre": "律法／條例",
+     "seen600": 762
+    },
+    {
+     "chapter": "COL1",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 739
+    },
+    {
+     "chapter": "EXO27",
+     "hits": 1,
+     "genre": "律法／條例",
+     "seen600": 845
+    },
+    {
+     "chapter": "EXO33",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 905
+    },
+    {
+     "chapter": "GEN12",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 676
+    },
+    {
+     "chapter": "GEN32",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 1001
+    },
+    {
+     "chapter": "HEB7",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 1093
+    },
+    {
+     "chapter": "JAS3",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 823
+    }
+   ],
+   "失敗軟弱標籤": [
+    {
+     "chapter": "COR2_11",
+     "hits": 8,
+     "genre": "書信論述",
+     "seen600": 569
+    },
+    {
+     "chapter": "JAS5",
+     "hits": 4,
+     "genre": "書信論述",
+     "seen600": 1042
+    },
+    {
+     "chapter": "COR1_2",
+     "hits": 3,
+     "genre": "書信論述",
+     "seen600": 616
+    },
+    {
+     "chapter": "EXO4",
+     "hits": 3,
+     "genre": "敘事",
+     "seen600": 1059
+    },
+    {
+     "chapter": "COR2_10",
+     "hits": 2,
+     "genre": "書信論述",
+     "seen600": 591
+    },
+    {
+     "chapter": "GEN12",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 676
+    },
+    {
+     "chapter": "GEN9",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 808
+    },
+    {
+     "chapter": "HEB4",
+     "hits": 2,
+     "genre": "書信論述",
+     "seen600": 698
+    },
+    {
+     "chapter": "14",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 466
+    },
+    {
+     "chapter": "17",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 504
+    }
+   ],
+   "人格診斷": [
+    {
+     "chapter": "JUD1",
+     "hits": 3,
+     "genre": "書信論述",
+     "seen600": 935
+    },
+    {
+     "chapter": "GEN25",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 1011
+    },
+    {
+     "chapter": "GEN38",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 1145
+    },
+    {
+     "chapter": "JN1_1",
+     "hits": 2,
+     "genre": "書信論述",
+     "seen600": 800
+    },
+    {
+     "chapter": "22",
+     "hits": 1,
+     "genre": "講道／講論",
+     "seen600": 454
+    },
+    {
+     "chapter": "COL1",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 739
+    },
+    {
+     "chapter": "COL3",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 756
+    },
+    {
+     "chapter": "COR1_1",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 647
+    },
+    {
+     "chapter": "COR1_2",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 616
+    },
+    {
+     "chapter": "COR1_4",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 612
+    }
+   ],
+   "成熟度暗示": [
+    {
+     "chapter": "GEN37",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 931
+    },
+    {
+     "chapter": "GEN38",
+     "hits": 2,
+     "genre": "敘事",
+     "seen600": 1145
+    },
+    {
+     "chapter": "19",
+     "hits": 1,
+     "genre": "敘事",
+     "seen600": 517
+    },
+    {
+     "chapter": "COL2",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 547
+    },
+    {
+     "chapter": "COR1_8",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 597
+    },
+    {
+     "chapter": "COR2_6",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 707
+    },
+    {
+     "chapter": "COR2_9",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 569
+    },
+    {
+     "chapter": "GAL5",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 907
+    },
+    {
+     "chapter": "HEB6",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 973
+    },
+    {
+     "chapter": "JAS1",
+     "hits": 1,
+     "genre": "書信論述",
+     "seen600": 770
+    }
+   ]
+  },
+  "choiceSelfWordsTop10": [
+   {
+    "chapter": "COR2_11",
+    "hits": 4,
+    "genre": "書信論述",
+    "seen600": 569
+   },
+   {
+    "chapter": "GEN48",
+    "hits": 3,
+    "genre": "敘事",
+    "seen600": 838
+   },
+   {
+    "chapter": "18",
+    "hits": 2,
+    "genre": "敘事",
+    "seen600": 514
+   },
+   {
+    "chapter": "COR2_10",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 591
+   },
+   {
+    "chapter": "HEB9",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 820
+   },
+   {
+    "chapter": "ROM13",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 541
+   },
+   {
+    "chapter": "ROM7",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 564
+   },
+   {
+    "chapter": "TH1_4",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 929
+   },
+   {
+    "chapter": "TIM1_6",
+    "hits": 2,
+    "genre": "書信論述",
+    "seen600": 740
+   },
+   {
+    "chapter": "16",
+    "hits": 1,
+    "genre": "敘事",
+    "seen600": 509
+   }
+  ]
+ },
+ "難懂": {
+  "longSentenceChapters": 311,
+  "longSentences": {
+   "n": 315,
+   "min": 0,
+   "p25": 3,
+   "median": 7,
+   "mean": 7.9,
+   "p75": 12,
+   "p90": 15,
+   "max": 20
+  },
+  "maxSentence": {
+   "n": 315,
+   "min": 36,
+   "p25": 55,
+   "median": 66,
+   "mean": 68.4,
+   "p75": 79,
+   "p90": 89,
+   "max": 163
+  },
+  "absDensity": {
+   "n": 315,
+   "min": 0,
+   "p25": 0,
+   "median": 0.2,
+   "mean": 0.4,
+   "p75": 0.5,
+   "p90": 1.1,
+   "max": 4.84
+  },
+  "chaptersWithUnexplainedTerms": 67,
+  "topLongSentence": [
+   {
+    "chapter": "TIT2",
+    "hits": 20,
+    "genre": "書信論述",
+    "seen600": 1222
+   },
+   {
+    "chapter": "PHM1",
+    "hits": 19,
+    "genre": "書信論述",
+    "seen600": 1269
+   },
+   {
+    "chapter": "EXO1",
+    "hits": 18,
+    "genre": "敘事",
+    "seen600": 1097
+   },
+   {
+    "chapter": "GEN40",
+    "hits": 18,
+    "genre": "敘事",
+    "seen600": 946
+   },
+   {
+    "chapter": "PE1_3",
+    "hits": 18,
+    "genre": "書信論述",
+    "seen600": 943
+   },
+   {
+    "chapter": "EXO14",
+    "hits": 17,
+    "genre": "敘事",
+    "seen600": 1131
+   },
+   {
+    "chapter": "EXO15",
+    "hits": 17,
+    "genre": "詩歌",
+    "seen600": 1124
+   },
+   {
+    "chapter": "EXO40",
+    "hits": 17,
+    "genre": "敘事",
+    "seen600": 1126
+   },
+   {
+    "chapter": "EXO9",
+    "hits": 17,
+    "genre": "敘事",
+    "seen600": 884
+   },
+   {
+    "chapter": "GEN43",
+    "hits": 17,
+    "genre": "敘事",
+    "seen600": 1015
+   },
+   {
+    "chapter": "GEN46",
+    "hits": 17,
+    "genre": "敘事",
+    "seen600": 1105
+   },
+   {
+    "chapter": "GEN47",
+    "hits": 17,
+    "genre": "敘事",
+    "seen600": 1029
+   },
+   {
+    "chapter": "HEB7",
+    "hits": 17,
+    "genre": "書信論述",
+    "seen600": 1093
+   },
+   {
+    "chapter": "EXO21",
+    "hits": 16,
+    "genre": "律法／條例",
+    "seen600": 1115
+   },
+   {
+    "chapter": "EXO22",
+    "hits": 16,
+    "genre": "律法／條例",
+    "seen600": 1058
+   }
+  ],
+  "topAbstract": [
+   {
+    "chapter": "ROM3",
+    "absDensity": 4.84
+   },
+   {
+    "chapter": "ROM4",
+    "absDensity": 3.07
+   },
+   {
+    "chapter": "LEV12",
+    "absDensity": 2.26
+   },
+   {
+    "chapter": "COR2_12",
+    "absDensity": 2.25
+   },
+   {
+    "chapter": "EPH1",
+    "absDensity": 1.95
+   },
+   {
+    "chapter": "ROM5",
+    "absDensity": 1.81
+   },
+   {
+    "chapter": "LEV15",
+    "absDensity": 1.81
+   },
+   {
+    "chapter": "NUM19",
+    "absDensity": 1.81
+   },
+   {
+    "chapter": "REV12",
+    "absDensity": 1.79
+   },
+   {
+    "chapter": "22",
+    "absDensity": 1.66
+   },
+   {
+    "chapter": "LEV7",
+    "absDensity": 1.62
+   },
+   {
+    "chapter": "25",
+    "absDensity": 1.61
+   },
+   {
+    "chapter": "15",
+    "absDensity": 1.59
+   },
+   {
+    "chapter": "ROM6",
+    "absDensity": 1.47
+   },
+   {
+    "chapter": "ROM2",
+    "absDensity": 1.41
+   }
+  ]
+ },
+ "文體不確定章數": 49,
+ "代表章": [
+  {
+   "chapter": "GEN22",
+   "genre": "敘事",
+   "genreConf": "high",
+   "total": 1957,
+   "seen600_avg": 1235,
+   "seen600_pctile": 100,
+   "L_scene": 225,
+   "L_refl": 432,
+   "judgTotal": 1,
+   "judg_pctile": 89,
+   "sinOwnVoice": 0,
+   "sinInQuote": 0,
+   "respTaskLast": 4,
+   "longSentences": 14,
+   "absDensity": 0.21,
+   "unexplainedTerms": 1,
+   "unexplainedList": "燔祭",
+   "quotaLooksOk": 0,
+   "hasHard": false
+  },
+  {
+   "chapter": "EXO15",
+   "genre": "詩歌",
+   "genreConf": "high",
+   "total": 2537,
+   "seen600_avg": 1124,
+   "seen600_pctile": 98,
+   "L_scene": 132,
+   "L_refl": 376,
+   "judgTotal": 1,
+   "judg_pctile": 89,
+   "sinOwnVoice": 0,
+   "sinInQuote": 0,
+   "respTaskLast": 2,
+   "longSentences": 17,
+   "absDensity": 0,
+   "unexplainedTerms": 0,
+   "unexplainedList": "",
+   "quotaLooksOk": 1,
+   "hasHard": true
+  },
+  {
+   "chapter": "LEV13",
+   "genre": "律法／條例",
+   "genreConf": "high",
+   "total": 2028,
+   "seen600_avg": 981,
+   "seen600_pctile": 85,
+   "L_scene": 98,
+   "L_refl": 324,
+   "judgTotal": 1,
+   "judg_pctile": 89,
+   "sinOwnVoice": 1,
+   "sinInQuote": 0,
+   "respTaskLast": 0,
+   "longSentences": 11,
+   "absDensity": 0.96,
+   "unexplainedTerms": 0,
+   "unexplainedList": "",
+   "quotaLooksOk": 0,
+   "hasHard": true
+  },
+  {
+   "chapter": "GEN36",
+   "genre": "族譜／名單",
+   "genreConf": "high",
+   "total": 1849,
+   "seen600_avg": 931,
+   "seen600_pctile": 77,
+   "L_scene": 154,
+   "L_refl": 285,
+   "judgTotal": 0,
+   "judg_pctile": 59,
+   "sinOwnVoice": 0,
+   "sinInQuote": 0,
+   "respTaskLast": 2,
+   "longSentences": 15,
+   "absDensity": 0.58,
+   "unexplainedTerms": 1,
+   "unexplainedList": "揀選",
+   "quotaLooksOk": 1,
+   "hasHard": true
+  },
+  {
+   "chapter": "ROM9",
+   "genre": "書信論述",
+   "genreConf": "high",
+   "total": 1079,
+   "seen600_avg": 598,
+   "seen600_pctile": 26,
+   "L_scene": 92,
+   "L_refl": 104,
+   "judgTotal": 2,
+   "judg_pctile": 94,
+   "sinOwnVoice": 0,
+   "sinInQuote": 0,
+   "respTaskLast": 0,
+   "longSentences": 4,
+   "absDensity": 0.83,
+   "unexplainedTerms": 2,
+   "unexplainedList": "揀選、彌賽亞",
+   "quotaLooksOk": 0,
+   "hasHard": false
+  },
+  {
+   "chapter": "REV18",
+   "genre": "異象／啟示",
+   "genreConf": "high",
+   "total": 1083,
+   "seen600_avg": 518,
+   "seen600_pctile": 10,
+   "L_scene": 96,
+   "L_refl": 140,
+   "judgTotal": 0,
+   "judg_pctile": 59,
+   "sinOwnVoice": 0,
+   "sinInQuote": 2,
+   "respTaskLast": 1,
+   "longSentences": 2,
+   "absDensity": 0.32,
+   "unexplainedTerms": 0,
+   "unexplainedList": "",
+   "quotaLooksOk": 0,
+   "hasHard": false
+  }
+ ],
+ "priorityTop40": [
+  {
+   "chapter": "LEV7",
+   "priority": 9.15,
+   "genre": "律法／條例",
+   "seen600": 1103,
+   "judgTotal": 3,
+   "longSentences": 14,
+   "respTaskLast": 3,
+   "unexplained": "立約、贖罪、燔祭、素祭、平安祭、贖愆祭",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "JN1_3",
+   "priority": 8.46,
+   "genre": "書信論述",
+   "seen600": 872,
+   "judgTotal": 8,
+   "longSentences": 10,
+   "respTaskLast": 0,
+   "unexplained": "",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "GEN37",
+   "priority": 8.3,
+   "genre": "敘事",
+   "seen600": 931,
+   "judgTotal": 5,
+   "longSentences": 16,
+   "respTaskLast": 3,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN38",
+   "priority": 7.79,
+   "genre": "敘事",
+   "seen600": 1145,
+   "judgTotal": 4,
+   "longSentences": 16,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN22",
+   "priority": 7.5,
+   "genre": "敘事",
+   "seen600": 1235,
+   "judgTotal": 1,
+   "longSentences": 14,
+   "respTaskLast": 4,
+   "unexplained": "燔祭",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "EXO4",
+   "priority": 7.1,
+   "genre": "敘事",
+   "seen600": 1059,
+   "judgTotal": 4,
+   "longSentences": 12,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "JAS5",
+   "priority": 6.42,
+   "genre": "書信論述",
+   "seen600": 1042,
+   "judgTotal": 4,
+   "longSentences": 15,
+   "respTaskLast": 0,
+   "unexplained": "代求",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "JUD1",
+   "priority": 6.13,
+   "genre": "書信論述",
+   "seen600": 935,
+   "judgTotal": 4,
+   "longSentences": 13,
+   "respTaskLast": 1,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN12",
+   "priority": 6.01,
+   "genre": "敘事",
+   "seen600": 676,
+   "judgTotal": 4,
+   "longSentences": 2,
+   "respTaskLast": 3,
+   "unexplained": "揀選",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "COR2_11",
+   "priority": 5.88,
+   "genre": "書信論述",
+   "seen600": 569,
+   "judgTotal": 8,
+   "longSentences": 3,
+   "respTaskLast": 0,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "EXO12",
+   "priority": 5.44,
+   "genre": "敘事",
+   "seen600": 1024,
+   "judgTotal": 2,
+   "longSentences": 15,
+   "respTaskLast": 3,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "LEV12",
+   "priority": 5.41,
+   "genre": "律法／條例",
+   "seen600": 839,
+   "judgTotal": 3,
+   "longSentences": 6,
+   "respTaskLast": 0,
+   "unexplained": "贖罪、燔祭",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "EXO20",
+   "priority": 5.34,
+   "genre": "律法／條例",
+   "seen600": 1116,
+   "judgTotal": 2,
+   "longSentences": 15,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "HEB9",
+   "priority": 5.28,
+   "genre": "書信論述",
+   "seen600": 820,
+   "judgTotal": 2,
+   "longSentences": 10,
+   "respTaskLast": 3,
+   "unexplained": "末世",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN43",
+   "priority": 5.27,
+   "genre": "敘事",
+   "seen600": 1015,
+   "judgTotal": 3,
+   "longSentences": 17,
+   "respTaskLast": 1,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "EXO24",
+   "priority": 4.95,
+   "genre": "敘事",
+   "seen600": 992,
+   "judgTotal": 1,
+   "longSentences": 14,
+   "respTaskLast": 3,
+   "unexplained": "立約",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "EXO36",
+   "priority": 4.55,
+   "genre": "律法／條例",
+   "seen600": 1088,
+   "judgTotal": 0,
+   "longSentences": 14,
+   "respTaskLast": 4,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN33",
+   "priority": 4.54,
+   "genre": "敘事",
+   "seen600": 989,
+   "judgTotal": 0,
+   "longSentences": 16,
+   "respTaskLast": 4,
+   "unexplained": "和好",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "EXO15",
+   "priority": 4.53,
+   "genre": "詩歌",
+   "seen600": 1124,
+   "judgTotal": 1,
+   "longSentences": 17,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "TIT2",
+   "priority": 4.52,
+   "genre": "書信論述",
+   "seen600": 1222,
+   "judgTotal": 0,
+   "longSentences": 20,
+   "respTaskLast": 0,
+   "unexplained": "",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "GEN35",
+   "priority": 4.46,
+   "genre": "敘事",
+   "seen600": 1030,
+   "judgTotal": 0,
+   "longSentences": 15,
+   "respTaskLast": 3,
+   "unexplained": "彌賽亞",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "LEV14",
+   "priority": 4.46,
+   "genre": "律法／條例",
+   "seen600": 913,
+   "judgTotal": 3,
+   "longSentences": 10,
+   "respTaskLast": 1,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN25",
+   "priority": 4.18,
+   "genre": "敘事",
+   "seen600": 1011,
+   "judgTotal": 2,
+   "longSentences": 16,
+   "respTaskLast": 1,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "EXO40",
+   "priority": 4.08,
+   "genre": "敘事",
+   "seen600": 1126,
+   "judgTotal": 0,
+   "longSentences": 17,
+   "respTaskLast": 1,
+   "unexplained": "代求",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "PHM1",
+   "priority": 4.07,
+   "genre": "書信論述",
+   "seen600": 1269,
+   "judgTotal": 0,
+   "longSentences": 19,
+   "respTaskLast": 0,
+   "unexplained": "和好",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "HEB7",
+   "priority": 3.98,
+   "genre": "書信論述",
+   "seen600": 1093,
+   "judgTotal": 1,
+   "longSentences": 17,
+   "respTaskLast": 0,
+   "unexplained": "代求",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "HEB4",
+   "priority": 3.96,
+   "genre": "書信論述",
+   "seen600": 698,
+   "judgTotal": 3,
+   "longSentences": 6,
+   "respTaskLast": 3,
+   "unexplained": "",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "EXO22",
+   "priority": 3.96,
+   "genre": "律法／條例",
+   "seen600": 1058,
+   "judgTotal": 1,
+   "longSentences": 16,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GAL5",
+   "priority": 3.93,
+   "genre": "書信論述",
+   "seen600": 907,
+   "judgTotal": 2,
+   "longSentences": 14,
+   "respTaskLast": 0,
+   "unexplained": "和好",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "GEN49",
+   "priority": 3.86,
+   "genre": "詩歌",
+   "seen600": 1047,
+   "judgTotal": 1,
+   "longSentences": 14,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "EXO1",
+   "priority": 3.8,
+   "genre": "敘事",
+   "seen600": 1097,
+   "judgTotal": 1,
+   "longSentences": 18,
+   "respTaskLast": 0,
+   "unexplained": "",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "EXO9",
+   "priority": 3.78,
+   "genre": "敘事",
+   "seen600": 884,
+   "judgTotal": 1,
+   "longSentences": 17,
+   "respTaskLast": 3,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "EXO11",
+   "priority": 3.75,
+   "genre": "敘事",
+   "seen600": 928,
+   "judgTotal": 2,
+   "longSentences": 13,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "PE1_5",
+   "priority": 3.7,
+   "genre": "書信論述",
+   "seen600": 902,
+   "judgTotal": 3,
+   "longSentences": 15,
+   "respTaskLast": 0,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN46",
+   "priority": 3.68,
+   "genre": "敘事",
+   "seen600": 1105,
+   "judgTotal": 0,
+   "longSentences": 17,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "TIM2_4",
+   "priority": 3.65,
+   "genre": "書信論述",
+   "seen600": 1209,
+   "judgTotal": 1,
+   "longSentences": 14,
+   "respTaskLast": 0,
+   "unexplained": "",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "EXO18",
+   "priority": 3.65,
+   "genre": "敘事",
+   "seen600": 896,
+   "judgTotal": 0,
+   "longSentences": 13,
+   "respTaskLast": 3,
+   "unexplained": "揀選",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "COR1_2",
+   "priority": 3.64,
+   "genre": "書信論述",
+   "seen600": 616,
+   "judgTotal": 5,
+   "longSentences": 5,
+   "respTaskLast": 0,
+   "unexplained": "",
+   "quotaOk": 1
+  },
+  {
+   "chapter": "GEN40",
+   "priority": 3.61,
+   "genre": "敘事",
+   "seen600": 946,
+   "judgTotal": 1,
+   "longSentences": 18,
+   "respTaskLast": 1,
+   "unexplained": "",
+   "quotaOk": 0
+  },
+  {
+   "chapter": "EXO32",
+   "priority": 3.6,
+   "genre": "敘事",
+   "seen600": 1002,
+   "judgTotal": 1,
+   "longSentences": 16,
+   "respTaskLast": 2,
+   "unexplained": "",
+   "quotaOk": 1
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+home load ms 123 bytes 2641772
+[["content.js",1711025],["art/dawn.webp",471325],["art/wordmark.webp",177944],["style.css",46485],["art/icon-cloud.webp",21314],["core.js",17870],["verses.js",17336],["art/avatar.webp",17314],["art/icon-census.webp",14210],["scenes.js",13050],["main.js",12431],["library.js",12185]]
+home has 累積 false | 天 false
+ACT10 read ["10:28","就對他們說：「你們知道，猶太人和別國的人親近來往本是不合例的，但神已經指示我，無論甚麼人都不可看作俗",false,6,false]
+ROM8 fast ["8:1","如今，那些在基督耶穌裏的就不定罪了。",false,6,false]
+NUM6 read ["6:24","願耶和華賜福給你，保護你。",true,3,false]
+inventory: 裝備與稱號 | 曠野呼聲 | 🏺 哥尼流的香爐　使徒行傳 第10章 | 「你的禱告和你的賙濟達到神面前」 | 試穿回到經文 | 🥼 異象的白袍　使徒行傳 第10章 | 原引文待校訂，可回到這章讀經。 | 試穿回到經文 | ✉️ 求情的書信　腓利門書 第1章 | 「你若以我為同伴，就收納他，如同收納我一樣。」 | 試穿回到經文 | 🥾 啟程者　創 12:1 | 「你要離開本地、本族、父家，往我所要指示你的地去。」 | 試穿
+readbadge xp before/after1/after-reselect [ 50, 65, 65 ]
+record after mood {"date":"2026-12-20","timeOfDay":"morning","hasReflection":false,"hasRead":false} Q:{}

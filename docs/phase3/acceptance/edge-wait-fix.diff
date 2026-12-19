@@ -1,0 +1,4 @@
+35c35
+<  eq(tab.url(),link)
+---
+>  await tab.waitForURL(link,{timeout:20000});eq(tab.url(),link)

@@ -1,0 +1,1169 @@
+{
+ "scripture": [
+  {
+   "key": "GEN22",
+   "field": "verse",
+   "ref": "創世記 22:8",
+   "quote": "亞伯拉罕說：「我兒，神必自己預備作燔祭的羊羔。」於是二人同行。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "22:8",
+   "isNew": false
+  },
+  {
+   "key": "GEN22",
+   "field": "baseItem.desc",
+   "ref": "(本章)",
+   "quote": "亞伯拉罕舉目觀看，不料，有一隻公羊，兩角扣在稠密的小樹中。亞伯拉罕就取了那隻公羊來，獻為燔祭，代替他的兒子。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "22:13",
+   "isNew": false
+  },
+  {
+   "key": "GEN22",
+   "field": "bonusItem.desc",
+   "ref": "(本章)",
+   "quote": "亞伯拉罕給那地方起名叫「耶和華以勒」，直到今日人還說：「在耶和華的山上必有預備。」",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "22:14",
+   "isNew": false
+  },
+  {
+   "key": "GEN22",
+   "field": "responses.A",
+   "ref": "22:8",
+   "quote": "於是二人同行。",
+   "verdict": "PASS_SENTENCE",
+   "detail": "22:8 節內完整句",
+   "found": "22:8",
+   "isNew": true
+  },
+  {
+   "key": "GEN22",
+   "field": "responses.B",
+   "ref": "22:7",
+   "quote": "父親哪！",
+   "verdict": "PASS_SENTENCE",
+   "detail": "22:7 節內完整句",
+   "found": "22:7",
+   "isNew": true
+  },
+  {
+   "key": "EXO15",
+   "field": "verse",
+   "ref": "出埃及記 15:22",
+   "quote": "摩西領以色列人從紅海往前行，到了書珥的曠野，在曠野走了三天，找不著水。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "15:22",
+   "isNew": false
+  },
+  {
+   "key": "EXO15",
+   "field": "baseItem.desc",
+   "ref": "(本章)",
+   "quote": "耶和華是我的力量，我的詩歌，也成了我的拯救。",
+   "verdict": "PASS_SENTENCE",
+   "detail": "15:2 節內完整句",
+   "found": "15:2",
+   "isNew": false
+  },
+  {
+   "key": "EXO15",
+   "field": "bonusItem.desc",
+   "ref": "(本章)",
+   "quote": "摩西呼求耶和華，耶和華指示他一棵樹。他把樹丟在水裡，水就變甜了。",
+   "verdict": "PASS_SENTENCE",
+   "detail": "15:25 節內完整句",
+   "found": "15:25",
+   "isNew": false
+  },
+  {
+   "key": "EXO15",
+   "field": "interact.items.e",
+   "ref": "15:24",
+   "quote": "我們喝甚麼呢？",
+   "verdict": "PASS_SENTENCE",
+   "detail": "15:24 節內完整句",
+   "found": "15:24",
+   "isNew": true
+  },
+  {
+   "key": "EXO15",
+   "field": "interact.ref",
+   "ref": "15:1",
+   "quote": "摩西和以色列人在岸邊唱歌",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "EXO15",
+   "field": "interact.ref",
+   "ref": "15:20",
+   "quote": "米利暗拿著鼓，眾婦女跳舞",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "EXO15",
+   "field": "interact.ref",
+   "ref": "15:22",
+   "quote": "在曠野走了三天，找不著水",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "EXO15",
+   "field": "interact.ref",
+   "ref": "15:23",
+   "quote": "到了瑪拉，水是苦的",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "EXO15",
+   "field": "interact.ref",
+   "ref": "15:24",
+   "quote": "百姓說「我們喝甚麼呢？」",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "EXO15",
+   "field": "interact.ref",
+   "ref": "15:25",
+   "quote": "樹丟進水裡，水變甜了",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "LEV13",
+   "field": "verse",
+   "ref": "利未記 13:6",
+   "quote": "第七天，祭司要再察看他，若災病發暗，而且沒有在皮上發散，祭司要定他為潔淨，原來是癬；那人就要洗衣服，得為潔淨。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "13:6",
+   "isNew": false
+  },
+  {
+   "key": "LEV13",
+   "field": "baseItem.desc",
+   "ref": "(本章)",
+   "quote": "所洗的衣服，或是經，或是緯，或是皮子做的甚麼物件，若災病離開了，要再洗，就潔淨了。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "13:58",
+   "isNew": false
+  },
+  {
+   "key": "LEV13",
+   "field": "bonusItem.desc",
+   "ref": "(本章)",
+   "quote": "耶和華曉諭摩西、亞倫說：",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "13:1",
+   "isNew": false
+  },
+  {
+   "key": "LEV13",
+   "field": "responses.B",
+   "ref": "13:40",
+   "quote": "人頭上的髮若掉了，他不過是頭禿，還是潔淨。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "13:40",
+   "isNew": true
+  },
+  {
+   "key": "GEN36",
+   "field": "verse",
+   "ref": "創世記 36:1",
+   "quote": "以掃就是以東，他的後代記在下面。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "36:1",
+   "isNew": false
+  },
+  {
+   "key": "GEN36",
+   "field": "baseItem.desc",
+   "ref": "(本章)",
+   "quote": "以掃帶著他的妻子、兒女，與家中一切的人口，並他的牛羊、牲畜，和一切貨財，就是他在迦南地所得的，往別處去，離了他兄弟雅各。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "36:6",
+   "isNew": false
+  },
+  {
+   "key": "GEN36",
+   "field": "bonusItem.desc",
+   "ref": "(本章)",
+   "quote": "於是以掃住在西珥山裏；以掃就是以東。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "36:8",
+   "isNew": false
+  },
+  {
+   "key": "GEN36",
+   "field": "responses.A",
+   "ref": "36:8",
+   "quote": "以掃就是以東。",
+   "verdict": "PASS_SENTENCE",
+   "detail": "36:8 節內完整句",
+   "found": "36:8",
+   "isNew": true
+  },
+  {
+   "key": "GEN36",
+   "field": "responses.C",
+   "ref": "36:31",
+   "quote": "以色列人未有君王治理以先，在以東地作王的記在下面。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "36:31",
+   "isNew": true
+  },
+  {
+   "key": "ROM9",
+   "field": "verse",
+   "ref": "羅馬書 9:16",
+   "quote": "據此看來，這不在乎那定意的，也不在乎那奔跑的，只在乎發憐憫的神。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "9:16",
+   "isNew": true
+  },
+  {
+   "key": "ROM9",
+   "field": "baseItem.desc",
+   "ref": "(本章)",
+   "quote": "受造之物豈能對造他的說：你為甚麼這樣造我呢？",
+   "verdict": "PASS_SENTENCE",
+   "detail": "9:20 節內完整句",
+   "found": "9:20",
+   "isNew": true
+  },
+  {
+   "key": "ROM9",
+   "field": "bonusItem.desc",
+   "ref": "(本章)",
+   "quote": "又要將他豐盛的榮耀彰顯在那蒙憐憫、早預備得榮耀的器皿上。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "9:23",
+   "isNew": false
+  },
+  {
+   "key": "ROM9",
+   "field": "guide.hard[1]",
+   "ref": "9:13",
+   "quote": "雅各是我所愛的；以掃是我所惡的。",
+   "verdict": "PASS_SENTENCE",
+   "detail": "9:13 節內完整句",
+   "found": "9:13",
+   "isNew": true
+  },
+  {
+   "key": "ROM9",
+   "field": "responses.A",
+   "ref": "9:19",
+   "quote": "他為甚麼還指責人呢？有誰抗拒他的旨意呢？",
+   "verdict": "PASS_SENTENCE",
+   "detail": "9:19 節內完整句",
+   "found": "9:19",
+   "isNew": true
+  },
+  {
+   "key": "ROM9",
+   "field": "responses.B",
+   "ref": "9:14",
+   "quote": "難道神有甚麼不公平嗎？",
+   "verdict": "PASS_SENTENCE",
+   "detail": "9:14 節內完整句",
+   "found": "9:14",
+   "isNew": true
+  },
+  {
+   "key": "ROM9",
+   "field": "responses.D",
+   "ref": "9:3",
+   "quote": "為我弟兄，我骨肉之親，就是自己被咒詛，與基督分離，我也願意。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "9:3",
+   "isNew": true
+  },
+  {
+   "key": "REV18",
+   "field": "verse",
+   "ref": "啟示錄 18:4-5",
+   "quote": "我又聽見從天上有聲音說：我的民哪，你們要從那城出來，免得與她一同有罪，受她所受的災殃；因她的罪惡滔天；她的不義，神已經想起來了。",
+   "verdict": "PASS_WHOLE",
+   "detail": "完整 2 節",
+   "found": "18:4,5",
+   "isNew": false
+  },
+  {
+   "key": "REV18",
+   "field": "baseItem.desc",
+   "ref": "(本章)",
+   "quote": "天哪，眾聖徒、眾使徒、眾先知啊，你們都要因她歡喜，因為神已經在她身上伸了你們的冤。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "18:20",
+   "isNew": false
+  },
+  {
+   "key": "REV18",
+   "field": "bonusItem.desc",
+   "ref": "(本章)",
+   "quote": "此後，我看見另有一位有大權柄的天使從天降下，地就因他的榮耀發光。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "18:1",
+   "isNew": false
+  },
+  {
+   "key": "REV18",
+   "field": "interact.ref",
+   "ref": "18:1-2",
+   "quote": "有大權柄的天使↔宣告大城傾倒了",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "REV18",
+   "field": "interact.ref",
+   "ref": "18:4",
+   "quote": "天上另有聲音↔叫神的民從城裡出來",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "REV18",
+   "field": "interact.ref",
+   "ref": "18:9-19",
+   "quote": "君王、客商、船主↔遠遠站著哀哭",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "REV18",
+   "field": "interact.ref",
+   "ref": "18:21",
+   "quote": "大力的天使↔把大磨石扔在海裡",
+   "verdict": "REF_OK",
+   "detail": "節號存在於本章（內容為轉述，不加引號）",
+   "isNew": true
+  },
+  {
+   "key": "JN1_3",
+   "field": "verse",
+   "ref": "約翰一書 3:18",
+   "quote": "小子們哪，我們相愛，不要只在言語和舌頭上，總要在行為和誠實上。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "3:18",
+   "isNew": false
+  },
+  {
+   "key": "JN1_3",
+   "field": "baseItem.desc",
+   "ref": "(本章)",
+   "quote": "你看父賜給我們是何等的慈愛，使我們得稱為神的兒女；我們也真是他的兒女。世人所以不認識我們，是因未曾認識他。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "3:1",
+   "isNew": false
+  },
+  {
+   "key": "JN1_3",
+   "field": "bonusItem.desc",
+   "ref": "(本章)",
+   "quote": "我們的心若責備我們，神比我們的心大，一切事沒有不知道的。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "3:20",
+   "isNew": false
+  },
+  {
+   "key": "JN1_3",
+   "field": "responses.A",
+   "ref": "3:19",
+   "quote": "從此就知道我們是屬真理的，並且我們的心在神面前可以安穩。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "3:19",
+   "isNew": true
+  },
+  {
+   "key": "JN1_3",
+   "field": "responses.B",
+   "ref": "3:20",
+   "quote": "我們的心若責備我們，神比我們的心大，一切事沒有不知道的。",
+   "verdict": "PASS_WHOLE",
+   "detail": "整節",
+   "found": "3:20",
+   "isNew": true
+  },
+  {
+   "key": "JN1_3",
+   "field": "responses.D",
+   "ref": "3:1",
+   "quote": "你看父賜給我們是何等的慈愛，使我們得稱為神的兒女；我們也真是他的兒女。",
+   "verdict": "PASS_SENTENCE",
+   "detail": "3:1 節內完整句",
+   "found": "3:1",
+   "isNew": true
+  }
+ ],
+ "unregistered": [
+  {
+   "key": "GEN22",
+   "field": "outline",
+   "quote": "我在這裡",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "GEN22",
+   "field": "outline",
+   "quote": "燔祭的羊羔在哪裡呢",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "GEN22",
+   "field": "outline",
+   "quote": "神必自己預備",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "GEN22",
+   "field": "outline",
+   "quote": "耶和華以勒",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "EXO15",
+   "field": "outline",
+   "quote": "將馬和騎馬的投在海中",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "EXO15",
+   "field": "outline",
+   "quote": "耶和華是我的力量，我的詩歌，也成了我的拯救。",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "EXO15",
+   "field": "outline",
+   "quote": "你憑慈愛領了你所贖的百姓；你憑能力引他們到了你的聖所。",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "EXO15",
+   "field": "outline",
+   "quote": "耶和華必作王，直到永永遠遠",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "EXO15",
+   "field": "hard",
+   "quote": "因為水苦，所以那地名叫瑪拉。",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "EXO15",
+   "field": "hard",
+   "quote": "生病就是做錯了什麼",
+   "status": "登記為非經文（V7 白名單）"
+  },
+  {
+   "key": "LEV13",
+   "field": "outline",
+   "quote": "原來是癬",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "LEV13",
+   "field": "outline",
+   "quote": "不潔淨了！不潔淨了！",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "LEV13",
+   "field": "hard",
+   "quote": "察看→看不準就等七天→再察看→宣告",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "LEV13",
+   "field": "hard",
+   "quote": "大痲瘋",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "LEV13",
+   "field": "hard",
+   "quote": "定他為潔淨／不潔淨",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "GEN36",
+   "field": "hard",
+   "quote": "有記下來",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "GEN36",
+   "field": "hard",
+   "quote": "⋯死了，⋯接續他作王",
+   "status": "沿用舊欄位（未改寫，不在本次範圍）"
+  },
+  {
+   "key": "ROM9",
+   "field": "responses",
+   "quote": "憐憫",
+   "status": "登記為非經文（V7 白名單）"
+  }
+ ],
+ "frozen": [
+  {
+   "key": "GEN22",
+   "rev": 1,
+   "choicesSame": true,
+   "responsesSame": false,
+   "qSame": false,
+   "reflTitleSame": true,
+   "reflSame": false,
+   "interactAdded": false,
+   "baseDescSame": true,
+   "bonusDescSame": true,
+   "verseSame": true,
+   "frozenBreaks": [],
+   "needsRev": true
+  },
+  {
+   "key": "EXO15",
+   "rev": 1,
+   "choicesSame": true,
+   "responsesSame": true,
+   "qSame": true,
+   "reflTitleSame": true,
+   "reflSame": false,
+   "interactAdded": true,
+   "baseDescSame": true,
+   "bonusDescSame": true,
+   "verseSame": true,
+   "frozenBreaks": [],
+   "needsRev": true
+  },
+  {
+   "key": "LEV13",
+   "rev": 1,
+   "choicesSame": true,
+   "responsesSame": false,
+   "qSame": false,
+   "reflTitleSame": true,
+   "reflSame": false,
+   "interactAdded": false,
+   "baseDescSame": true,
+   "bonusDescSame": true,
+   "verseSame": true,
+   "frozenBreaks": [],
+   "needsRev": true
+  },
+  {
+   "key": "GEN36",
+   "rev": 1,
+   "choicesSame": false,
+   "responsesSame": false,
+   "qSame": false,
+   "reflTitleSame": false,
+   "reflSame": false,
+   "interactAdded": false,
+   "baseDescSame": true,
+   "bonusDescSame": true,
+   "verseSame": true,
+   "frozenBreaks": [],
+   "needsRev": true
+  },
+  {
+   "key": "ROM9",
+   "rev": 1,
+   "choicesSame": false,
+   "responsesSame": false,
+   "qSame": false,
+   "reflTitleSame": false,
+   "reflSame": false,
+   "interactAdded": false,
+   "baseDescSame": false,
+   "bonusDescSame": true,
+   "verseSame": false,
+   "frozenBreaks": [],
+   "needsRev": true
+  },
+  {
+   "key": "REV18",
+   "rev": 1,
+   "choicesSame": true,
+   "responsesSame": true,
+   "qSame": true,
+   "reflTitleSame": true,
+   "reflSame": false,
+   "interactAdded": true,
+   "baseDescSame": true,
+   "bonusDescSame": true,
+   "verseSame": true,
+   "frozenBreaks": [],
+   "needsRev": true
+  },
+  {
+   "key": "JN1_3",
+   "rev": 1,
+   "choicesSame": false,
+   "responsesSame": false,
+   "qSame": false,
+   "reflTitleSame": true,
+   "reflSame": false,
+   "interactAdded": false,
+   "baseDescSame": true,
+   "bonusDescSame": true,
+   "verseSame": true,
+   "frozenBreaks": [],
+   "needsRev": true
+  }
+ ],
+ "shape": [
+  {
+   "key": "GEN22",
+   "issues": []
+  },
+  {
+   "key": "EXO15",
+   "issues": []
+  },
+  {
+   "key": "LEV13",
+   "issues": []
+  },
+  {
+   "key": "GEN36",
+   "issues": []
+  },
+  {
+   "key": "ROM9",
+   "issues": []
+  },
+  {
+   "key": "REV18",
+   "issues": []
+  },
+  {
+   "key": "JN1_3",
+   "issues": []
+  }
+ ],
+ "counts": {
+  "GEN22": {
+   "old": {
+    "seenAvg": 1235,
+    "seenMax": 1262,
+    "withVerseAvg": 1268,
+    "fields": {
+     "intro": 282,
+     "focus": 41,
+     "scene": 225,
+     "reflection": 432,
+     "hard": 0,
+     "outline": 204,
+     "verse": 33,
+     "q": 59,
+     "choices": [
+      20,
+      11,
+      17,
+      21
+     ],
+     "responses": [
+      154,
+      104,
+      127,
+      124
+     ]
+    }
+   },
+   "new": {
+    "seenAvg": 458,
+    "seenMax": 471,
+    "withVerseAvg": 491,
+    "fields": {
+     "intro": 144,
+     "focus": 27,
+     "scene": 52,
+     "reflection": 41,
+     "hard": 156,
+     "outline": 204,
+     "verse": 33,
+     "q": 43,
+     "choices": [
+      20,
+      11,
+      17,
+      21
+     ],
+     "responses": [
+      76,
+      85,
+      95,
+      70
+     ]
+    }
+   }
+  },
+  "EXO15": {
+   "old": {
+    "seenAvg": 1124,
+    "seenMax": 1132,
+    "withVerseAvg": 1161,
+    "fields": {
+     "intro": 200,
+     "focus": 54,
+     "scene": 132,
+     "reflection": 376,
+     "hard": 247,
+     "outline": 548,
+     "verse": 37,
+     "q": 80,
+     "choices": [
+      23,
+      28,
+      28,
+      30
+     ],
+     "responses": [
+      171,
+      170,
+      181,
+      170
+     ]
+    }
+   },
+   "new": {
+    "seenAvg": 386,
+    "seenMax": 386,
+    "withVerseAvg": 423,
+    "fields": {
+     "intro": 110,
+     "focus": 30,
+     "scene": 38,
+     "reflection": 38,
+     "hard": 237,
+     "outline": 548,
+     "verse": 37,
+     "prompt": 29,
+     "items": [
+      12,
+      12,
+      12,
+      9,
+      12,
+      10
+     ],
+     "doneText": 57,
+     "hint": 17
+    }
+   }
+  },
+  "LEV13": {
+   "old": {
+    "seenAvg": 981,
+    "seenMax": 1012,
+    "withVerseAvg": 1038,
+    "fields": {
+     "intro": 174,
+     "focus": 50,
+     "scene": 98,
+     "reflection": 324,
+     "hard": 183,
+     "outline": 313,
+     "verse": 57,
+     "q": 87,
+     "choices": [
+      26,
+      24,
+      29,
+      25
+     ],
+     "responses": [
+      175,
+      125,
+      135,
+      141
+     ]
+    }
+   },
+   "new": {
+    "seenAvg": 454,
+    "seenMax": 459,
+    "withVerseAvg": 511,
+    "fields": {
+     "intro": 121,
+     "focus": 24,
+     "scene": 50,
+     "reflection": 42,
+     "hard": 183,
+     "outline": 313,
+     "verse": 57,
+     "q": 41,
+     "choices": [
+      26,
+      24,
+      29,
+      25
+     ],
+     "responses": [
+      77,
+      65,
+      69,
+      77
+     ]
+    }
+   }
+  },
+  "GEN36": {
+   "old": {
+    "seenAvg": 931,
+    "seenMax": 948,
+    "withVerseAvg": 949,
+    "fields": {
+     "intro": 146,
+     "focus": 32,
+     "scene": 154,
+     "reflection": 285,
+     "hard": 117,
+     "outline": 287,
+     "verse": 18,
+     "q": 80,
+     "choices": [
+      29,
+      29,
+      17,
+      22
+     ],
+     "responses": [
+      154,
+      124,
+      126,
+      143
+     ]
+    }
+   },
+   "new": {
+    "seenAvg": 383,
+    "seenMax": 388,
+    "withVerseAvg": 401,
+    "fields": {
+     "intro": 124,
+     "focus": 32,
+     "scene": 39,
+     "reflection": 43,
+     "hard": 117,
+     "outline": 287,
+     "verse": 18,
+     "q": 42,
+     "choices": [
+      14,
+      13,
+      17,
+      11
+     ],
+     "responses": [
+      40,
+      50,
+      53,
+      48
+     ]
+    }
+   }
+  },
+  "ROM9": {
+   "old": {
+    "seenAvg": 598,
+    "seenMax": 608,
+    "withVerseAvg": 637,
+    "fields": {
+     "intro": 102,
+     "focus": 45,
+     "scene": 92,
+     "reflection": 104,
+     "hard": 0,
+     "outline": 136,
+     "verse": 39,
+     "q": 40,
+     "choices": [
+      29,
+      34,
+      34,
+      36
+     ],
+     "responses": [
+      90,
+      65,
+      92,
+      82
+     ]
+    }
+   },
+   "new": {
+    "seenAvg": 428,
+    "seenMax": 443,
+    "withVerseAvg": 462,
+    "fields": {
+     "intro": 133,
+     "focus": 36,
+     "scene": 50,
+     "reflection": 49,
+     "hard": 237,
+     "outline": 212,
+     "verse": 34,
+     "q": 34,
+     "choices": [
+      18,
+      10,
+      17,
+      14
+     ],
+     "responses": [
+      82,
+      69,
+      56,
+      62
+     ]
+    }
+   }
+  },
+  "REV18": {
+   "old": {
+    "seenAvg": 518,
+    "seenMax": 520,
+    "withVerseAvg": 584,
+    "fields": {
+     "intro": 70,
+     "focus": 39,
+     "scene": 96,
+     "reflection": 140,
+     "hard": 0,
+     "outline": 174,
+     "verse": 66,
+     "q": 23,
+     "choices": [
+      12,
+      20,
+      17,
+      19
+     ],
+     "responses": [
+      80,
+      84,
+      84,
+      80
+     ]
+    }
+   },
+   "new": {
+    "seenAvg": 379,
+    "seenMax": 379,
+    "withVerseAvg": 445,
+    "fields": {
+     "intro": 106,
+     "focus": 32,
+     "scene": 36,
+     "reflection": 45,
+     "hard": 141,
+     "outline": 174,
+     "verse": 66,
+     "prompt": 28,
+     "items": [
+      "7/7",
+      "6/9",
+      "8/6",
+      "5/8"
+     ],
+     "doneText": 60,
+     "hint": 16
+    }
+   }
+  },
+  "JN1_3": {
+   "old": {
+    "seenAvg": 872,
+    "seenMax": 882,
+    "withVerseAvg": 905,
+    "fields": {
+     "intro": 124,
+     "focus": 84,
+     "scene": 152,
+     "reflection": 239,
+     "hard": 0,
+     "outline": 137,
+     "verse": 33,
+     "q": 49,
+     "choices": [
+      20,
+      22,
+      23,
+      24
+     ],
+     "responses": [
+      134,
+      129,
+      145,
+      132
+     ]
+    }
+   },
+   "new": {
+    "seenAvg": 354,
+    "seenMax": 358,
+    "withVerseAvg": 387,
+    "fields": {
+     "intro": 93,
+     "focus": 34,
+     "scene": 43,
+     "reflection": 33,
+     "hard": 142,
+     "outline": 159,
+     "verse": 33,
+     "q": 40,
+     "choices": [
+      16,
+      10,
+      14,
+      11
+     ],
+     "responses": [
+      58,
+      64,
+      53,
+      63
+     ]
+    }
+   }
+  }
+ },
+ "screen": {
+  "GEN22": {
+   "old": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 5,
+    "找人傳話": 0
+   },
+   "new": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 2,
+    "找人傳話": 0
+   }
+  },
+  "EXO15": {
+   "old": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 5,
+    "找人傳話": 0
+   },
+   "new": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 0,
+    "找人傳話": 0
+   }
+  },
+  "LEV13": {
+   "old": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 3,
+    "找人傳話": 1
+   },
+   "new": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 0,
+    "找人傳話": 0
+   }
+  },
+  "GEN36": {
+   "old": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 5,
+    "找人傳話": 2
+   },
+   "new": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 1,
+    "找人傳話": 0
+   }
+  },
+  "ROM9": {
+   "old": {
+    "成熟": 1,
+    "你願不願意": 3,
+    "今天": 4,
+    "找人傳話": 0
+   },
+   "new": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 1,
+    "找人傳話": 0
+   }
+  },
+  "REV18": {
+   "old": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 6,
+    "找人傳話": 0
+   },
+   "new": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 0,
+    "找人傳話": 0
+   }
+  },
+  "JN1_3": {
+   "old": {
+    "成熟": 0,
+    "你願不願意": 1,
+    "今天": 4,
+    "找人傳話": 0
+   },
+   "new": {
+    "成熟": 0,
+    "你願不願意": 0,
+    "今天": 1,
+    "找人傳話": 0
+   }
+  }
+ }
+}

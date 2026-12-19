@@ -1,0 +1,124 @@
+/* 閱讀風格比較台：以 CSS 變數驅動。每種用途（role）各有 --ff-*（字型）、--fs-*（字級）、--lh-*（行高）。 */
+*{box-sizing:border-box}
+:root{
+  --b:17px;                 /* 內文基準字級：標準17／大20／特大23 */
+  --ink:#2f2620; --soft:#65503f; --paper:#fbf6ea; --card:#fffdf8; --rule:#e2d3b3; --accent:#7a4a1f;
+  --accent-bg:#f3e8d0; --resp-bg:#eef6ea; --resp-rule:#6c9a62; --focus-bg:#f6efe0;
+  --ui:system-ui,-apple-system,"PingFang TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif;
+  --ff-title:var(--ui);--ff-verse:var(--ui);--ff-guide:var(--ui);--ff-scene:var(--ui);--ff-q:var(--ui);
+  --ff-choice:var(--ui);--ff-resp:var(--ui);--ff-refl:var(--ui);--ff-small:var(--ui);
+  --fw-title:700;--fw-q:700;--fw-body:400;
+  --ls:.01em; --ls-verse:.02em;
+  --scale:1;                /* 字型補償：楷體視覺偏小 */
+  --lh-extra:0;
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--ui);font-size:16px;line-height:1.6;padding-bottom:env(safe-area-inset-bottom)}
+code{font-size:.9em;background:#0001;padding:0 .3em;border-radius:3px}
+.lab-head{padding:14px 16px 4px;max-width:720px;margin:0 auto}
+.lab-head h1{font-size:20px;margin:0 0 4px}
+.lab-sub{font-size:14px;color:var(--soft);margin:0}
+.panel{max-width:720px;margin:10px auto;padding:12px 14px;background:var(--card);border:1px solid var(--rule);border-radius:12px}
+@media(max-width:720px){.panel{margin-inline:10px}}
+.group{margin-bottom:10px}.group.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.g-title{font-size:14px;font-weight:700;margin-bottom:6px;color:var(--soft)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.tog,.chip{font:inherit;font-size:15px;min-height:44px;padding:8px 12px;border:1.5px solid var(--rule);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true],.tog[aria-pressed=true]{background:#3b2a1d;color:#fff;border-color:#3b2a1d}
+.seg button small{display:block;font-size:12px;opacity:.75}
+.sel{display:flex;flex-direction:column;font-size:13px;color:var(--soft);gap:2px}
+.sel select{font:inherit;font-size:16px;min-height:44px;padding:6px 8px;border-radius:8px;border:1.5px solid var(--rule);background:#fff;color:var(--ink);max-width:100%}
+.chk{font-size:14px;display:flex;gap:8px;align-items:center;min-height:36px}
+.chk input{width:20px;height:20px}
+.fontbox{font-size:14px}.fontbox ul{margin:6px 0 0;padding-left:18px}
+.warn{color:#9a3412}
+#howto summary{font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center;cursor:pointer}
+#howto li{margin:6px 0;font-size:14.5px;line-height:1.75}
+#style-table{overflow-x:auto;font-size:13.5px}
+#style-table table{border-collapse:collapse;min-width:640px;margin:8px 0 14px}
+#style-table th,#style-table td{border:1px solid var(--rule);padding:5px 8px;text-align:left;vertical-align:top}
+#style-table h4{margin:12px 0 4px;font-size:15px}
+#style-table p{margin:4px 0;line-height:1.7}
+
+/* ── 舞台 ── */
+.stage{max-width:720px;margin:10px auto;padding:0 10px}
+.stage.both{max-width:1180px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.stage.both{grid-template-columns:1fr}}
+.pane-tag{font-size:13px;font-weight:700;color:#fff;background:#3b2a1d;display:inline-block;padding:2px 10px;border-radius:99px;margin-bottom:6px}
+.pane-tag.new{background:#2e6b4a}
+.chap{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:16px 16px 20px;font-family:var(--ff-guide);letter-spacing:var(--ls)}
+.chap h2.title{font-family:var(--ff-title);font-weight:var(--fw-title);font-size:calc(var(--b)*1.35*var(--scale));line-height:1.5;margin:0 0 4px;letter-spacing:.04em}
+.meta{font-size:max(14px,calc(var(--b)*.82));color:var(--soft);margin-bottom:12px;line-height:1.6}
+.blk{margin:0 0 16px;position:relative}
+.lbl{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-family:var(--ui);font-size:max(14px,calc(var(--b)*.82));font-weight:700;color:var(--accent);margin:0 0 5px;letter-spacing:.04em}
+.cnt{font-weight:400;color:var(--soft);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.guide-intro{font-family:var(--ff-guide);font-size:calc(var(--b)*var(--scale));line-height:calc(1.85 + var(--lh-extra));margin:0}
+.outline{list-style:none;margin:0;padding:0}
+.outline li{display:flex;gap:8px;font-family:var(--ff-small);font-size:max(15px,calc(var(--b)*.9*var(--scale)));line-height:calc(1.75 + var(--lh-extra));padding:5px 0;border-bottom:1px dashed var(--rule)}
+.outline .n{flex:0 0 4.6em;color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+.focus{font-family:var(--ff-guide);background:var(--focus-bg);border-left:4px solid var(--accent);padding:10px 12px;border-radius:0 8px 8px 0;font-size:calc(var(--b)*.95*var(--scale));line-height:calc(1.8 + var(--lh-extra));margin:0}
+.hard{margin:0;padding-left:1.1em;font-family:var(--ff-small);font-size:max(15px,calc(var(--b)*.9*var(--scale)));line-height:calc(1.8 + var(--lh-extra));color:var(--soft)}
+.verse{font-family:var(--ff-verse);font-size:calc(var(--b)*1.08*var(--scale));line-height:calc(2 + var(--lh-extra));letter-spacing:var(--ls-verse);background:#fbf1da;border-radius:10px;padding:14px 15px;margin:0;font-weight:var(--fw-body)}
+.verse-ref{font-family:var(--ff-small);font-size:max(14px,calc(var(--b)*.85));color:var(--soft);text-align:right;margin-top:6px}
+.scene{font-family:var(--ff-scene);font-size:calc(var(--b)*var(--scale));line-height:calc(1.9 + var(--lh-extra));margin:0;background:#eef3f6;border-left:4px solid #5d8aa8;border-radius:0 10px 10px 0;padding:12px 14px}
+.q{font-family:var(--ff-q);font-weight:var(--fw-q);font-size:calc(var(--b)*1.1*var(--scale));line-height:calc(1.7 + var(--lh-extra));margin:0 0 10px}
+.choice{display:flex;gap:10px;width:100%;text-align:left;font-family:var(--ff-choice);font-size:calc(var(--b)*var(--scale));line-height:calc(1.7 + var(--lh-extra));letter-spacing:var(--ls);color:var(--ink);background:#fff;border:2px solid var(--rule);border-radius:12px;padding:12px 13px;margin:0 0 8px;min-height:48px;cursor:pointer}
+.choice[aria-pressed=true]{border-color:var(--resp-rule);background:#f4faf1}
+.choice .k{flex:0 0 1.7em;height:1.7em;border-radius:50%;background:var(--accent-bg);display:flex;align-items:center;justify-content:center;font-family:var(--ui);font-size:.8em;font-weight:700;margin-top:.1em}
+.choice .t{flex:1}
+.choice .cnt{align-self:flex-start}
+.resp{font-family:var(--ff-resp);font-size:calc(var(--b)*var(--scale));line-height:calc(1.9 + var(--lh-extra));background:var(--resp-bg);border-left:4px solid var(--resp-rule);border-radius:0 10px 10px 0;padding:12px 14px;margin:10px 0 0}
+.tabs{display:flex;gap:6px;margin:6px 0 0}
+.tabs .chip{min-height:44px;min-width:44px;padding:4px 14px;font-weight:700}
+.tabs .chip[aria-pressed=true]{background:var(--resp-rule);border-color:var(--resp-rule);color:#fff}
+.refl-t{font-family:var(--ff-q);font-weight:var(--fw-q);font-size:calc(var(--b)*1.05*var(--scale));margin:0 0 4px}
+.refl{font-family:var(--ff-refl);font-size:calc(var(--b)*var(--scale));line-height:calc(1.9 + var(--lh-extra));background:#fff4e6;border-left:4px solid #d68b3c;border-radius:0 10px 10px 0;padding:12px 14px}
+.refl p{margin:0 0 .7em}.refl p:last-child{margin:0}
+.item{display:flex;gap:10px;align-items:flex-start;font-family:var(--ff-small);font-size:max(15px,calc(var(--b)*.9*var(--scale)));line-height:calc(1.7 + var(--lh-extra));padding:8px 0;border-bottom:1px dashed var(--rule)}
+.item .em{font-size:1.8em;line-height:1}
+.item b{display:block;font-family:var(--ff-title)}
+.item .cnt{display:block}
+.inter{font-family:var(--ff-guide);font-size:calc(var(--b)*var(--scale));line-height:calc(1.8 + var(--lh-extra))}
+.inter ul{margin:6px 0;padding-left:1.2em}
+.inter .row{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0}
+.inter .pill{border:1.5px solid var(--rule);border-radius:8px;padding:4px 10px;background:#fff}
+.other{font-family:var(--ui);font-size:14px;line-height:1.6;background:#f4f4f4;border:1px dashed #aaa;border-radius:8px;padding:8px 10px;margin:0 0 12px}
+.other dt{font-weight:700;color:#555}.other dd{margin:0 0 6px;white-space:pre-wrap;word-break:break-word}
+.total{font-family:var(--ui);font-size:14px;color:var(--soft);border-top:1px solid var(--rule);padding-top:8px;margin-top:6px}
+
+/* ── 風格：字型家族套用由 JS 寫入 style 屬性；這裡只放各風格共通的細節 ── */
+[data-elder="1"]{--ink:#1c140e;--soft:#3d2f24;--card:#fffefa;--paper:#fff;--rule:#bda57a;--lh-extra:.12;--ls:.02em;--ls-verse:.03em;--fw-body:500}
+[data-elder="1"] .cnt{color:#4a3a2c}
+[data-elder="1"] .chap{border-width:2px}
+
+/* ── 正式版現行樣式模擬（值取自 Bible-game/bible-game-v2.html）── */
+.old{--ink:#3D2B1F;--soft:#7A6050;--fsb:16px;max-width:420px;margin-inline:auto;font-family:'Noto Sans TC',sans-serif;color:#3D2B1F;
+  background:linear-gradient(180deg,#C8E6FA 0%,#E8F4FD 40%,#F0F7E8 100%);padding:12px;border-radius:14px}
+.old[data-oldsize="sm"]{--fsb:14px}.old[data-oldsize="lg"]{--fsb:19px}
+.old .chap{background:#FFFDF8;border:2px solid #E8D0A0;border-radius:17px;padding:14px;letter-spacing:0;font-family:'Noto Sans TC',sans-serif}
+.old .chap h2.title{font-family:'Noto Sans TC',sans-serif;font-size:18px;font-weight:900;letter-spacing:0;margin-bottom:8px}
+.old .meta{font-size:12px;color:#7A6050}
+.old .lbl{font-size:13px;color:#7A6050;letter-spacing:0;font-family:'Noto Sans TC',sans-serif}
+.old .cnt{font-size:11px}
+.old .guide-intro{font-size:var(--fsb);line-height:1.8;font-family:'Noto Sans TC',sans-serif}
+.old .focus{font-family:'Noto Sans TC',sans-serif;background:rgba(156,123,181,.09);border-left:3px solid #9C7BB5;font-size:calc(var(--fsb) - 1px);line-height:1.75;border-radius:0 11px 11px 0}
+.old .outline li{font-family:'Noto Sans TC',sans-serif;font-size:calc(var(--fsb) - 2px);line-height:1.7;padding:4px}
+.old .outline .n{color:#9C7BB5}
+.old .hard{font-family:'Noto Sans TC',sans-serif;font-size:calc(var(--fsb) - 2px);line-height:1.7;color:#7A6050}
+.old .verse{font-family:'Noto Serif TC',serif;font-size:var(--fsb);line-height:1.85;letter-spacing:0;background:linear-gradient(135deg,#FFF8E7,#FFF3D4);border:2px solid #E8D0A0;border-radius:13px;padding:14px 16px}
+.old .verse-ref{font-family:'Noto Sans TC',sans-serif;font-size:12px;font-style:italic;color:#7A6050}
+.old .scene{font-family:'Noto Sans TC',sans-serif;background:linear-gradient(135deg,#E8F4FD,#EBF5E8);border-left:4px solid #4CAF50;border-radius:13px;font-size:var(--fsb);line-height:1.8;padding:15px}
+.old .q{font-family:'Noto Sans TC',sans-serif;font-size:calc(var(--fsb) + 1px);line-height:1.6;margin-bottom:13px}
+.old .choice{font-family:'Noto Sans TC',sans-serif;font-size:var(--fsb);line-height:1.6;letter-spacing:0;border:2px solid #B8D9F0;border-radius:13px;padding:13px 15px;margin-bottom:9px;min-height:0}
+.old .choice[aria-pressed=true]{border-color:#4CAF50;background:#fff}
+.old .choice .k{width:25px;height:25px;flex:0 0 25px;font-size:11px;background:#B8D9F0;color:#3D2B1F}
+.old .resp{font-family:'Noto Sans TC',sans-serif;background:#F0FAF0;border-left:3px solid #4CAF50;border-radius:11px;font-size:var(--fsb);line-height:1.8;padding:13px 15px}
+.old .tabs .chip{font-size:12px;min-height:30px}
+.old .refl-t{font-family:'Noto Sans TC',sans-serif;font-size:14px}
+.old .refl{font-family:'Noto Sans TC',sans-serif;color:#7A6050;background:#FFF8E7;border-left:3px solid #FF8A65;border-radius:11px;font-size:var(--fsb);line-height:1.7;padding:11px 13px}
+.old .item{font-family:'Noto Sans TC',sans-serif;font-size:11px;color:#7A6050}
+.old .item b{font-size:13px;color:#3D2B1F;font-family:'Noto Sans TC',sans-serif}
+.old .inter{font-family:'Noto Sans TC',sans-serif;font-size:var(--fsb);line-height:1.7}
+.old .lbl,.old .total{font-size:11px}
+.old .total{border-color:#E8D0A0}
+.chap{font-weight:var(--fw-body)}.chap h2.title,.q,.refl-t{font-weight:inherit}.chap h2.title{font-weight:var(--fw-title)}.q,.refl-t{font-weight:var(--fw-q)}

@@ -1,0 +1,24 @@
+✔ H1 H2 · 315 records, 290 days, 25 double days, no date in scene overlays (5.302958ms)
+✔ H1 · add an eleventh scene to an existing chapter through data only (0.152625ms)
+✔ A1 A2 A6 · all dates, default, independent rewards, actual days and schedule extension (4.447375ms)
+✔ A3–5 · ACT numeric keys and old chapter fields (0.262834ms)
+✔ A7 · synthetic cross-volume and leap-day long chapter (0.958292ms)
+✔ S1–2 · refused/offline persists, retry reconstructs one note from each source (0.777042ms)
+✔ S3 S7 · isolation, unknown owner fails closed, untouched retired badges (0.4805ms)
+✔ S4 S5 S6 · clicks, lost acknowledgement, tabs, devices, no repeated items or stats (0.825708ms)
+✔ S7b S8 · old writes, missing assets, no destructive reconciliation (0.32225ms)
+✔ S9 · stale owner cannot send (0.293167ms)
+✔ R4 · add one reflection later, preserve first choice and award status (0.402667ms)
+✔ V7-9 · skip leaves no mood, arrangements or text in completion queue (0.350083ms)
+✔ E2 feedback 30-day boundary and terminal status (0.100875ms)
+✔ V1–V13 · old main, nested history, pending shapes, stable aggregate and collision handling (0.598834ms)
+✔ C1–4 · every interaction layout, response summary and old choices (0.725125ms)
+✔ R3 · scope corruption, guest, upgrade compatibility and missing references (0.667583ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 16
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.389958
