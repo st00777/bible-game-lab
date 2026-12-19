@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; media-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>曠野行記 · 兩次走進同一頁</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d202a;color:#fff2d7;font:16px/1.7 "PingFang TC",system-ui,sans-serif}main{width:min(940px,94%);margin:auto;padding:24px 0 70px}a{color:#ffdb95;text-decoration:none}nav,header,.pair,.links{display:flex;justify-content:space-between;align-items:center;gap:8px}header{border-bottom:1px solid #ead09844;padding:0 0 14px;letter-spacing:.06em;font-size:14px}h1,h2,strong{font-family:"Songti TC","Noto Serif TC",serif}h1{font-size:clamp(26px,4vw,40px);margin:20px 0 14px;letter-spacing:.08em}button{cursor:pointer;border:1px solid #ffdf932e;border-radius:6px;min-height:46px;flex:auto;background:#142f3a;color:inherit;font:inherit}button[aria-pressed=true],.start{background:#f2ce8b;color:#302113}h2{margin:23px 0 6px;font-size:24px}p{margin:7px 0 16px;color:#f0e7d5;text-wrap:pretty}.pair{gap:24px;align-items:flex-start}figure{width:50%;min-width:0;margin:0}figcaption{display:flex;flex-direction:column;gap:4px;margin-bottom:10px;color:#f5dcaf}figcaption span{font-size:14px;line-height:1.65;color:#dfd5c2}figure img,video{display:block;width:100%;max-width:365px;height:auto;margin:auto;border:1px solid #ffe6b633;border-radius:8px}figure a{display:block;min-height:44px;font-size:15px;text-align:center;padding:10px 0}.start{padding:7px 16px;border-radius:5px}aside{border-top:1px solid #ffe8b635;margin-top:20px;padding-top:16px}small{color:#c6bda9;font-size:13px}.links{justify-content:center;flex-wrap:wrap;gap:12px}.links a{padding:10px 12px;border:1px solid #ffe4af55;border-radius:6px}.clip{margin-top:17px}video{background:#05151a}footer{margin-top:22px}
+@media(max-width:580px){nav{flex-wrap:wrap}button{font-size:14px;min-width:44%}.pair{gap:10px}figcaption span{font-size:13px;min-height:64px}main{width:92%}figure a{font-size:14px}h1{letter-spacing:.03em}.start{padding:7px 12px}}
+</style></head><body><main>
+<header><span>曠野行記　／　第二階段</span><a class="start" href="app/">打開精修版</a></header>
+<h1>兩次走進同一頁</h1><nav aria-label="比較章節"></nav>
+<section id="example" aria-live="polite"></section>
+<section class="clip" hidden><h2>三天行軍的實際操作</h2><p>手機尺寸的瀏覽器錄影，無聲。進入作品後可開啟號聲和腳步聲。</p><video controls muted playsinline preload="none" poster="checks/day1.jpg" src="checks/walk.mp4"></video></section>
+<aside><h2>同一段經文，三種入書節奏</h2><p>比較同一章時，請在同一瀏覽器開啟。兩個版本各自存檔，試玩時請用虛構文字。</p><div class="links"></div></aside>
+<footer><small>畫面來自兩次試玩的瀏覽器截圖。點圖可看原尺寸。原版和精修版使用不同存檔，佩戴與手記內容可能不同。</small></footer>
+</main><script>
+const rows=[
+ [6,'祝福','你站在人群裡的哪個位置？','旅人站在畫面右下角，和前景的人物另成一層。','從紅圍巾旅人肩後看祭司。在三句中留一句，到第九章再聽見。','選一句祝福，戴上晨光別針，再到第九章點左上方的留句。'],
+ [9,'等候','從帳幕前，看雲停住又升起','旅人在畫角遠望，發現會加入足跡。','旅人坐在山坡上。試著往上拉雲，或選擇把「安營」留在手記。','點入夜後仍可選擇留下安營。進入第十章，確認那個選擇有沒有被覆蓋。'],
+ [10,'出發','沿著隊伍走三天','點三處路標，沿隊伍畫出亮線。','點「隨隊走三天」看隊列前進。能暫停、選日，也能隨時閱讀或收尾。','留意腳步、隊形與天色。回望第九章再關閉，看看是否還在剛才那一天。'],
+ [13,'報告','你看見了什麼，又聽見什麼？','兩名探子抬著葡萄，兩份報告放在閱讀區。','從旅人的視角看果串和城，直接在畫下切換兩種判斷。','點「兩種聲音」或下方兩個人名。留意經文和報告摘意的區別。']
+]
+const nav=document.querySelector('nav'),clip=document.querySelector('.clip')
+nav.innerHTML=rows.map(([n,t])=>'<button data-n="'+n+'">民 '+n+' · '+t+'</button>').join('')
+function choose(n){
+ const row=rows.find(r=>r[0]===n)||rows[0];n=row[0]
+ nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.n)===n))
+ clip.hidden=n!==10;document.querySelector('video').pause()
+ const figures=['原始第二階段','第二階段精修'].map((label,i)=>{
+ const base=i?'':'../2026-12-19-phase2-yunqi/',img=base+'checks/m'+n+'.jpg'
+ return '<figure><figcaption><strong>'+label+'</strong><span>'+row[3+i]+'</span></figcaption><a href="'+img+'"><img src="'+img+'" alt="'+label+'民數記第'+n+'章"></a><a href="'+base+'app/?chapter='+n+'&pace=fast">打開'+(i?'精修版':'原版')+' ↗</a></figure>'
+ }).join('')
+ document.querySelector('#example').innerHTML='<h2>'+row[2]+'</h2><p>'+row[5]+'</p><div class="pair">'+figures+'</div>'
+ document.querySelector('.links').innerHTML=['完整翻頁','快速翻頁','直接閱讀'].map((t,i)=>'<a href="app/?chapter='+n+'&pace='+['full','fast','read'][i]+'">'+t+'</a>').join('')
+}
+nav.onclick=e=>{if(e.target.dataset.n){location.hash=e.target.dataset.n;choose(+e.target.dataset.n)}}
+addEventListener('hashchange',()=>choose(+location.hash.slice(1)));choose(+location.hash.slice(1))
+</script></body></html>

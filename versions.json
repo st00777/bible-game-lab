@@ -2,12 +2,50 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-19-phase2-yunqi-r2",
+      "title": "曠野行記・雲起之時",
+      "stage": "第二階段精修",
+      "date": "2026-12-19",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "跟著紅圍巾旅人，從祭司的祝福走到雲起出發。試著留一句祝福、在第九章選一處風景，或隨隊走三天。四章都能單獨讀。",
+      "links": [
+        {
+          "label": "開始試玩",
+          "href": "v/2026-12-19-phase2-yunqi-r2/app/",
+          "primary": true
+        },
+        {
+          "label": "前後比較與行軍錄影",
+          "href": "v/2026-12-19-phase2-yunqi-r2/compare.html#10"
+        },
+        {
+          "label": "民 10・隨隊出發",
+          "href": "v/2026-12-19-phase2-yunqi-r2/app/?chapter=10&pace=fast"
+        },
+        {
+          "label": "民 9・完整入書",
+          "href": "v/2026-12-19-phase2-yunqi-r2/app/?chapter=9&pace=full"
+        },
+        {
+          "label": "民 9・直接閱讀",
+          "href": "v/2026-12-19-phase2-yunqi-r2/app/?chapter=9&pace=read"
+        },
+        {
+          "label": "裝置翻頁測試",
+          "href": "v/2026-12-19-phase2-yunqi-r2/app/probe.html"
+        }
+      ],
+      "notes": "v/2026-12-19-phase2-yunqi-r2/試玩與驗證.md",
+      "deploy": "v/2026-12-19-phase2-yunqi-r2.DEPLOY.md"
+    },
+    {
       "id": "2026-12-19-phase2-yunqi",
       "title": "曠野行記・雲起之時",
       "stage": "第二階段",
       "date": "2026-12-19",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "以第一階段 D「交織旅程」深化。書桌即時 3D 與曲面翻頁，進場後是分層插畫；三種入書節奏；聲音；旅人別針、手記、留頁。民數記 6、9、10 章，另有第 13 章試作。",
       "links": [
         { "label": "開始試玩", "href": "v/2026-12-19-phase2-yunqi/app/", "primary": true },
@@ -69,7 +107,6 @@
     }
   ],
   "reserved": [
-    { "title": "精修版", "summary": "預留位置：第二階段之後的精修作品。" },
     { "title": "後續研究版", "summary": "預留位置：新的研究候選或比較版本。" }
   ]
 }

@@ -1,0 +1,55 @@
+{
+  "browser": "159.0.8154.108",
+  "environment": "Desktop Chrome, touch is emulated. Not a measured phone.",
+  "desktopDesk": "準備書桌 214 ms　·　359 幀間隔\n中位 16.7 ms　·　P95 16.7 ms\n超過 50 ms 的間隔有 0 次。\n這一次翻頁通過 30 fps 目標。",
+  "entries": [
+    {
+      "size": "390×844 @2, emulated",
+      "pace": "full",
+      "ready": 220,
+      "untilPage": 2560,
+      "encodedKB": 1171,
+      "samples": 114,
+      "p95": 16.8,
+      "over50": 0
+    },
+    {
+      "size": "390×844 @2, emulated",
+      "pace": "fast",
+      "ready": null,
+      "untilPage": 817,
+      "encodedKB": 421
+    },
+    {
+      "size": "390×844 @2, emulated",
+      "pace": "read",
+      "ready": null,
+      "untilPage": 31,
+      "encodedKB": 0
+    },
+    {
+      "size": "1360×840",
+      "pace": "full",
+      "ready": 218,
+      "untilPage": 2553,
+      "encodedKB": 1171,
+      "samples": 114,
+      "p95": 16.8,
+      "over50": 0
+    },
+    {
+      "size": "1360×840",
+      "pace": "fast",
+      "ready": null,
+      "untilPage": 815,
+      "encodedKB": 421
+    },
+    {
+      "size": "1360×840",
+      "pace": "read",
+      "ready": null,
+      "untilPage": 35,
+      "encodedKB": 0
+    }
+  ]
+}

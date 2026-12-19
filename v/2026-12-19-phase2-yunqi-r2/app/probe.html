@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-Hant-TW"><head><meta name="robots" content="noindex"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'"><link rel="icon" href="data:,"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>曠野行記 · 在這部手機試翻</title>
+<style>body{background:#10232e;color:#f6edd4;font:16px/1.65 system-ui;margin:0 auto;max-width:680px}section{padding:18px 24px}#desk{width:100%;height:min(100dvh,134vw);position:relative;background:linear-gradient(#11233333,#11233311),url(art/dawn.webp) 70% center/cover}canvas{position:absolute;inset:0;width:100%;height:100%}#desk{max-height:62dvh}h1{font-family:serif;margin:4px 0 9px;font-size:26px}p{margin:8px 0 16px}button,a{font:inherit;display:block;margin:10px 0;color:#ffe0a4;text-align:center}button{width:100%;border:0;color:#2b2216;background:#ffda95;font-weight:bold;min-height:52px;border-radius:8px}button:disabled{opacity:.5}small{color:#d8c8a9}button[hidden]{display:none}#tip{white-space:pre-line}</style></head><body>
+<div id="desk"></div><section><small>曠野行記　／　第二階段</small><h1>這部手機翻起來順嗎？</h1><p id="tip">用正式試玩版的 3D 書桌往返翻動約 6 秒。請保持畫面在前景。這項測試不改動你的旅程。</p>
+<button id="go">開始試翻</button><small>結果只顯示在這裡。不收集裝置資料或上傳結果。</small>
+<a href="./">回到曠野行記</a></section><script src="chapters.js"></script>
+<script>
+const el=id=>document.getElementById(id),go=el('go'),tip=el('tip'),desk=el('desk')
+let result,closed=false
+document.addEventListener('visibilitychange',()=>{if(document.hidden)closed=true})
+go.onclick=async()=>{
+let model
+try{go.disabled=true;closed=false;tip.innerText='正在準備第六章書桌…';const s=performance.now()
+if(!window.Desk3D)await new Promise((ok,no)=>{const js=document.createElement('script');js.src='desk.js';js.onload=ok;js.onerror=no;document.head.append(js)})
+model=await Desk3D.create(desk,chapters[0],n=>'art/'+n+'.webp',{fit:true})
+const now=()=>performance.now(),ready=Math.round(now()-s),ticks=[],start=now();let last=start
+tip.innerText='翻頁中，請保持畫面開啟…'
+while(now()-start<6000&&!closed){const t=await new Promise(requestAnimationFrame);if(last>start&&t>last)ticks.push(t-last);last=t;model.render((1-Math.cos(Math.PI*(now()-start)/1500))/2)}
+if(closed||ticks.length<10)throw Error('interrupted')
+ticks.sort((a,b)=>a-b);const val=q=>Math.round(ticks[Math.ceil(ticks.length*q)-1]*10)/10
+result={width:innerWidth,height:innerHeight,ready,n:ticks.length,median:val(.5),p95:val(.95),dropped:ticks.filter(n=>n>50).length}
+tip.innerText='準備書桌 '+ready+' ms　·　'+ticks.length+' 幀間隔\n中位 '+result.median+' ms　·　P95 '+result.p95+' ms\n超過 50 ms 的間隔有 '+result.dropped+' 次。\n'+(result.p95<=33.34?'這一次翻頁通過 30 fps 目標。':'部分翻頁超過 33.3 ms，可比較快速翻頁。')
+desk.dataset.complete="true"
+}catch(e){tip.innerText=e.message==='interrupted'?'測試中斷，請保持在前景重試。':'無法啟用即時 3D，仍可回營地使用快速翻頁或直接閱讀。'}finally{go.disabled=false;go.textContent='再測一次';model?.dispose()}}
+
+</script></body></html>
