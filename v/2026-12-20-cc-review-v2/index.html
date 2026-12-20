@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>審稿比較頁 v2（實驗・CC 2026-12-20）</title>
+<link rel="stylesheet" href="review.css">
+</head>
+<body>
+<header class="head">
+  <h1>審稿比較頁</h1>
+  <p class="sub" id="meta-line">載入中…</p>
+  <p class="sub">實驗站頁面，不是正式遊戲、不連任何雲端。審稿紀錄只存在這個瀏覽器（鍵前綴 <code>ccreview.v2.</code>）。</p>
+</header>
+
+<nav class="bar" aria-label="章節與設定">
+  <div class="chips" id="chips" role="tablist" aria-label="章節"></div>
+  <div class="row">
+    <div class="seg" id="seg-view" role="group" aria-label="版本檢視">
+      <button type="button" data-v="old">舊版</button>
+      <button type="button" data-v="new">新版</button>
+      <button type="button" data-v="both">並排</button>
+    </div>
+    <div class="seg" id="seg-size" role="group" aria-label="字級">
+      <button type="button" data-v="17">標準</button>
+      <button type="button" data-v="20">大</button>
+      <button type="button" data-v="23">特大</button>
+    </div>
+  </div>
+</nav>
+
+<main id="stage" class="stage" aria-live="polite"></main>
+
+<section class="panel" id="review" aria-label="這一章的審稿"></section>
+
+<section class="panel" id="export">
+  <h2>匯出審稿紀錄</h2>
+  <p class="sub">產生一段純文字（章、判定、分鐘、備註），複製後可貼回對話。</p>
+  <div class="row">
+    <button type="button" class="btn" id="btn-export">產生紀錄</button>
+    <button type="button" class="btn" id="btn-copy" disabled>一鍵複製</button>
+  </div>
+  <textarea id="export-text" readonly rows="10" aria-label="審稿紀錄文字"></textarea>
+  <p class="sub" id="copy-msg" role="status"></p>
+</section>
+
+<footer class="foot">審稿頁 v2・資料格式見資料夾 README.md</footer>
+<script src="review.js"></script>
+</body>
+</html>
