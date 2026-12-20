@@ -22,9 +22,10 @@
 //     「本標準全部〔示例〕句各≤1」不自動抽取（需人工維護，見 EXTRA_EXAMPLES 欄位）。「（選項開頭）老實說」只比選項開頭。
 //  9. M6：宣稱詞全句列出（每句一條，附命中詞），不設門檻、狀態恆為「待主編核對」。
 // 10. M7：「今天」出現在回應、doneText、reflection（默想）的次數合計 ≤N。
-// 11. M8：向神說話出口＝回應／doneText／reflection（不含 intro/hard）中以「向神／跟神／對神／禱告／祢／在神面前…」等偵測；
+// 11. M8（v2.1）：可見率＝默想題或 doneText 有出口→1，否則＝帶出口回應格數÷4；每章 ≥1/2，只靠回應時至少一格不在「不足」位置（依 positions 標籤，無標籤用選項關鍵詞）；出口放默想題的章 ≤ceil(N×0.6)。形式 f＝替自己或替人代求（含「求神／求祂」）。向神說話出口＝回應／doneText／reflection（不含 intro/hard）中以「向神／跟神／對神／禱告／祢／在神面前…」等偵測；
 //     光有「神」字不算（敘述經文會誤報）。形式 a–f 以關鍵詞近似，兜不上者歸 a。「形式≥3 種」＝全批合計；
 //     「同一形式 ≤ceil(N×0.4)」以「有該形式的章數」計；同章 ≤2 則回應有出口；四則回應全有出口＝❌。互動章沒有四則回應，出口看 doneText／reflection。
+// 12b. M2b：「還沒辦法」格那幾則回應的收尾，同型 ≤ceil(該格數÷2)。M9b：該格選項類型以章物件 notYetType 欄為準，沒有則關鍵詞猜（猜不到＝未分類，交主編）；每類 ≤ceil(該格數÷3)；該格句框（前4＋後4字）同批不得重複。
 // 12. M9：用 positions 欄（值含「還沒辦法」）判定；沒有 positions 時以選項文字關鍵詞猜；猜不到者列為「未偵測」。每字母 ≤ ceil(M/3)，M＝四選一章數。
 // 13. M10：預算＝intro 120、focus 40、scene 60、選項 24、回應 80、doneText 80、整章必看 600；有 budgetNote 時 intro/回應放寬到 180/110、
 //     並把超標標為「有 budgetNote」（不算不過）。回應節數＝回應內不同節號（第N節、N:M、N節）個數，>1＝❌。
@@ -150,6 +151,13 @@ function measure(data, refData) {
   ];
   const endType = s => { const n = norm(s); const last = (n.split(/(?<=[。？！；])/).map(x => x.trim()).filter(Boolean).pop()) || ''; const t = END.find(([, re]) => re.test(last)); return { type: t ? t[0] : '其他', last }; };
 
+  // 「還沒辦法」格（M2b、M8、M9 共用）：優先 positions 欄（值含「還沒辦法」），否則以選項關鍵詞猜
+  const GUESS = /(還沒辦法|還沒停在|讀不下去|不確定|讀不懂|說不出|說不上來|還沒有|沒有特別|不知道)/;
+  const INSUFF = /(還沒辦法|做不到|害怕|沒力氣|快沒力|不夠|讀不下去|不確定|讀不懂|不敢|太累|撐不)/;   // 「不足」位置（P3-1：還沒辦法、做不到、害怕、快沒力氣、覺得自己不夠）
+  const ny = {};
+  keys.filter(isMC).forEach(k => { let at = null, how = ''; const pos = data[k].positions; if (pos) { at = K.find(x => /還沒辦法/.test(txt(pos[x]))); how = 'positions'; } if (!at) { at = K.find(x => GUESS.test(F[k]['choice' + x])); how = '選項文字關鍵詞'; } ny[k] = at ? { letter: at, how } : null; });
+  const insuff = (k, x) => { const pos = data[k].positions; if (pos && pos[x]) return /(還沒辦法|不足|做不到|害怕|快沒力氣|不夠)/.test(txt(pos[x])); return INSUFF.test(F[k]['choice' + x]); };
+
   // M1 開頭重複
   {
     const lines = [], hits = []; let bad = 0;
@@ -176,6 +184,13 @@ function measure(data, refData) {
     keys.forEach(k => { const c = {}; items.filter(i => i.k === k && i.sl.startsWith('resp')).forEach(i => c[i.type] = (c[i.type] || 0) + 1); for (const [t, n] of Object.entries(c)) if (n > 2 && t !== '其他') { bad++; lines.push(`❌ ${k} 同章 ${n} 則「${t}」`); } });
     items.filter(i => i.type === '指示句' || i.type === '不用做或許可').forEach(i => hits.push(H(i.k, i.sl, i.raw, i.type)));
     out.push(R('M2', '收尾型態', '任一型 ≤40%；同章 ≤2 則同型；指示句＝0；不用做或許可 ≤ ceil(N/2)', bad ? 'fail' : 'pass', bad + ' 項超標', lines, hits));
+    // M2b：「還沒辦法」格那幾則回應的收尾，同批同型 ≤ ceil(該格數/2)
+    const l2 = [], h2 = []; let b2 = 0; const ty = {}; let nyN = 0;
+    items.forEach(i => { const a = ny[i.k]; if (a && i.sl === 'resp' + a.letter) { nyN++; (ty[i.type] = ty[i.type] || []).push(i); h2.push(H(i.k, i.sl, i.raw, i.type)); } });
+    const cap2 = ceil(nyN / 2);
+    for (const [t, ar] of Object.entries(ty)) { const over = ar.length > cap2; if (over) b2++; l2.push(`「${t}」× ${ar.length}（${ar.map(i => i.k).join('、')}）${over ? ' ❌ > ceil(' + nyN + '/2)=' + cap2 : ''}`); }
+    if (!nyN) l2.push('沒有偵測到「還沒辦法」格（互動章沒有）');
+    out.push(R('M2b', '「還沒辦法」格收尾輪替', `同型 ≤ ceil(該格數÷2)=${cap2}（該格 ${nyN} 則）`, b2 ? 'fail' : 'pass', b2 + ' 項超標', l2, h2));
   }
 
   // M3 重複片語
@@ -252,42 +267,56 @@ function measure(data, refData) {
     out.push(R('M7', '「今天」密度', `回應＋doneText＋默想合計 ≤N=${N}`, n > N ? 'fail' : 'pass', `${n} 次（${N} 章，平均 ${(n / N).toFixed(1)}）`, [], hits));
   }
 
-  // M8 出口分布
+  // M8 出口分布與可見率（標準 v2.1：P3-1、P3-6）
   {
-    const GOD = /(向神|跟神|對神|禱告|祢|向主|跟主|對主|神面前|向他說|對祂說|跟祂說|告訴神|求神|向祂|問神|把.{0,12}帶給神|帶到神|(替|為).{0,12}求)/;
+    const GOD = /(向神|跟神|對神|禱告|祢|向主|跟主|對主|神面前|向他說|對祂說|跟祂說|告訴神|求神|求祂|求主|向祂|問神|把.{0,12}帶給神|帶到神|(替|為).{0,12}求)/;
     const FORM = [
-      ['f 代求', /(替|為).{0,12}(禱告|代求|求)|代求/],
+      ['f 代求（替自己或替人）', /(替|為).{0,12}(禱告|代求|求)|代求|(求神|求祂|求主)/],
       ['e 寫給神', /寫給神|寫給祂|寫下.{0,8}給神|可以寫給/],
       ['d 安靜', /(安靜|靜靜|不用說什麼|不必說什麼|坐一下|默默)/],
       ['c 帶問題到神面前', /(帶到神面前|帶給神|問神|帶到祂面前|帶一個問題|把這個問題)/],
       ['b 借經文向神說', /(用這一句|這一節|這句|\uE000).{0,12}(向神|跟神|對神|禱告)|(向神|跟神|對神|禱告).{0,12}(這一節|這句|\uE000)/],
       ['a 照著說的一句話', /./],
     ];
-    const lines = [], hits = []; let bad = 0; const formCh = {}, forms = new Set();
+    const lines = [], hits = []; let bad = 0; const formCh = {}, forms = new Set(); let reflCh = 0;
+    const hasExit = t => !!t && GOD.test(t);
     keys.forEach(k => {
-      const ex = []; RESP_SLOTS.concat(['doneText', 'reflection']).forEach(sl => { const t = F[k][sl]; if (t && GOD.test(F[k][sl].replace(/「[^」]*」/g, m => m.includes('祢') ? m : '〔經〕'))) { const form = FORM.find(([, re]) => re.test(norm(F[k][sl])))[0]; ex.push({ sl, form }); } });
-      if (!ex.length) { bad++; lines.push(`❌ ${k} 沒有偵測到向神說話的出口`); }
+      const ex = []; RESP_SLOTS.concat(['doneText', 'reflection']).forEach(sl => { const t = F[k][sl]; if (hasExit(t)) { const form = FORM.find(([, re]) => re.test(norm(t)))[0]; ex.push({ sl, form }); } });
+      const inRefl = ex.some(e => e.sl === 'reflection'), inDone = ex.some(e => e.sl === 'doneText');
+      const respEx = ex.filter(e => e.sl.startsWith('resp')), nResp = respEx.length;
+      const vis = (inRefl || inDone) ? 1 : nResp / 4;
+      if (inRefl) reflCh++;
+      let msg = `${k}：可見率 ${vis}（${inRefl ? '默想題' : inDone ? 'doneText' : nResp ? '回應 ' + respEx.map(e => e.sl.slice(-1)).join('、') : '無'}）`;
+      if (vis < 0.5) { bad++; msg += ' ❌ <1/2'; }
+      else if (vis < 1) { const okCell = respEx.some(e => !insuff(k, e.sl.slice(-1))); if (!okCell) { bad++; msg += ' ❌ 只掛在「不足」位置'; } }
+      lines.push(msg);
       const fs_ = [...new Set(ex.map(e => e.form))]; fs_.forEach(f => { forms.add(f); (formCh[f] = formCh[f] || new Set()).add(k); });
-      const respEx = ex.filter(e => e.sl.startsWith('resp')); if (respEx.length > 2) { bad++; lines.push(`❌ ${k} 有 ${respEx.length} 則回應帶出口（≤2）`); }
-      if (respEx.length === 4 && ex.some(e => e.sl === 'reflection' || e.sl === 'doneText')) lines.push(`⚠️ ${k} 四則回應與其他格都有出口`);
-      if (respEx.length === 4) { bad++; lines.push(`❌ ${k} 四則回應全帶出口`); }
+      if (nResp > 2) { bad++; lines.push(`❌ ${k} 有 ${nResp} 則回應帶出口（≤2）`); }
+      if (nResp === 4) { bad++; lines.push(`❌ ${k} 四則回應全帶出口`); }
       ex.forEach(e => hits.push(H(k, e.sl, sentencesRaw(F[k][e.sl]).find(s => GOD.test(s)) || F[k][e.sl].slice(0, 40), e.form)));
     });
+    const capR = ceil(N * 0.6); if (reflCh > capR) { bad++; lines.push(`❌ 出口在默想題的章 ${reflCh} > ceil(N×0.6)=${capR}`); } else lines.push(`出口在默想題的章 ${reflCh}（上限 ${capR}）`);
     if (forms.size < 3) { bad++; lines.push(`❌ 全批只偵測到 ${forms.size} 種形式（≥3）：${[...forms].join('、') || '無'}`); }
-    const cap = ceil(N * 0.4); for (const [f, s] of Object.entries(formCh)) { if (s.size > cap) { bad++; lines.push(`❌ 形式「${f}」出現在 ${s.size} 章 > ceil(N×0.4)=${cap}`); } else lines.push(`形式「${f}」${s.size} 章（上限 ${cap}）`); }
-    lines.push('註：形式與位置以關鍵詞近似偵測，未對照設計單宣告；兜不上 b–f 者一律歸 a，請主編覆核。');
-    out.push(R('M8', '出口分布', `每章 ≥1；全批形式 ≥3 種；同形式 ≤${cap} 章；同章回應 ≤2 則；不得四格全有`, bad ? 'fail' : 'pass', `${bad} 項超標；形式 ${forms.size} 種`, lines, hits));
+    const cap = ceil(N * 0.4); for (const [f, st] of Object.entries(formCh)) { if (st.size > cap) { bad++; lines.push(`❌ 形式「${f}」出現在 ${st.size} 章 > ceil(N×0.4)=${cap}`); } else lines.push(`形式「${f}」${st.size} 章（上限 ${cap}）`); }
+    lines.push('註：形式與位置以關鍵詞近似偵測，未對照設計單宣告；兜不上 b–f 者歸 a，請主編覆核。「不足」位置依 positions 標籤，無標籤時以選項文字關鍵詞猜。');
+    out.push(R('M8', '出口分布與可見率', `每章可見率 ≥1/2；只靠回應時一格不在「不足」位置；形式 ≥3；同形式 ≤${cap} 章；同章回應 ≤2；不得四格全有；出口在默想題的章 ≤${capR}`, bad ? 'fail' : 'pass', `${bad} 項超標；形式 ${forms.size} 種`, lines, hits));
   }
 
-  // M9 「還沒辦法」格位置
+  // M9 「還沒辦法」格位置與類型（含 M9b）
   {
     const mc = keys.filter(isMC), lines = [], hits = []; const cnt = { A: 0, B: 0, C: 0, D: 0 }; let undetected = 0, bad = 0;
-    const GUESS = /(還沒辦法|還沒停在|讀不下去|不確定|讀不懂|說不出|說不上來|還沒有|沒有特別|不知道)/;
-    mc.forEach(k => { let at = null, how = ''; const pos = data[k].positions; if (pos) { at = K.find(x => /還沒辦法/.test(txt(pos[x]))); how = 'positions'; } if (!at) { at = K.find(x => GUESS.test(F[k]['choice' + x])); how = '選項文字關鍵詞'; } if (at) { cnt[at]++; hits.push(H(k, 'choice' + at, F[k]['choice' + at], how)); } else { undetected++; lines.push(`${k} 未偵測到「還沒辦法」格（沒有 positions 且關鍵詞沒命中）`); } });
+    mc.forEach(k => { const a = ny[k]; if (a) { cnt[a.letter]++; hits.push(H(k, 'choice' + a.letter, F[k]['choice' + a.letter], a.how)); } else { undetected++; lines.push(`${k} 未偵測到「還沒辦法」格（沒有 positions 且關鍵詞沒命中）`); } });
     const cap = ceil(mc.length / 3); K.forEach(x => { if (cnt[x] > cap) { bad++; lines.push(`❌ 字母 ${x} × ${cnt[x]} > ceil(${mc.length}/3)=${cap}`); } });
     lines.unshift(`分布：A ${cnt.A}、B ${cnt.B}、C ${cnt.C}、D ${cnt.D}；未偵測 ${undetected}`);
-    lines.push('（未做）與批次表指派不符者：需設計表。');
-    out.push(R('M9', '「還沒辦法」格位置', `每字母 ≤ ceil(四選一章數÷3)=${cap}`, bad ? 'fail' : (undetected ? 'review' : 'pass'), `${mc.length} 章四選一；${bad} 項超標`, lines, hits));
+    // M9b：類型（設計單標籤 notYetType 優先；否則關鍵詞猜）與句框
+    const TYPES = [['讀不懂', /(讀不懂|看不懂|不懂|繞|搞不清)/], ['讀不下去', /(讀不下去|太長|太多|數字|名單|份量|讀到一半|只剩)/], ['不確定', /(不確定|離我|跟我|我在哪|不知道)/], ['還沒想過或做不到', /(還沒想過|沒想過|做不到|不敢|還沒辦法)/]];
+    const tmap = {}, fmap = {}; let nyN = 0;
+    mc.forEach(k => { const a = ny[k]; if (!a) return; nyN++; const txtc = F[k]['choice' + a.letter]; const tag = txt(data[k].notYetType); const t = tag || (TYPES.find(([, re]) => re.test(txtc)) || ['未分類'])[0]; (tmap[t] = tmap[t] || []).push(k); const aa = Array.from(normFlat(txtc)); const fr = aa.length >= 8 ? aa.slice(0, 4).join('') + '…' + aa.slice(-4).join('') : aa.join(''); (fmap[fr] = fmap[fr] || []).push(k); });
+    const capT = ceil(nyN / 3);
+    for (const [t, ks] of Object.entries(tmap)) { const over = t !== '未分類' && ks.length > capT; if (over) bad++; lines.push(`〔M9b〕類型「${t}」× ${ks.length}（${ks.join('、')}）${over ? ' ❌ > ceil(' + nyN + '/3)=' + capT : ''}${t === '未分類' ? '（請主編以設計單標籤判）' : ''}`); }
+    for (const [fr, ks] of Object.entries(fmap)) if (ks.length > 1) { bad++; lines.push(`❌ 〔M9b〕「還沒辦法」格同句框「${show(fr)}」× ${ks.length}（${ks.join('、')}）`); }
+    lines.push('（未做）與批次表指派不符者：需設計表；類型可在章物件加 notYetType 欄覆蓋關鍵詞猜測。');
+    out.push(R('M9', '「還沒辦法」格位置與類型', `字母 ≤ ceil(四選一章數÷3)=${cap}；類型 ≤ ceil(該格數÷3)=${capT}；同句框 0`, bad ? 'fail' : (undetected ? 'review' : 'pass'), `${mc.length} 章四選一；${bad} 項超標`, lines, hits));
   }
 
   // M10 字量與節數
