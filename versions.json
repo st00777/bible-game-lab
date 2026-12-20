@@ -2,12 +2,42 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-21-home-journey",
+      "title": "靈修冒險・每天從哪裡開始？",
+      "stage": "第五階段 · 主畫面與旅人",
+      "date": "2026-12-21",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "在攤開的書桌和旅人的營地之間切換。試試第一次來、七天、三十天和久別回來，從一件裝備找到當天的經文。獨立試玩，重新整理後復原。",
+      "links": [
+        {
+          "label": "A 書桌",
+          "href": "v/2026-12-21-home-journey/?v=A",
+          "primary": true
+        },
+        {
+          "label": "B 營地",
+          "href": "v/2026-12-21-home-journey/?v=B"
+        },
+        {
+          "label": "三十天後",
+          "href": "v/2026-12-21-home-journey/?v=B&day=30"
+        },
+        {
+          "label": "日夜截圖",
+          "href": "v/2026-12-21-home-journey/checks/"
+        }
+      ],
+      "notes": "v/2026-12-21-home-journey/試玩與驗證.md",
+      "deploy": "v/2026-12-21-home-journey.DEPLOY.md"
+    },
+    {
       "id": "2026-12-20-num9-cloud",
       "title": "曠野行記・雲彩停住的地方",
       "stage": "民數記 9 章 · 閱讀對照",
       "date": "2026-12-20",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "同一座營地，白天與夜裡有什麼不同？看看雲彩升起時，營裡的人怎麼走。可以逐景切換、靜態並讀，或回到第一輪比較。無須登入，試讀不留紀錄。",
       "links": [
         {
