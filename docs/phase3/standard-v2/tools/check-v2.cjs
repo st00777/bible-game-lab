@@ -1,6 +1,9 @@
 #!/usr/bin/env node
 // check-v2：選項字母與立場不得調換（標準 3.0 v2.1 §13.1「字母與立場（修訂時）」、§10.4）
-// 用法：node check-v2.cjs <舊稿.json> <新稿.json> [--map 設計單對照.json] [--json]
+// 用法：node check-v2.cjs <舊稿.json> <新稿.json> [--map 設計單對照.json] [--design 設計單檔或資料夾] [--json]
+//       node check-v2.cjs --new <新稿.json> [--design …] [--json]      （只有新章、沒有舊稿；等同舊稿給 {}）
+// 2026-12-20 新章模式：新稿裡「舊稿完全沒有」的章，改跑 §13.1 除「凍結欄位、字母與立場、舊稿必要句」外的全部檢查（tools/newchapter.cjs）；
+//   舊稿有這一章、只是兩邊不是四選一的（修訂成互動章等）仍照舊略過，不當新章。限制見 tools/README.md。
 //   兩檔格式同 pilot/*.json（key → 章物件）。只比兩檔都有、且都是四選一的章。只讀不寫、零外部套件、Node 18。
 // ── 解讀（規格沒寫死處，照最合理的讀法）────────────────────────
 //  1. 設計單第 3 欄「舊四格立場→新字母」對照可用 --map 檔提供：
@@ -18,11 +21,13 @@
 //  4. 「還沒辦法」格：新稿有 positions 欄、舊稿以關鍵詞猜得出該格時，兩者字母不同則 🔎 列出（舊稿格若屬沿用立場，不得換字母）。
 //  5. 結束碼：有 ✗ 擋＝1，否則 0。
 const fs = require('fs'), path = require('path');
-const argv = process.argv.slice(2); const opt = { json: false, map: null, files: [] };
-for (let i = 0; i < argv.length; i++) { const a = argv[i]; if (a === '--json') opt.json = true; else if (a === '--map') opt.map = argv[++i]; else opt.files.push(a); }
-if (opt.files.length < 2) { console.error('用法：node check-v2.cjs <舊稿.json> <新稿.json> [--map 對照.json] [--json]'); process.exit(2); }
+const argv = process.argv.slice(2); const opt = { json: false, map: null, design: null, newOnly: false, files: [] };
+for (let i = 0; i < argv.length; i++) { const a = argv[i]; if (a === '--json') opt.json = true; else if (a === '--map') opt.map = argv[++i]; else if (a === '--design') opt.design = argv[++i]; else if (a === '--new') opt.newOnly = true; else opt.files.push(a); }
+if (opt.newOnly) opt.files.unshift(null);
+if (opt.files.length < 2 || !opt.files[1]) { console.error('用法：node check-v2.cjs <舊稿.json> <新稿.json> [--map 對照.json] [--design 設計單] [--json]\n      node check-v2.cjs --new <新稿.json> [--design 設計單] [--json]'); process.exit(2); }
 const load = p => JSON.parse(fs.readFileSync(path.resolve(p), 'utf8'));
-const OLD = load(opt.files[0]), NEW = load(opt.files[1]), MAP = opt.map ? load(opt.map) : {};
+const { checkNewChapter } = require('./newchapter.cjs');
+const OLD = opt.files[0] ? load(opt.files[0]) : {}, NEW = load(opt.files[1]), MAP = opt.map ? load(opt.map) : {};
 const K = ['A', 'B', 'C', 'D'];
 const flat = s => String(s || '').replace(/\s+/g, '');
 const bigrams = s => { const a = Array.from(flat(s).replace(/[，。、：；？！「」『』（）,.?!]/g, '')); const set = new Set(); for (let i = 0; i < a.length - 1; i++) set.add(a[i] + a[i + 1]); return set; };
@@ -60,11 +65,15 @@ for (const key of Object.keys(NEW).filter(k => NEW[k] && NEW[k].choices && OLD[k
   const status = items.some(i => i.level === 'block') ? 'block' : items.some(i => i.level === 'review') ? 'review' : 'ok';
   results.push({ chapter: key, status, items });
 }
-const skipped = Object.keys(NEW).filter(k => NEW[k] && typeof NEW[k] === 'object' && !(NEW[k].choices && OLD[k] && OLD[k].choices));
+const isChap = k => NEW[k] && typeof NEW[k] === 'object' && (NEW[k].chapter || NEW[k].guide);
+const newChaps = Object.keys(NEW).filter(k => isChap(k) && !(OLD[k] && typeof OLD[k] === 'object' && (OLD[k].choices || OLD[k].interact || OLD[k].q || OLD[k].guide)));
+newChaps.forEach(k => results.push(checkNewChapter(k, NEW[k], { jsonPath: opt.files[1], design: opt.design })));
+const skipped = Object.keys(NEW).filter(k => NEW[k] && typeof NEW[k] === 'object' && !newChaps.includes(k) && !(NEW[k].choices && OLD[k] && OLD[k].choices));
 if (opt.json) { console.log(JSON.stringify({ results, skipped }, null, 2)); } else {
-  const L = [`══ check-v2：選項字母與立場（舊：${path.basename(opt.files[0])}　新：${path.basename(opt.files[1])}${opt.map ? '　對照：' + path.basename(opt.map) : '　無對照，自動偵測'}）══`, ''];
-  results.forEach(r => { L.push(`【${r.chapter}】${{ block: '❌ 擋', review: '🔎 交主編', ok: '✅ 過' }[r.status]}`); r.items.forEach(i => L.push('  · ' + i.msg)); L.push(''); });
-  L.push(`共 ${results.length} 章比對：擋 ${results.filter(r => r.status === 'block').length}、交主編 ${results.filter(r => r.status === 'review').length}、過 ${results.filter(r => r.status === 'ok').length}。`);
+  const L = [`══ check-v2：選項字母與立場（舊：${opt.files[0] ? path.basename(opt.files[0]) : '（無）'}　新：${path.basename(opt.files[1])}${opt.map ? '　對照：' + path.basename(opt.map) : '　無對照，自動偵測'}）══`, ''];
+  results.forEach(r => { L.push(`【${r.chapter}】${r.mode === 'new' ? '〔新章模式〕' : ''}${{ block: '❌ 擋', review: '🔎 交主編', ok: '✅ 過' }[r.status]}`); r.items.forEach(i => L.push('  · ' + i.msg)); L.push(''); });
+  const nOld = results.filter(r => r.mode !== 'new').length, nNew = results.filter(r => r.mode === 'new').length;
+  L.push(`共 ${results.length} 章比對（舊稿比對 ${nOld} 章、新章模式 ${nNew} 章）：擋 ${results.filter(r => r.status === 'block').length}、交主編 ${results.filter(r => r.status === 'review').length}、過 ${results.filter(r => r.status === 'ok').length}。`);
   if (skipped.length) L.push(`略過（非四選一或舊稿沒有）：${skipped.join('、')}`);
   console.log(L.join('\n'));
 }

@@ -45,10 +45,9 @@ for (let i = 0; i < argv.length; i++) {
 }
 if (!opt.file) { console.error('用法：node measure.cjs <章節.json> [--compare <第二個.json>] [--ref <參照集.json>] [--json]'); process.exit(2); }
 
-// ── 共用工具（字數口徑同 inventory.cjs）──────────────
-const len = s => Array.from(String(s || '').replace(/\s+/g, '')).length;
-const txt = v => (v == null ? '' : String(v));
-const K = ['A', 'B', 'C', 'D'];
+// ── 共用工具（字數口徑同 inventory.cjs；2026-12-20 起 len／fieldsOf／seenChars／安全句／出口宣告搬到 lib.cjs）──
+const L_ = require('./lib.cjs');
+const { len, txt, K, fieldsOf, seenChars, checkSafety, stripSafety, GOD, FORM_LABEL, checkDeclaredExits, declaredExits, godObject, CLAIM_RE, HEAVY_WORDS, mentions, singleMentions, extractQuotes } = L_;
 const TOK = { 經: '\uE000', 節: '\uE001', 數: '\uE002' };
 const TOKRE = /[\uE000-\uE002]/g;
 const show = s => String(s).replace(/\uE000/g, '〔經〕').replace(/\uE001/g, '〔節〕').replace(/\uE002/g, '〔數〕');
@@ -72,35 +71,6 @@ const sentencesRaw = s => txt(s).split(/(?<=[。？！；!?\n])/).map(x => x.tri
 const firstN = (s, n) => Array.from(sentencesN(s)[0] || '').filter(c => !/[。？！；]/.test(c)).slice(0, n).join('');
 const stripQuotes = s => txt(s).replace(/「[^」]*」/g, '〔經〕').replace(/『[^』]*』/g, '〔經〕');
 
-// ── 欄位取出 ─────────────────────────────────────
-function fieldsOf(c) {
-  const g = c.guide || {}, ia = c.interact || null;
-  const f = {
-    intro: txt(g.intro), outline: (g.outline || []).map(o => txt(o.text)).join('｜'), focus: txt(g.focus),
-    hard: (g.hard || []).map(txt).join('｜'), scene: txt(c.scene), q: txt(c.q),
-    reflectionTitle: txt(c.reflectionTitle), reflection: txt(c.reflection),
-  };
-  K.forEach(k => { f['choice' + k] = txt((c.choices || []).find(x => x.k === k)?.text); f['resp' + k] = txt((c.responses || {})[k]); });
-  if (ia) {
-    f.iaPrompt = txt(ia.prompt);
-    f.iaItems = (ia.items || []).map(x => txt(x.text)).join('｜') + (ia.pairs || []).map(p => txt(p.l) + '→' + txt(p.r)).join('｜') + (ia.sides || []).map(p => txt(p.text)).join('｜');
-    f.iaHint = txt(ia.hint); f.doneText = txt(ia.doneText); f.skipText = txt(ia.skipText);
-  }
-  ['iaPrompt', 'iaItems', 'iaHint', 'doneText', 'skipText'].forEach(x => { if (f[x] == null) f[x] = ''; });
-  return f;
-}
-// 必看字數（口徑同 inventory.cjs：intro＋focus＋scene＋reflection＋〔四選一章：q＋四選項＋一則回應〕或〔互動章：prompt＋項目＋hint＋doneText〕；不含金句）
-function seenChars(c) {
-  const f = fieldsOf(c), L = {}; for (const [k, v] of Object.entries(f)) L[k] = len(v);
-  const base = L.intro + L.focus + L.scene + L.reflection;
-  if (c.interact) {
-    const done = Math.max(L.doneText || 0, L.skipText || 0);
-    return { avg: base + L.iaPrompt + L.iaItems + L.iaHint + L.doneText, max: base + L.iaPrompt + L.iaItems + L.iaHint + done };
-  }
-  const resp = K.map(k => L['resp' + k]), ch = K.map(k => L['choice' + k]);
-  const cs = ch.reduce((a, b) => a + b, 0);
-  return { avg: +(base + L.q + cs + resp.reduce((a, b) => a + b, 0) / 4).toFixed(1), max: base + L.q + cs + Math.max(...resp) };
-}
 // 玩家文字欄位清單（供 M3/M5…用）
 const PLAYER = ['focus', 'scene', 'q', 'choiceA', 'choiceB', 'choiceC', 'choiceD', 'respA', 'respB', 'respC', 'respD', 'reflectionTitle', 'reflection', 'doneText', 'skipText', 'iaHint'];
 const ALLF = ['intro', 'outline', 'hard', 'focus', 'scene', 'q', 'choiceA', 'choiceB', 'choiceC', 'choiceD', 'respA', 'respB', 'respC', 'respD', 'reflectionTitle', 'reflection', 'iaPrompt', 'iaItems', 'iaHint', 'doneText', 'skipText'];
@@ -251,13 +221,53 @@ function measure(data, refData) {
     out.push(R('M5', '監測詞庫命中', '禁＝0；≤1；其餘 ≤T(N)=' + TN, bad ? 'fail' : 'pass', bad + ' 項超標', lines, hits));
   }
 
-  // M6 宣稱候選
+  // M6 宣稱候選（2026-12-20：詞表補範圍與位置詞；每句列出句中標的節號，交主編核範圍）
   {
-    const RE = /(經文沒有|沒有寫|沒交代|沒有交代|只有|唯一|整章|都|每一|一直|從來|第一個|最後一個|最早|比[^，。？！；]{1,12}晚|[\d一二兩三四五六七八九十]+次)/g;
     const hits = []; const lines = [];
-    keys.forEach(k => ALLF.forEach(fl => { const t = F[k][fl]; if (!t) return; sentencesRaw(stripQuotes(t).replace(VERSE_RE, m => m)).forEach(s => { const ws = [...new Set([...s.matchAll(RE)].map(m => m[0]))]; if (ws.length) hits.push(H(k, fl, s, ws.join('、'))); }); }));
-    lines.push(`共 ${hits.length} 句（${new Set(hits.map(h => h.chapter)).size} 章），每句都要有主編「成立／不成立（反例節號）」結論；已略去「」內經文。`);
+    keys.forEach(k => ALLF.forEach(fl => {
+      const pieces = fl === 'outline' ? ((data[k].guide || {}).outline || []).map(o => ({ t: txt(o.text), nodes: txt(o.nodes) })) : [{ t: F[k][fl], nodes: '' }];
+      pieces.forEach(p => {
+        if (!p.t) return;
+        sentencesRaw(stripQuotes(p.t)).forEach(s => {
+          const ws = [...new Set([...s.matchAll(CLAIM_RE)].map(m => m[0]))];
+          if (!ws.length) return;
+          const tg = mentions(s).map(m => m.text.trim());
+          const tgt = tg.length ? tg.join('、') : (p.nodes ? p.nodes + '（所在段落）' : '');
+          hits.push(H(k, fl, s, ws.join('、') + (tgt ? '｜標的：' + tgt : '')));
+        });
+      });
+    }));
+    lines.push(`共 ${hits.length} 句（${new Set(hits.map(h => h.chapter)).size} 章），每句都要有主編「成立／不成立（反例節號）」結論；已略去「」內經文。2026-12-20 起詞表含範圍與位置詞（這一帶、那裡、同一段、夾在、接在…後面、往前幾節、沒有說、推不出、先前、一帶），每句附「標的」節號（句中節號；沒有就用該段落的節範圍）。⚠ 啟發式，只是提醒。`);
     out.push(R('M6', '宣稱候選', '不設門檻，100% 交主編核對', 'review', hits.length + ' 句待核對', lines, hits));
+  }
+
+  // M6b 重話候選（2026-12-20）：章內每節原文含重話詞（HEAVY_WORDS）＝候選節；列出「必看層沒有出現（引文或單點節號）」者
+  // 必看層＝金句、intro（扣已登記安全句：安全句只指向某節，不算呈現）、focus、scene、q、選項、回應、默想、互動各欄。outline／hard 不算。
+  // 「出現」＝①「」引文經 scripture-strict.judge 判定落在該節，或 ②單點節號（「15 節」；範圍如「8–19 節」不算）。⚠ 只是交主編的提醒清單，不是自動判錯。
+  {
+    const lines = [], skipped = []; const S = L_.strict(); let tot = 0, miss = 0;
+    keys.forEach(k => {
+      const kk = L_.chapterKey(k), pg = kk && L_.pages(kk.code, kk.ch);
+      if (!S || !pg || !pg.idOk) { skipped.push(k); return; }
+      const c = data[k], g = c.guide || {}, ia = c.interact || {};
+      const seen = [['guide.intro', g.intro], ['guide.focus', g.focus], ['verse', c.verse], ['scene', c.scene], ['q', c.q], ['reflectionTitle', c.reflectionTitle], ['reflection', c.reflection],
+        ['interact.prompt', ia.prompt], ['interact.hint', ia.hint], ['interact.doneText', ia.doneText], ['interact.skipText', ia.skipText]];
+      (c.choices || []).forEach(x => seen.push(['choices', x.text])); K.forEach(x => seen.push(['responses', (c.responses || {})[x]]));
+      (ia.items || []).forEach(x => seen.push(['interact.items', x.text])); (ia.pairs || []).forEach(x => { seen.push(['interact.pairs', x.l]); seen.push(['interact.pairs', x.r]); }); (ia.sides || []).forEach(x => seen.push(['interact.sides', x.text]));
+      const presented = new Set();
+      seen.forEach(([p, t]) => {
+        if (!t) return; const tx = p === 'guide.intro' ? stripSafety(c, p, t) : String(t);
+        singleMentions(tx).forEach(n => presented.add(n));
+        extractQuotes(tx).forEach(qt => { if (len(qt.q) < 2) return; const r = S.judge(L_.pages, kk.code, kk.ch, qt.q, null); if (r.found && L_.judgeOK(r.verdict)) r.found.nums.forEach(n => presented.add(n)); });
+      });
+      const cand = []; pg.units.forEach(u => { const ws = HEAVY_WORDS.filter(w => u.text.includes(w)); if (ws.length) cand.push({ nums: u.nums, ws }); });
+      const missing = cand.filter(x => !x.nums.some(n => presented.has(n)));
+      tot += cand.length; miss += missing.length;
+      lines.push(`${k}：重話候選 ${cand.length} 節；必看層沒出現 ${missing.length} 節` + (missing.length ? '：' + missing.map(x => `${kk.ch}:${x.nums[0]}${x.nums.length > 1 ? '-' + x.nums[x.nums.length - 1] : ''}〔${x.ws.join('、')}〕`).join('、') : ''));
+    });
+    if (skipped.length) lines.push(`（略過 ${skipped.join('、')}：沒有 CUNP1 章頁快取 ${L_.CACHE_DIR} 或 scripture-strict.js 載入失敗；不上網補抓）`);
+    lines.push(`詞表（可在 lib.cjs HEAVY_WORDS 擴充）：${HEAVY_WORDS.join('、')}。`);
+    out.push(R('M6b', '重話候選（必看層有沒有出現）', '不設門檻，交主編判「該不該進必看層」', 'review', `${tot} 節候選；${miss} 節必看層沒出現`, lines, []));
   }
 
   // M7 「今天」密度
@@ -269,7 +279,6 @@ function measure(data, refData) {
 
   // M8 出口分布與可見率（標準 v2.1：P3-1、P3-6）
   {
-    const GOD = /(向神|跟神|對神|禱告|祢|向主|跟主|對主|神面前|向他說|對祂說|跟祂說|告訴神|求神|求祂|求主|向祂|問神|把.{0,12}帶給神|帶到神|(替|為).{0,12}求)/;
     const FORM = [
       ['f 代求（替自己或替人）', /(替|為).{0,12}(禱告|代求|求)|代求|(求神|求祂|求主)/],
       ['e 寫給神', /寫給神|寫給祂|寫下.{0,8}給神|可以寫給/],
@@ -281,24 +290,37 @@ function measure(data, refData) {
     const lines = [], hits = []; let bad = 0; const formCh = {}, forms = new Set(); let reflCh = 0;
     const hasExit = t => !!t && GOD.test(t);
     keys.forEach(k => {
-      const ex = []; RESP_SLOTS.concat(['doneText', 'reflection']).forEach(sl => { const t = F[k][sl]; if (hasExit(t)) { const form = FORM.find(([, re]) => re.test(norm(t)))[0]; ex.push({ sl, form }); } });
-      const inRefl = ex.some(e => e.sl === 'reflection'), inDone = ex.some(e => e.sl === 'doneText');
+      const c = data[k], dx = declaredExits(c);
+      const ex = [];
+      if (dx.declared) {
+        // 2026-12-20：有 _meta.exit／_meta.exits 宣告就以宣告為準（形式不靠關鍵詞猜）；工具只驗「欄位有字、有向神的對象」
+        checkDeclaredExits(c).forEach(e => {
+          if (!e.hasText) { bad++; lines.push(`❌ ${k}.${e.field} 宣告有出口，但欄位是空的`); return; }
+          if (!e.god.ok) { bad++; lines.push(`❌ ${k}.${e.field} 宣告有出口（形式 ${e.form || '未標'}），但沒有向神的對象（沒有向神／禱告／祢等詞，也沒有點到金句字句）`); return; }
+          ex.push({ sl: e.field, form: FORM_LABEL[e.form] || '未標形式', via: e.god.via, declared: true });
+        });
+      } else {
+        RESP_SLOTS.concat(['doneText', 'skipText', 'reflection']).forEach(sl => { const t = F[k][sl]; if (hasExit(t)) { const form = FORM.find(([, re]) => re.test(norm(t)))[0]; ex.push({ sl, form }); } });
+      }
+      const inRefl = ex.some(e => e.sl === 'reflection'), inDone = ex.some(e => e.sl === 'doneText'), inSkip = ex.some(e => e.sl === 'skipText');
       const respEx = ex.filter(e => e.sl.startsWith('resp')), nResp = respEx.length;
-      const vis = (inRefl || inDone) ? 1 : nResp / 4;
+      // §6.3：默想題有出口＝1；doneText 有出口且 skipText 也有＝1；只有 doneText（或只有 skipText）＝「完成互動者 1」另列，不能直接給 1；否則＝帶出口回應格數÷4
+      const vis = (inRefl || (inDone && inSkip)) ? 1 : nResp / 4;
       if (inRefl) reflCh++;
-      let msg = `${k}：可見率 ${vis}（${inRefl ? '默想題' : inDone ? 'doneText' : nResp ? '回應 ' + respEx.map(e => e.sl.slice(-1)).join('、') : '無'}）`;
+      let msg = `${k}：可見率 ${vis}（${inRefl ? '默想題' : inDone && inSkip ? 'doneText＋skipText' : nResp ? '回應 ' + respEx.map(e => e.sl.slice(-1)).join('、') : '無'}）${dx.declared ? '〔依宣告〕' : ''}`;
+      if (inDone !== inSkip && !inRefl) msg += `；${inDone ? '完成互動者 1（只有 doneText 有出口，skipText 沒有；跳過的人看不到）' : '只有 skipText 有出口'}，不能直接給 1`;
       if (vis < 0.5) { bad++; msg += ' ❌ <1/2'; }
       else if (vis < 1) { const okCell = respEx.some(e => !insuff(k, e.sl.slice(-1))); if (!okCell) { bad++; msg += ' ❌ 只掛在「不足」位置'; } }
       lines.push(msg);
       const fs_ = [...new Set(ex.map(e => e.form))]; fs_.forEach(f => { forms.add(f); (formCh[f] = formCh[f] || new Set()).add(k); });
       if (nResp > 2) { bad++; lines.push(`❌ ${k} 有 ${nResp} 則回應帶出口（≤2）`); }
       if (nResp === 4) { bad++; lines.push(`❌ ${k} 四則回應全帶出口`); }
-      ex.forEach(e => hits.push(H(k, e.sl, sentencesRaw(F[k][e.sl]).find(s => GOD.test(s)) || F[k][e.sl].slice(0, 40), e.form)));
+      ex.forEach(e => hits.push(H(k, e.sl, sentencesRaw(F[k][e.sl]).find(s => GOD.test(s)) || F[k][e.sl].slice(0, 40), e.form + (e.via ? '｜對象：' + e.via : ''))));
     });
     const capR = ceil(N * 0.6); if (reflCh > capR) { bad++; lines.push(`❌ 出口在默想題的章 ${reflCh} > ceil(N×0.6)=${capR}`); } else lines.push(`出口在默想題的章 ${reflCh}（上限 ${capR}）`);
     if (forms.size < 3) { bad++; lines.push(`❌ 全批只偵測到 ${forms.size} 種形式（≥3）：${[...forms].join('、') || '無'}`); }
     const cap = ceil(N * 0.4); for (const [f, st] of Object.entries(formCh)) { if (st.size > cap) { bad++; lines.push(`❌ 形式「${f}」出現在 ${st.size} 章 > ceil(N×0.4)=${cap}`); } else lines.push(`形式「${f}」${st.size} 章（上限 ${cap}）`); }
-    lines.push('註：形式與位置以關鍵詞近似偵測，未對照設計單宣告；兜不上 b–f 者歸 a，請主編覆核。「不足」位置依 positions 標籤，無標籤時以選項文字關鍵詞猜。');
+    lines.push('註：有 _meta.exit／_meta.exits 宣告的章，形式依宣告、工具只驗有沒有出口與向神的對象（GOD 詞或點到金句字句，啟發式）；沒宣告的章仍以關鍵詞近似偵測、兜不上 b–f 者歸 a，請主編覆核。M8 已掃 skipText（2026-12-20）。「不足」位置依 positions 標籤，無標籤時以選項文字關鍵詞猜。');
     out.push(R('M8', '出口分布與可見率', `每章可見率 ≥1/2；只靠回應時一格不在「不足」位置；形式 ≥3；同形式 ≤${cap} 章；同章回應 ≤2；不得四格全有；出口在默想題的章 ≤${capR}`, bad ? 'fail' : 'pass', `${bad} 項超標；形式 ${forms.size} 種`, lines, hits));
   }
 
@@ -324,14 +346,17 @@ function measure(data, refData) {
     const lines = [], hits = []; let bad = 0;
     keys.forEach(k => {
       const c = data[k], f = F[k], bn = !!txt(c.budgetNote).trim(); const over = [];
-      const chk = (fl, label, limit, wide) => { const n = len(f[fl]); if (!f[fl]) return; const lim = bn && wide ? wide : limit; if (n > lim) over.push(`${label} ${n}>${lim}`); else if (bn && wide && n > limit) over.push(`${label} ${n}>${limit}（有 budgetNote，放寬至 ${wide}）`); };
+      const sf = checkSafety(c), safeIntro = sf.byField.intro || 0;   // 安全句（_meta.safety）不計字量（P4-3）；登記找不到＝報錯
+      sf.errors.forEach(e => { bad++; lines.push(`❌ ${k}：${e}`); });
+      if (sf.items.length) { const okI = sf.items.filter(x => x.found); lines.push(`${k}：安全句 ${okI.reduce((a, x) => a + x.chars, 0)} 字（登記 ${sf.items.length} 句；其中 intro ${safeIntro} 字，已從 intro 字數與必看合計扣除；其他欄只列出不影響預算）；intro 本文 ${len(f.intro) - safeIntro}（含安全句共 ${len(f.intro)}）`); }
+      const chk = (fl, label, limit, wide) => { const n = len(f[fl]) - (fl === 'intro' ? safeIntro : 0); if (!f[fl]) return; const lim = bn && wide ? wide : limit; if (n > lim) over.push(`${label} ${n}>${lim}`); else if (bn && wide && n > limit) over.push(`${label} ${n}>${limit}（有 budgetNote，放寬至 ${wide}）`); };
       chk('intro', 'intro', 120, 180); chk('focus', 'focus', 40); chk('scene', 'scene', 60);
       K.forEach(x => chk('choice' + x, '選項' + x, 24)); K.forEach(x => chk('resp' + x, '回應' + x, 80, 110)); chk('doneText', 'doneText', 80);
       const sc = seenChars(c); if (sc.max > 600) over.push(`必看 ${sc.max}（均 ${sc.avg}）>600`);
       if (over.length) { const unexcused = over.filter(o => !/有 budgetNote/.test(o)); if (unexcused.length) bad++; lines.push(`${k}${bn ? '〔有 budgetNote〕' : ''}：${over.join('；')}`); }
-      RESP_SLOTS.forEach(sl => { const t = F[k][sl]; if (!t) return; const refs = new Set(); for (const m of t.matchAll(/第\s*(\d+)(?:\s*[-–－~、]\s*\d+)*\s*節|(\d+)\s*[:：]\s*(\d+)|(\d+)\s*節/g)) refs.add(m[1] || (m[2] + ':' + m[3]) || m[4]); if (refs.size > 1) { bad++; hits.push(H(k, sl, t.slice(0, 50), `節號 ${refs.size} 處：${[...refs].join('、')} ❌`)); } });
+      RESP_SLOTS.forEach(sl => { const t = F[k][sl]; if (!t) return; const refs = new Set(); for (const m of t.matchAll(/第\s*(\d+)(?:\s*[-–－~、]\s*\d+)*\s*節|(\d+)\s*[:：]\s*(\d+)|(\d+)\s*節/g)) refs.add(m[1] || (m[2] != null ? m[2] + ':' + m[3] : m[4])); if (refs.size > 1) { bad++; hits.push(H(k, sl, t.slice(0, 50), `節號 ${refs.size} 處：${[...refs].join('、')} ❌`)); } });
     });
-    const seen = keys.map(k => `${k} ${seenChars(data[k]).max}`).join('、');
+    const seen = keys.map(k => { const sc = seenChars(data[k]); return `${k} ${sc.max}` + (sc.safety ? `（已扣安全句 ${sc.safety}）` : ''); }).join('、');
     lines.push('必看字數（最長那則回應計）：' + seen);
     out.push(R('M10', '字量與節數', '超預算且無 budgetNote＝列出；回應節數 >1＝❌', bad ? 'fail' : 'pass', `${bad} 項超標`, lines, hits));
   }
