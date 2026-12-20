@@ -25,5 +25,37 @@
   · C：視為新立場（與舊稿同字母相似度 0.00）
   · D：視為新立場（與舊稿同字母相似度 0.00）
 
-共 4 章比對：擋 0、交主編 1、過 3。
+共 4 章比對（舊稿比對 4 章、新章模式 0 章）：擋 0、交主編 1、過 3。
 略過（非四選一或舊稿沒有）：NUM21、NUM24、NUM25
+
+# ── 新章模式（2026-12-20）：node standard-v2/tools/check-v2.cjs --new standard-v2/pilot-new/new/DEU1.json ──
+══ check-v2：選項字母與立場（舊：（無）　新：DEU1.json　無對照，自動偵測）══
+
+【DEU1】〔新章模式〕🔎 交主編
+  · 欄位齊全（四選一）
+  · ⚠ 超預算（有 budgetNote，交主編判是否接受）：intro 本文 207>180 〔預算來源：設計單 DEU1.md；有 budgetNote〕
+  · 安全句 40 字，1 句（已登記於 _meta.safety，intro 預算不計）
+  · 每則回應節數 ≤1
+  · 回應／doneText／skipText 無指示句
+  · 玩家字裡無內部術語（位置／讀法／我還好／還沒辦法／出口／形式／必看層）
+  · 出口：reflection（形式 c；對象：GOD詞）
+  · ⚠ 引文實際所在節與句中最近標的節號不一致 1 處（交主編判）：guide.hard[1]：「竟違背耶和華的命令，擅自上山…」實際在 1:43，句中最近標的 42 節
+  · 「」判定：32 條，32 條通過／片語通過，0 條失敗（scripture-strict.judge，CUNP1 快取）
+
+共 1 章比對（舊稿比對 0 章、新章模式 1 章）：擋 0、交主編 1、過 0。
+
+# ── node standard-v2/tools/check-v2.cjs --new standard-v2/pilot-new/new/DEU2.json ──
+══ check-v2：選項字母與立場（舊：（無）　新：DEU2.json　無對照，自動偵測）══
+
+【DEU2】〔新章模式〕🔎 交主編
+  · 欄位齊全（互動章 order）
+  · ⚠ 超預算（有 budgetNote，交主編判是否接受）：intro 本文 232（另有安全句 60 字不計；含安全句 292）>180；幕6 24>22 〔預算來源：_meta.budget；有 budgetNote〕
+  · 安全句 128 字，3 句（已登記於 _meta.safety，intro 預算不計）
+  · 回應／doneText／skipText 無指示句
+  · 玩家字裡無內部術語（位置／讀法／我還好／還沒辦法／出口／形式／必看層）
+  · 出口：doneText（形式 a；對象：GOD詞）、skipText（形式 d；對象：點到金句「他都知道了」）
+  · 引文所在節與句中最近標的節號一致（有標號者）
+  · 1 處散文引文句中沒標節號，未比對節號
+  · 「」判定：27 條，27 條通過／片語通過，0 條失敗（scripture-strict.judge，CUNP1 快取）
+
+共 1 章比對（舊稿比對 0 章、新章模式 1 章）：擋 0、交主編 1、過 0。

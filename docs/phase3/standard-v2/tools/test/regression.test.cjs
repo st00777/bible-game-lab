@@ -83,15 +83,17 @@ test('M8 掃 skipText、形式讀宣告：定稿兩章合計 3 種形式（c、a
   assert.ok(m8.hits.some(h => h.chapter === 'DEU2' && h.field === 'skipText'));
 });
 
-test('字數扣安全句：DEU1 intro 本文＝總字數−登記的 intro 安全句字數，且不報超標', () => {
+test('字數扣安全句：DEU1 intro 本文＝總字數−登記的 intro 安全句字數；登記無漂移；超預算要如實報', () => {
+  // 2026-12-20 主編複審後 intro 末句改成「45 節要連着 42–43 節讀：這一節記的是加低斯那一次。」（指回前後文，沒有條件句保護），
+  // 本工具判它不是安全句短版、不登記，所以 intro 照實算；若日後登記了，這裡的算式自動跟著走。
   const c = FIXED1.DEU1, total = len(c.guide.intro);
   const safeIntro = (c._meta.safety || []).filter(s => s.field === 'guide.intro').reduce((a, s) => a + len(s.text), 0);
   const m = metric(measure(write('fix1.json', FIXED1)), 'M10');
+  assert.ok(!m.lines.some(x => /登記的安全句|不存在/.test(x)), '登記不該漂移');
+  const body = total - safeIntro;
   const l = m.lines.find(x => /^DEU1：安全句/.test(x));
-  if (safeIntro) assert.ok(l && l.includes(`intro 本文 ${total - safeIntro}（含安全句共 ${total}）`), l);
-  assert.ok(total - safeIntro <= 180, 'DEU1 intro 本文應 ≤180（預算）');
-  assert.ok(!m.lines.some(x => /^DEU1.*intro \d+>/.test(x) && !/有 budgetNote/.test(x)));   // 只剩「放寬至 180」的資訊行
-  assert.strictEqual(m.status, 'pass');
+  assert.ok(l && l.includes(`intro 本文 ${body}（含安全句共 ${total}）`), l);
+  assert.strictEqual(m.lines.some(x => new RegExp(`^DEU1〔有 budgetNote〕：intro ${body}>180`).test(x)), body > 180);
 });
 
 test('字數扣安全句：DEU2 修正前 intro 本文 214（含 274、安全句 60）；定稿 232（含 292）', () => {

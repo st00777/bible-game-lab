@@ -97,12 +97,8 @@
       "note": "3.0 新欄位只放這裡，不進章物件；進 content.js 時連同 budgetNote、positions、notYetType、_meta、_writerNotes 一起拿掉。設計單 v2 暫定非定案（james-questions Q2–Q4 未回）。",
       "safety": [
         {
-          "field": "guide.intro",
-          "text": "讀到 45 節若想起自己曾經求了很久的事：這一節記的是那一次，不能拿來替你的禱告下結論。"
-        },
-        {
           "field": "guide.hard[3]",
-          "text": "讀到這裡，若想起自己曾經認過的錯，或求了很久的事，單憑這一段，推不出自己已經錯過了、認錯也沒用；這一段也沒有說神會怎樣回應你的禱告。"
+          "text": "讀到這裡，若想起自己曾經認過的錯，單憑這一段，推不出自己已經錯過了、認錯也沒用。"
         }
       ],
       "goal": {
