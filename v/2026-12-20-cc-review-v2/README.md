@@ -2,7 +2,7 @@
 
 給 James 在手機上實際審稿用：每章切「舊版／新版／並排」、記審稿分鐘數、判「放行／要改／退回」、寫備註，最後匯出一段純文字貼回對話。
 
-**目前資料是假資料**（民 21–27 第一版試產的舊／新稿），之後換成 ROM3、EPH3、HEB6、REV6、GEN5、GEN37、EXO38、LEV4 的舊稿與新稿，**只換 `data/chapters.json`，不用改程式**。
+**目前資料（2026-12-20 換入）**：標準 3.0 第二版試產 8 章，順序 GEN5、GEN37、EXO38、LEV4、ROM3、EPH3、HEB6、REV6。舊版取自 `docs/phase3/standard-v2/pilot/old-batch.json`（正式專案 dev `91371bd` 的 content.js，即目前正式站內容），新版取自同資料夾 `new-batch.json`（主編第二關已套用的定稿；HEB6 是暫定稿）。換入時拿掉了 `_writerNotes`、`_provisional`、`_archived`、`positions`、`notYetType`、`stanceMap` 這些團隊欄位（原檔仍保留）。之前的民 21–27 假資料已移除。
 
 ## 資料格式 `data/chapters.json`
 
@@ -14,6 +14,7 @@
       "key": "ROM3",              // 章鍵，也是 localStorage 紀錄的鍵（換資料時同一章請保持不變，紀錄才接得上）
       "title": "羅馬書 3",         // 顯示名稱
       "genre": "書信論述",         // 選填
+      "reviewHint": "本章測：…",   // 選填：給審稿人的提示，顯示在章名下方（可用 \n 換行）
       "old": { /* 章物件，格式同正式 content.js 的章物件 */ },
       "new": { /* 章物件；可帶 goal、budgetNote 等設計欄位，會收在「設計單」展開層 */ }
     }
@@ -22,6 +23,7 @@
 ```
 
 - `old`／`new` 任一個可為 `null`（畫面顯示「這一章沒有這個版本」）。
+- 章物件同時有 `interact` 和 `q` 時（類型Ⅲ：新玩家只做互動，舊四選一只在重看舊紀錄時出現），四選一收進「舊四選一（凍結…）」展開層；排序題的項目照資料順序（正確順序）列出，並註明遊戲裡會打亂。
 - 章物件認得的欄位：`guide{intro,focus,outline[],hard[]}`、`verse`、`verseRef`、`scene`、`sceneEmoji`、`q`、`choices[{k,text}]`、`responses{A..D}`、`interact{kind,prompt,items|pairs|sides,hint,doneText,skipText}`、`reflectionTitle`、`reflection`、`baseItem`、`bonusItem`。不認得的欄位不顯示。
 - **必看字數**：口徑同 `docs/phase3/inventory/inventory.cjs`（intro＋focus＋scene＋默想＋〔題目＋四選項＋回應〕或〔互動提示＋項目＋提示＋完成文〕，不含金句）。
 - 分層：必看層直接顯示；節次大綱、難處說明、裝備、設計單在「展開」層，點開才看。

@@ -39,17 +39,21 @@
     if (g.focus) h += '<div class="blk focus">' + esc(g.focus) + '</div>';
     if (o.verse) h += '<div class="blk verse">' + esc(o.verse) + '<small>' + esc(o.verseRef || '') + '</small></div>';
     if (o.scene) h += '<div class="blk scene"><div class="lbl">場景</div><p>' + esc(o.sceneEmoji || '') + ' ' + esc(o.scene) + '</p></div>';
+    var qh = '';
     if (o.q) {
-      h += '<div class="blk"><p class="q">' + esc(o.q) + '</p>';
+      qh += '<div class="blk"><p class="q">' + esc(o.q) + '</p>';
       var sel = S.pick[pid];
-      (o.choices || []).forEach(function (c) { h += '<button type="button" class="choice" data-pick="' + pid + '" data-k="' + esc(c.k) + '" aria-pressed="' + (sel === c.k) + '"><b>' + esc(c.k) + '</b>' + esc(c.text) + '</button>'; });
-      if (sel && o.responses && o.responses[sel] != null) h += '<div class="resp">' + esc(o.responses[sel]) + '</div>';
-      else h += '<p class="muted">點一個選項，看對應的回應。</p>';
-      h += '</div>';
+      (o.choices || []).forEach(function (c) { qh += '<button type="button" class="choice" data-pick="' + pid + '" data-k="' + esc(c.k) + '" aria-pressed="' + (sel === c.k) + '"><b>' + esc(c.k) + '</b>' + esc(c.text) + '</button>'; });
+      if (sel && o.responses && o.responses[sel] != null) qh += '<div class="resp">' + esc(o.responses[sel]) + '</div>';
+      else qh += '<p class="muted">點一個選項，看對應的回應。</p>';
+      qh += '</div>';
     }
+    // 互動章（類型Ⅲ）同時留著舊四選一：新玩家只做互動，舊題只在重看舊紀錄時出現，所以收進展開層
+    if (qh && !o.interact) h += qh;
     if (o.interact) {
       var ia = o.interact, open = S.pick[pid + ':ia'];
-      h += '<div class="blk"><div class="lbl">互動（' + esc(ia.kind || '') + '）</div><p class="q">' + esc(ia.prompt || '') + '</p>';
+      h += '<div class="blk"><div class="lbl">互動（' + esc({ order: '排序', match: '配對', sides: '分邊' }[ia.kind] || ia.kind || '') + '）</div><p class="q">' + esc(ia.prompt || '') + '</p>';
+      if (ia.kind === 'order') h += '<p class="muted">遊戲裡會打亂順序讓玩家排；這裡照正確順序列出。</p>';
       var li = '';
       (ia.sides || []).forEach(function (s) { li += '<li><b>' + esc(s.label || '') + '</b>　' + esc(s.text) + ' <span class="muted">' + esc(s.ref || '') + '</span></li>'; });
       (ia.items || []).forEach(function (s) { li += '<li>' + esc(s.text) + ' <span class="muted">' + esc(s.ref || '') + '</span></li>'; });
@@ -59,6 +63,7 @@
       h += '<button type="button" class="choice" data-ia="' + pid + '" aria-pressed="' + !!open + '">' + (open ? '收起完成文與略過文' : '看完成文與略過文') + '</button>';
       if (open) { h += '<div class="resp"><b>完成文</b>　' + esc(ia.doneText || '') + '</div>'; if (ia.skipText) h += '<div class="resp"><b>略過</b>　' + esc(ia.skipText) + '</div>'; }
       h += '</div>';
+      if (qh) h += '<details><summary>舊四選一（凍結，只在重看舊紀錄時出現）</summary>' + qh + '</details>';
     }
     if (o.reflection) h += '<div class="blk"><div class="lbl">默想・' + esc(o.reflectionTitle || '') + '</div><p>' + esc(o.reflection) + '</p></div>';
     // 展開層
@@ -134,7 +139,7 @@
     $('stage').className = 'stage' + (v === 'both' ? ' both' : '');
     if (v === 'both') h = '<p class="swipe-hint">← 左右滑動，切換舊版／新版 →</p><div class="panes both">' + o + n + '</div>';
     else h = '<div class="panes">' + (v === 'old' ? o : n) + '</div>';
-    $('stage').innerHTML = '<p class="sub" style="padding:0 10px">' + esc(c.title) + (c.genre ? '・' + esc(c.genre) : '') + '</p>' + h;
+    $('stage').innerHTML = '<p class="sub" style="padding:0 10px">' + esc(c.title) + (c.genre ? '・' + esc(c.genre) : '') + '</p>' + (c.reviewHint ? '<p class="hint">' + esc(c.reviewHint) + '</p>' : '') + h;
   }
   function renderBar() {
     document.querySelectorAll('#seg-view button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.v === S.view)); });

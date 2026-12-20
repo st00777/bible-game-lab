@@ -80,7 +80,7 @@ git push origin main
 - 上線驗證紀錄：`VERIFY-2026-12-19.md`（自動化／瀏覽器模擬／真機分開寫）。
 - 第三階段原有產品基準與整合規格：[`docs/phase3/legacy-baseline.md`](docs/phase3/legacy-baseline.md)（CC 2026-12-19；盤點與規格，不是決策）。
 - 第三階段 CC 獨立審查（2026-12-20）：[`docs/phase3/00-cc-review-summary.md`](docs/phase3/00-cc-review-summary.md) 為總覽，下分 01 驗收、02 經文、03 字型、04 內容盤點與日記版本、05 內容生產標準 3.0、06 代表章改寫、07 民 21–27 試產；比較台 `v/2026-12-20-cc-reading-lab/`。全部是草案與樣品，等 James 決定。
-- 審稿比較頁 v2（2026-12-20）：`v/2026-12-20-cc-review-v2/`，**審稿頁（資料待換）**；現為民 21–27 假資料，資料格式見該資料夾 README.md。
+- 審稿比較頁 v2（2026-12-20）：`v/2026-12-20-cc-review-v2/`，**審稿頁（8 章定稿・待 James 審）**；標準 3.0 第二版試產 GEN5、GEN37、EXO38、LEV4、ROM3、EPH3、HEB6（暫定稿）、REV6 的舊版／定稿，資料格式見該資料夾 README.md。
 
 - 作品作者的說明：各版資料夾內的 `試玩與驗證.md`，原始數據在 `checks/`。
 - 部署時的改動：`v/*.DEPLOY.md`。
