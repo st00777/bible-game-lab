@@ -92,7 +92,9 @@ test('字數扣安全句：DEU1 intro 本文＝總字數−登記的 intro 安�
   assert.ok(!m.lines.some(x => /登記的安全句|不存在/.test(x)), '登記不該漂移');
   const body = total - safeIntro;
   const l = m.lines.find(x => /^DEU1：安全句/.test(x));
-  assert.ok(l && l.includes(`intro 本文 ${body}（含安全句共 ${total}）`), l);
+  // 2026-12-20 夜 James 同意拿掉 hard[3] 最後一句後，DEU1 已無任何登記安全句：此時不應出現「安全句」行。
+  if ((c._meta.safety || []).length === 0) assert.ok(!l, '沒有登記安全句卻列出安全句行：' + l);
+  else assert.ok(l && l.includes(`intro 本文 ${body}（含安全句共 ${total}）`), l);
   assert.strictEqual(m.lines.some(x => new RegExp(`^DEU1〔有 budgetNote〕：intro ${body}>180`).test(x)), body > 180);
 });
 
