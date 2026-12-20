@@ -1,0 +1,152 @@
+{
+  "layouts": 168,
+  "issues": [],
+  "states": {
+    "Afirst": {
+      "count": 0,
+      "n": 0,
+      "day": "2027-01-01",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "A",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    },
+    "A7": {
+      "count": 7,
+      "n": 8,
+      "old": "NUM14",
+      "day": "2027-01-01",
+      "last": "2026-12-31",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "A",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    },
+    "A30": {
+      "count": 30,
+      "n": 32,
+      "old": "NUM9",
+      "day": "2027-01-01",
+      "last": "2026-12-31",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "A",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    },
+    "Areturn": {
+      "count": 30,
+      "n": 34,
+      "old": "EXO38",
+      "day": "2027-01-01",
+      "last": "2026-11-17",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "A",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    },
+    "Bfirst": {
+      "count": 0,
+      "n": 0,
+      "day": "2027-01-01",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "B",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    },
+    "B7": {
+      "count": 7,
+      "n": 8,
+      "old": "NUM14",
+      "day": "2027-01-01",
+      "last": "2026-12-31",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "B",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    },
+    "B30": {
+      "count": 30,
+      "n": 32,
+      "old": "NUM9",
+      "day": "2027-01-01",
+      "last": "2026-12-31",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "B",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    },
+    "Breturn": {
+      "count": 30,
+      "n": 34,
+      "old": "EXO38",
+      "day": "2027-01-01",
+      "last": "2026-11-17",
+      "title": "NUM20",
+      "msg": false,
+      "variant": "B",
+      "storage": [
+        true,
+        true,
+        true
+      ],
+      "origin": "null"
+    }
+  },
+  "samples": [],
+  "requests": [
+    "",
+    "frame.js",
+    "preview.html",
+    "home.css",
+    "icons.js",
+    "catalog.js",
+    "rules.js",
+    "achievements.js",
+    "model.js",
+    "book.js",
+    "home.js",
+    "collection.js",
+    "flow.js",
+    "art/avatar.webp",
+    "img/reader/num20-rock.webp",
+    "art/room.webp",
+    "art/seal-heart.svg",
+    "art/pin9.webp",
+    "art/seal-tool.svg"
+  ]
+}

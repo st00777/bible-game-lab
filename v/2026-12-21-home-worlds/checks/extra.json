@@ -1,0 +1,24 @@
+[
+  {
+    "v": "A",
+    "profile": "m",
+    "focus": true,
+    "guide": true,
+    "calendar": true,
+    "ahead": true,
+    "cleared": true,
+    "night": true,
+    "escape": true
+  },
+  {
+    "v": "B",
+    "profile": "m",
+    "focus": true,
+    "guide": true,
+    "calendar": true,
+    "ahead": true,
+    "cleared": true,
+    "night": true,
+    "escape": true
+  }
+]

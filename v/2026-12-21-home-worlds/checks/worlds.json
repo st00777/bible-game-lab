@@ -1,0 +1,78 @@
+{
+  "pictures": [
+    {
+      "v": "B",
+      "key": "NUM20",
+      "source": "img/reader/num20-rock.webp"
+    },
+    {
+      "v": "B",
+      "key": "NUM21",
+      "source": "art/bronze.webp"
+    },
+    {
+      "v": "B",
+      "key": "NUM9",
+      "source": "art/cloud.webp"
+    },
+    {
+      "v": "B",
+      "key": "NUM26",
+      "source": "img/reader/num26-census.webp"
+    },
+    {
+      "v": "A",
+      "key": "NUM20",
+      "source": "img/reader/num20-rock.webp"
+    },
+    {
+      "v": "A",
+      "key": "NUM21",
+      "source": "art/bronze.webp"
+    },
+    {
+      "v": "A",
+      "key": "NUM9",
+      "source": "art/cloud.webp"
+    },
+    {
+      "v": "A",
+      "key": "NUM26",
+      "source": "img/reader/num26-census.webp"
+    }
+  ],
+  "desk": [
+    {
+      "label": "notes",
+      "x": 102,
+      "y": 222
+    },
+    {
+      "label": "bless",
+      "x": 22,
+      "y": 292
+    },
+    {
+      "label": "progress",
+      "x": 118,
+      "y": 386
+    },
+    {
+      "label": "painting:NUM20",
+      "x": 285,
+      "y": 393
+    },
+    {
+      "label": "traveler",
+      "x": 286,
+      "y": 256
+    }
+  ],
+  "modes": [
+    "B",
+    "A"
+  ],
+  "isolation": {
+    "B": "no engine during any pace"
+  }
+}

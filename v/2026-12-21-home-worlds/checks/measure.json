@@ -1,0 +1,76 @@
+[
+  {
+    "v": "A",
+    "key": "NUM20",
+    "files": [
+      "art/avatar.webp",
+      "art/room.webp",
+      "img/reader/num20-rock.webp"
+    ],
+    "artBytes": 474574
+  },
+  {
+    "v": "A",
+    "key": "NUM21",
+    "files": [
+      "art/avatar.webp",
+      "art/bronze.webp",
+      "art/room.webp"
+    ],
+    "artBytes": 664176
+  },
+  {
+    "v": "A",
+    "key": "NUM9",
+    "files": [
+      "art/avatar.webp",
+      "art/cloud.webp",
+      "art/room.webp",
+      "img/reader/num9-cloud-pillar.webp"
+    ],
+    "artBytes": 551406
+  },
+  {
+    "v": "A",
+    "key": "NUM26",
+    "files": [
+      "art/avatar.webp",
+      "art/room.webp",
+      "img/reader/num26-census.webp"
+    ],
+    "artBytes": 472828
+  },
+  {
+    "v": "B",
+    "key": "NUM20",
+    "files": [
+      "img/reader/num20-rock.webp"
+    ],
+    "artBytes": 225878
+  },
+  {
+    "v": "B",
+    "key": "NUM21",
+    "files": [
+      "art/bronze.webp"
+    ],
+    "artBytes": 415480
+  },
+  {
+    "v": "B",
+    "key": "NUM9",
+    "files": [
+      "art/cloud.webp",
+      "img/reader/num9-cloud-pillar.webp"
+    ],
+    "artBytes": 302710
+  },
+  {
+    "v": "B",
+    "key": "NUM26",
+    "files": [
+      "img/reader/num26-census.webp"
+    ],
+    "artBytes": 224132
+  }
+]

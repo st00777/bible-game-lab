@@ -1,0 +1,503 @@
+{
+  "online": false,
+  "navigator": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+  "method": "default read, first visit, NUM20. Timing from navigation to first stable fully visible mounted quote. No thinking interval. HTTP cache bypassed by routing.",
+  "measurements": [
+    {
+      "w": 390,
+      "h": 844,
+      "v": "A",
+      "i": 0,
+      "steps": 1,
+      "ms": 318,
+      "ready": 177,
+      "btn": {
+        "x": 19.5,
+        "y": 459.046875,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "B",
+      "i": 0,
+      "steps": 1,
+      "ms": 167,
+      "ready": 78,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "B",
+      "i": 1,
+      "steps": 1,
+      "ms": 172,
+      "ready": 76,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "A",
+      "i": 1,
+      "steps": 1,
+      "ms": 167,
+      "ready": 75,
+      "btn": {
+        "x": 19.5,
+        "y": 459.046875,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "A",
+      "i": 2,
+      "steps": 1,
+      "ms": 182,
+      "ready": 74,
+      "btn": {
+        "x": 19.5,
+        "y": 459.046875,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "B",
+      "i": 2,
+      "steps": 1,
+      "ms": 165,
+      "ready": 72,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "B",
+      "i": 3,
+      "steps": 1,
+      "ms": 165,
+      "ready": 71,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "A",
+      "i": 3,
+      "steps": 1,
+      "ms": 165,
+      "ready": 71,
+      "btn": {
+        "x": 19.5,
+        "y": 459.046875,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "A",
+      "i": 4,
+      "steps": 1,
+      "ms": 181,
+      "ready": 71,
+      "btn": {
+        "x": 19.5,
+        "y": 459.046875,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 390,
+      "h": 844,
+      "v": "B",
+      "i": 4,
+      "steps": 1,
+      "ms": 150,
+      "ready": 73,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 498.21875,
+      "bottom": 611.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "A",
+      "i": 0,
+      "steps": 1,
+      "ms": 178,
+      "ready": 78,
+      "btn": {
+        "x": 18,
+        "y": 434.453125,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "B",
+      "i": 0,
+      "steps": 1,
+      "ms": 152,
+      "ready": 74,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "B",
+      "i": 1,
+      "steps": 1,
+      "ms": 164,
+      "ready": 73,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "A",
+      "i": 1,
+      "steps": 1,
+      "ms": 215,
+      "ready": 127,
+      "btn": {
+        "x": 18,
+        "y": 434.453125,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "A",
+      "i": 2,
+      "steps": 1,
+      "ms": 182,
+      "ready": 70,
+      "btn": {
+        "x": 18,
+        "y": 434.453125,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "B",
+      "i": 2,
+      "steps": 1,
+      "ms": 149,
+      "ready": 72,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "B",
+      "i": 3,
+      "steps": 1,
+      "ms": 149,
+      "ready": 71,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "A",
+      "i": 3,
+      "steps": 1,
+      "ms": 182,
+      "ready": 72,
+      "btn": {
+        "x": 18,
+        "y": 434.453125,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "A",
+      "i": 4,
+      "steps": 1,
+      "ms": 182,
+      "ready": 73,
+      "btn": {
+        "x": 18,
+        "y": 434.453125,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "art/avatar.webp",
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    },
+    {
+      "w": 360,
+      "h": 740,
+      "v": "B",
+      "i": 4,
+      "steps": 1,
+      "ms": 149,
+      "ready": 73,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "art": [
+        "img/reader/num20-rock.webp"
+      ],
+      "whole": true,
+      "top": 487.21875,
+      "bottom": 600.890625
+    }
+  ],
+  "summary": [
+    {
+      "v": "A",
+      "w": 390,
+      "h": 844,
+      "median": 181,
+      "range": [
+        165,
+        318
+      ],
+      "btn": {
+        "x": 19.5,
+        "y": 459.046875,
+        "width": 351,
+        "height": 58
+      }
+    },
+    {
+      "v": "B",
+      "w": 390,
+      "h": 844,
+      "median": 165,
+      "range": [
+        150,
+        172
+      ],
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      }
+    },
+    {
+      "v": "A",
+      "w": 360,
+      "h": 740,
+      "median": 182,
+      "range": [
+        178,
+        215
+      ],
+      "btn": {
+        "x": 18,
+        "y": 434.453125,
+        "width": 324,
+        "height": 58
+      }
+    },
+    {
+      "v": "B",
+      "w": 360,
+      "h": 740,
+      "median": 149,
+      "range": [
+        149,
+        164
+      ],
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      }
+    }
+  ]
+}

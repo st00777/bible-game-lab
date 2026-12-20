@@ -2,12 +2,41 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-21-home-worlds",
+      "title": "靈修冒險・回到書桌，或走進章畫？",
+      "stage": "第五階段 · 主畫面雙候選",
+      "date": "2026-12-21",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "從同一天開始。A 點書桌上的地圖、手記和相框，B 跟旅人走進當天的章畫。選民 20 或 21 看畫面如何換章，也能試民 9、26 和久別回來。兩案都能直接閱讀，進度只留在本頁。",
+      "links": [
+        {
+          "label": "A 書桌",
+          "href": "v/2026-12-21-home-worlds/?v=A"
+        },
+        {
+          "label": "B 章畫",
+          "href": "v/2026-12-21-home-worlds/?v=B"
+        },
+        {
+          "label": "累積三十天",
+          "href": "v/2026-12-21-home-worlds/?v=B&day=30"
+        },
+        {
+          "label": "並排比較與截圖",
+          "href": "v/2026-12-21-home-worlds/checks/"
+        }
+      ],
+      "notes": "v/2026-12-21-home-worlds/試玩與驗證.md",
+      "deploy": "v/2026-12-21-home-worlds.DEPLOY.md"
+    },
+    {
       "id": "2026-12-21-home-journey",
       "title": "靈修冒險・每天從哪裡開始？",
       "stage": "第五階段 · 主畫面與旅人",
       "date": "2026-12-21",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "在攤開的書桌和旅人的營地之間切換。試試第一次來、七天、三十天和久別回來，從一件裝備找到當天的經文。獨立試玩，重新整理後復原。",
       "links": [
         {
