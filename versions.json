@@ -2,12 +2,38 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-20-num9-cloud",
+      "title": "曠野行記・雲彩停住的地方",
+      "stage": "民數記 9 章 · 閱讀對照",
+      "date": "2026-12-20",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "同一座營地，白天與夜裡有什麼不同？看看雲彩升起時，營裡的人怎麼走。可以逐景切換、靜態並讀，或回到第一輪比較。無須登入，試讀不留紀錄。",
+      "links": [
+        {
+          "label": "雲彩版",
+          "href": "v/2026-12-20-num9-cloud/?v=B",
+          "primary": true
+        },
+        {
+          "label": "第一輪數字觀察",
+          "href": "v/2026-12-20-num9-cloud/?v=A"
+        },
+        {
+          "label": "靜態並讀",
+          "href": "v/2026-12-20-num9-cloud/?v=S"
+        }
+      ],
+      "notes": "v/2026-12-20-num9-cloud/試讀與驗證.md",
+      "deploy": "v/2026-12-20-num9-cloud.DEPLOY.md"
+    },
+    {
       "id": "2026-12-20-phase4-reading",
       "title": "曠野行記・視覺化閱讀",
       "stage": "第四階段前置實驗",
       "date": "2026-12-20",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "在名冊裡找分地的線索，沿著「所以」回看保羅的理由，再讀一段停在玄關的故事。同一篇可隨時換成純文字或圖文。無須登入，試讀不留紀錄。",
       "links": [
         {
