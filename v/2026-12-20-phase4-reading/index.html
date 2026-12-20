@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#102432">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>曠野行記・視覺化閱讀</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="paper.css">
+<script defer src="text.js"></script><script defer src="reader.js"></script>
+</head>
+<body>
+<header><div class="mast">
+<div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15"/><path d="M20 0l3.4 15 13 5-13 4L20 40l-4-16-13-4 13-5Z" fill="currentColor" stroke="none"/><circle cx="20" cy="20" r="3" fill="#102432"/></svg>曠野行記</div>
+<button id="size" aria-haspopup="dialog" aria-label="調整閱讀字級">字<span>字</span></button>
+</div><nav aria-label="試讀章節">
+<button data-id="num">民數記 26</button><button data-id="rom">羅馬書 12</button><button data-id="col">歌羅西書 3</button>
+</nav></header>
+<main id="book"><noscript>請開啟 JavaScript 以切換試讀版本。可直接閱讀 <a href="https://rcuv.hkbs.org.hk/CUNP1/NUM/26/">民數記 26</a>、<a href="https://rcuv.hkbs.org.hk/CUNP1/ROM/12/">羅馬書 12</a>、<a href="https://rcuv.hkbs.org.hk/CUNP1/COL/3/">歌羅西書 3</a>。</noscript></main>
+<div id="switch"><div class="toolbar">
+<div class="seg" role="group" aria-label="比較版本"><button data-mode="A">A　純文字</button><button data-mode="B">B　圖文</button></div>
+<a href="guide.html" id="guide">試讀說明</a>
+</div></div>
+<dialog aria-labelledby="setting"><h2 id="setting">閱讀字級</h2>
+<div id="sizes"><button data-size="0">標準</button><button data-size="1">大字</button><button data-size="2">特大</button></div>
+<p>經文、導讀和圖上的字一起放大。</p><form method="dialog"><button>回到閱讀</button></form></dialog>
+<div id="status" role="status" class="sr"></div>
+</body></html>

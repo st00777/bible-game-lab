@@ -1,0 +1,94 @@
+[
+  {
+    "key": "num",
+    "v": "A",
+    "words": 585,
+    "body": 448,
+    "scene": null,
+    "resources": 4,
+    "transfer": 27573,
+    "raw": 27573,
+    "missing": 0,
+    "chapters": [
+      "https://rcuv.hkbs.org.hk/CUNP1/NUM/26/"
+    ],
+    "proofMs": 210
+  },
+  {
+    "key": "num",
+    "v": "B",
+    "words": 548,
+    "body": 411,
+    "scene": null,
+    "resources": 5,
+    "transfer": 164379,
+    "raw": 164379,
+    "missing": 0,
+    "chapters": [
+      "https://rcuv.hkbs.org.hk/CUNP1/NUM/26/"
+    ],
+    "proofMs": 92
+  },
+  {
+    "key": "rom",
+    "v": "A",
+    "words": 410,
+    "body": 243,
+    "scene": null,
+    "resources": 4,
+    "transfer": 27573,
+    "raw": 27573,
+    "missing": 0,
+    "chapters": [
+      "https://rcuv.hkbs.org.hk/CUNP1/ROM/11/",
+      "https://rcuv.hkbs.org.hk/CUNP1/ROM/12/"
+    ],
+    "proofMs": 90
+  },
+  {
+    "key": "rom",
+    "v": "B",
+    "words": 416,
+    "body": 249,
+    "scene": null,
+    "resources": 5,
+    "transfer": 226311,
+    "raw": 226311,
+    "missing": 0,
+    "chapters": [
+      "https://rcuv.hkbs.org.hk/CUNP1/ROM/11/",
+      "https://rcuv.hkbs.org.hk/CUNP1/ROM/12/"
+    ],
+    "proofMs": 76
+  },
+  {
+    "key": "col",
+    "v": "A",
+    "words": 369,
+    "body": 313,
+    "scene": 105,
+    "resources": 4,
+    "transfer": 27573,
+    "raw": 27573,
+    "missing": 0,
+    "chapters": [
+      "https://rcuv.hkbs.org.hk/CUNP1/COL/3/"
+    ],
+    "proofMs": 88
+  },
+  {
+    "key": "col",
+    "v": "B",
+    "words": 317,
+    "body": 261,
+    "scene": 53,
+    "resources": 7,
+    "transfer": 234315,
+    "raw": 234315,
+    "missing": 0,
+    "chapters": [
+      "https://rcuv.hkbs.org.hk/CUNP1/COL/3/"
+    ],
+    "proofMs": 90
+  }
+]

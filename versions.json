@@ -2,12 +2,42 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-20-phase4-reading",
+      "title": "曠野行記・視覺化閱讀",
+      "stage": "第四階段前置實驗",
+      "date": "2026-12-20",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "在名冊裡找分地的線索，沿著「所以」回看保羅的理由，再讀一段停在玄關的故事。同一篇可隨時換成純文字或圖文。無須登入，試讀不留紀錄。",
+      "links": [
+        {
+          "label": "民 26 · 名冊與分地",
+          "href": "v/2026-12-20-phase4-reading/?case=num&v=B",
+          "primary": true
+        },
+        {
+          "label": "羅 12 · 前文與勸勉",
+          "href": "v/2026-12-20-phase4-reading/?case=rom&v=B"
+        },
+        {
+          "label": "西 3 · 玄關三格",
+          "href": "v/2026-12-20-phase4-reading/?case=col&v=B"
+        },
+        {
+          "label": "試讀方法與數據",
+          "href": "v/2026-12-20-phase4-reading/guide.html"
+        }
+      ],
+      "notes": "v/2026-12-20-phase4-reading/試讀與驗證.md",
+      "deploy": "v/2026-12-20-phase4-reading.DEPLOY.md"
+    },
+    {
       "id": "2026-12-19-phase3-journey",
       "title": "曠野行記・水與曠野",
       "stage": "第三階段 · 完整靈修體驗整合",
       "date": "2026-12-19",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "從今天的教會進度啟程，讀整章、走入畫裡、寫一句默想，再把這一頁帶走。十幅民數記插畫，另可讀全部 315 章。帳號、AI 回覆、曠野呼聲均為本機模擬，請用虛構內容。",
       "links": [
         {
