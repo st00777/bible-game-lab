@@ -63,7 +63,7 @@ function checkNewChapter(key, c, ctx = {}) {
   cmp('intro 本文', introBody, budget.intro, safeIntro ? `（另有安全句 ${safeIntro} 字不計；含安全句 ${len(f.intro)}）` : '');
   cmp('focus', len(f.focus), budget.focus); cmp('scene', len(f.scene), budget.scene); cmp('q', len(f.q), budget.q);
   K.forEach(k => { cmp('選項' + k, len(f['choice' + k]), budget.choice); cmp('回應' + k, len(f['resp' + k]), budget.resp); });
-  (ia && ia.items || []).forEach((x, i) => cmp(`幕${i + 1}`, len(String(x.text).replace(/[「」『』]/g, '')), budget.item)   // 幕字數不含引號（設計單口徑）);
+  (ia && ia.items || []).forEach((x, i) => cmp(`幕${i + 1}`, len(String(x.text).replace(/[「」『』]/g, '')), budget.item));   // 幕字數不含引號（設計單口徑）
   cmp('doneText', len(f.doneText), budget.doneText); cmp('默想', len(f.reflection), budget.reflection);
   const sc = L.seenChars(c); cmp('必看合計', sc.max, budget.seenTotal, safeIntro ? `（已扣安全句 ${safeIntro}）` : '');
   const status = `〔預算來源：${src}${bn ? '；有 budgetNote' : ''}〕`;
