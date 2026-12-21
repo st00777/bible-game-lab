@@ -2,12 +2,45 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-22-journey-notes",
+      "title": "旅人帶路・讀經與旅程",
+      "stage": "第五階段 · B 版互動教學精修",
+      "date": "2026-12-22",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "完成或略過後，旅人會讓你自己走。金句、章畫和裝備旁多了一句話，說明它和今天的經文有什麼關係。想重溫時，可從旅人帶路挑一段。",
+      "links": [
+        {
+          "label": "開始試玩",
+          "href": "v/2026-12-22-journey-notes/",
+          "primary": true
+        },
+        {
+          "label": "原版與精修版",
+          "href": "v/2026-12-22-journey-notes/compare/",
+          "primary": false
+        },
+        {
+          "label": "六段練習",
+          "href": "v/2026-12-22-journey-notes/?guide=index",
+          "primary": false
+        },
+        {
+          "label": "精修與回歸",
+          "href": "v/2026-12-22-journey-notes/checks/",
+          "primary": false
+        }
+      ],
+      "notes": "v/2026-12-22-journey-notes/試玩與驗證.md",
+      "deploy": "v/2026-12-22-journey-notes.DEPLOY.md"
+    },
+    {
       "id": "2026-12-21-guided-journey",
       "title": "靈修冒險・旅人帶路",
       "stage": "第五階段 · B 版教學重作",
       "date": "2026-12-21",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "從今天的章畫出發。旅人會指向下一個可做的動作，也可以略過，日後只練需要的那一段。打開新舊比較，兩邊都能玩。",
       "links": [
         {

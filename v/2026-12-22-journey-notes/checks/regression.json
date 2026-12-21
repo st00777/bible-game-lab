@@ -1,0 +1,462 @@
+[
+  {
+    "topic": "today",
+    "step": "手動指定課程",
+    "mode": "cue"
+  },
+  {
+    "topic": "today",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "today",
+    "step": "完成後直接返回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "完成後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "today",
+    "step": "重看中略過",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "略過後跨章",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "再次閱讀",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "略過後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "today",
+    "step": "再次結束",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "手動指定課程",
+    "mode": "cue"
+  },
+  {
+    "topic": "art",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "art",
+    "step": "完成後直接返回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "完成後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "art",
+    "step": "重看中略過",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "略過後跨章",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "再進同功能",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "略過後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "art",
+    "step": "再次結束",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "手動指定課程",
+    "mode": "cue"
+  },
+  {
+    "topic": "gear",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "gear",
+    "step": "完成後直接返回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "完成後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "gear",
+    "step": "重看中略過",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "略過後跨章",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "再進同功能",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "略過後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "gear",
+    "step": "再次結束",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "手動指定課程",
+    "mode": "cue"
+  },
+  {
+    "topic": "people",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "people",
+    "step": "完成後直接返回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "完成後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "people",
+    "step": "重看中略過",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "略過後跨章",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "再進同功能",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "略過後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "people",
+    "step": "再次結束",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "手動指定課程",
+    "mode": "cue"
+  },
+  {
+    "topic": "path",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "path",
+    "step": "完成後直接返回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "完成後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "path",
+    "step": "重看中略過",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "略過後跨章",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "再進同功能",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "略過後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "path",
+    "step": "再次結束",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "手動指定課程",
+    "mode": "cue"
+  },
+  {
+    "topic": "reward",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "reward",
+    "step": "完成後直接返回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "完成後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "reward",
+    "step": "重看中略過",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "略過後跨章",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "再次閱讀",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "略過後重看",
+    "mode": "cue"
+  },
+  {
+    "topic": "reward",
+    "step": "再次結束",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "金句",
+    "mode": "cue"
+  },
+  {
+    "topic": "today",
+    "step": "返回已確認的選項",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "首次出現",
+    "mode": "cue"
+  },
+  {
+    "topic": "reward",
+    "step": "關閉已領裝備",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "再看同一件",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "完成後首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "第二章閱讀",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "第二章情境",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "第二章默想",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "第二章領取",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "兩章完成",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "在金句略過",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "收起回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "第二章閱讀",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "第二章情境",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "第二章默想",
+    "mode": "quiet"
+  },
+  {
+    "topic": "reward",
+    "step": "已略過仍正常領取",
+    "mode": "quiet"
+  },
+  {
+    "topic": "all",
+    "step": "選單略過全部",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "全部略過後進入章畫",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "art",
+    "step": "一般試玩完成後回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "跨章再訪",
+    "mode": "quiet"
+  },
+  {
+    "topic": "art",
+    "step": "第二次回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "gear",
+    "step": "一般試玩完成後回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "跨章再訪",
+    "mode": "quiet"
+  },
+  {
+    "topic": "gear",
+    "step": "第二次回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "people",
+    "step": "一般試玩完成後回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "跨章再訪",
+    "mode": "quiet"
+  },
+  {
+    "topic": "people",
+    "step": "第二次回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "完成",
+    "mode": "result"
+  },
+  {
+    "topic": "path",
+    "step": "一般試玩完成後回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "跨章再訪",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "第二次回首頁",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "上一步回到旅程列表",
+    "mode": "quiet"
+  },
+  {
+    "topic": "path",
+    "step": "再開旅站",
+    "mode": "quiet"
+  },
+  {
+    "topic": "today",
+    "step": "讀到一半收起",
+    "mode": "quiet"
+  }
+]

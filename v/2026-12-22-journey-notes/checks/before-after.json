@@ -1,0 +1,52 @@
+[
+  {
+    "port": 8037,
+    "name": "artReturn",
+    "cue": "點這裡，開始讀經。"
+  },
+  {
+    "port": 8037,
+    "name": "readReturn",
+    "cue": "點這裡，開始讀經。"
+  },
+  {
+    "port": 8037,
+    "name": "practiceReturn",
+    "cue": "點這裡，走進章畫。"
+  },
+  {
+    "port": 8037,
+    "name": "reward0",
+    "cue": "已領到！點裝備看出處。"
+  },
+  {
+    "port": 8037,
+    "name": "reward1",
+    "cue": "已領到！點裝備看出處。"
+  },
+  {
+    "port": 8036,
+    "name": "artReturn",
+    "cue": ""
+  },
+  {
+    "port": 8036,
+    "name": "readReturn",
+    "cue": ""
+  },
+  {
+    "port": 8036,
+    "name": "practiceReturn",
+    "cue": ""
+  },
+  {
+    "port": 8036,
+    "name": "reward0",
+    "cue": "點裝備，看它來自哪一節。"
+  },
+  {
+    "port": 8036,
+    "name": "reward1",
+    "cue": ""
+  }
+]
