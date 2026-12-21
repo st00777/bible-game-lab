@@ -1,0 +1,35 @@
+[
+  {
+    "v": "B",
+    "key": "NUM20",
+    "files": [
+      "img/reader/num20-rock.webp"
+    ],
+    "artBytes": 225878
+  },
+  {
+    "v": "B",
+    "key": "NUM21",
+    "files": [
+      "art/bronze.webp"
+    ],
+    "artBytes": 415480
+  },
+  {
+    "v": "B",
+    "key": "NUM9",
+    "files": [
+      "art/cloud.webp",
+      "img/reader/num9-cloud-pillar.webp"
+    ],
+    "artBytes": 302710
+  },
+  {
+    "v": "B",
+    "key": "NUM26",
+    "files": [
+      "img/reader/num26-census.webp"
+    ],
+    "artBytes": 224132
+  }
+]

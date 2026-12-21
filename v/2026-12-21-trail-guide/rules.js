@@ -1,0 +1,341 @@
+// CC 1f45036 core.js, pure display and award functions only.
+  function chapterKey(ch) {
+    if (typeof ch === 'string') return ch;
+    return `ACT${ch}`;
+  }
+
+  // 章節查表唯一入口（issue #3）：接受三種形態 10（數字）、'10'（字串化數字）、'ACT10' / 'ROM3'（存檔 key）。
+  // 索引在第一次查詢時才建（content.js 是 defer 載入，core.js 載入當下 CHAPTERS 還不在）。
+  let CHAPTERS_BY_KEY = null;
+  function getChapter(ch) {
+    if (!CHAPTERS_BY_KEY) {
+      CHAPTERS_BY_KEY = new Map();
+      CHAPTERS.forEach(c => {
+        CHAPTERS_BY_KEY.set(String(c.chapter), c);      // 10 → '10'；'ROM3' → 'ROM3'
+        CHAPTERS_BY_KEY.set(chapterKey(c.chapter), c);  // 10 → 'ACT10'（字串 key 兩者相同，覆寫無害）
+      });
+    }
+    return CHAPTERS_BY_KEY.get(String(ch)) || null;
+  }
+  function resetChapterIndex() { CHAPTERS_BY_KEY = null; }  // 測試換表／內容熱更新時用
+
+  // ── 日期與日曆 ────────────────────────────────────────────
+  function dateStr(d) {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+  function calDateStr(y, m, d) {
+    return `${y}-${String(m + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+  }
+  function calWeekOfMonth(y, m, d) {
+    return Math.floor((d + new Date(y, m, 1).getDay() - 1) / 7);
+  }
+  function calWeeksInMonth(y, m) {
+    const days = new Date(y, m + 1, 0).getDate();
+    const first = new Date(y, m, 1).getDay();
+    return Math.ceil((days + first) / 7);
+  }
+  // 時段：morning 05–11、afternoon 12–17、evening 18–21、night 22–04
+  function timeOfDay(h) {
+    if (h >= 5 && h < 12) return 'morning';
+    if (h >= 12 && h < 18) return 'afternoon';
+    if (h >= 18 && h < 22) return 'evening';
+    return 'night';
+  }
+  function formatThreadTime(d) {
+    const pad = n => String(n).padStart(2, '0');
+    return `${d.getFullYear()}/${pad(d.getMonth() + 1)}/${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+  }
+
+  // 版本公告是否應彈（lastSeen 為 null＝新裝置也彈；suppress 版永不彈、且呼叫端不得標記已讀）
+  function shouldShowVersionNotice(lastSeen, version, suppress) {
+    return !suppress && lastSeen !== version;
+  }
+
+  // 統計時段旗標（CLAUDE.md 口徑：清晨 05:00–08:59、深夜 22:00–04:59）；saveChapterRecord 訪客/雲端共用
+  function statHourFlags(h) {
+    return { morning: h >= 5 && h < 9, night: h >= 22 || h < 5 };
+  }
+
+  // ── 章節顯示名（讀 BOOKS 的 prefix / shortName / name）──────
+  // 章節短標籤（日曆方格／列表用）— 例如「徒10」、「林前1」、「羅3」；加新書卷只要 BOOKS 有 prefix + shortName
+  // 內部：字串 key 依 BOOKS prefix 拆成（書, 章號）；找不到回 null（D20：兩個格式化函式共用）
+  function splitByPrefix(ch) {
+    if (typeof ch !== 'string') return null;
+    for (const book of BOOKS) {
+      if (book.prefix && ch.startsWith(book.prefix)) {
+        return { book, num: ch.slice(book.prefix.length) };
+      }
+    }
+    return null;
+  }
+  function chapterLabel(ch) {
+    if (typeof ch === 'number') return `徒${ch}`;
+    const m = splitByPrefix(ch);
+    return m ? `${m.book.shortName}${m.num}` : ch;  // 找不到對應書卷時原樣回傳避免崩潰
+  }
+  // 章節完整中文（標題用）— 例如「使徒行傳 第10章」
+  function chapterFull(ch) {
+    if (typeof ch === 'number') return `使徒行傳 第${ch}章`;
+    const m = splitByPrefix(ch);
+    return m ? `${m.book.name} 第${m.num}章` : ch;
+  }
+
+  // 章節所屬書卷（BOOKS 反查）；數字／純數字字串＝使徒行傳；找不到回 null
+  function bookOfChapter(ch) {
+    const key = /^\d+$/.test(String(ch)) ? `ACT${ch}` : chapterKey(ch);
+    return BOOKS.find(b => b.entries.some(en => chapterKey(en) === key)) || null;
+  }
+
+  // ── 排程（讀 SCHEDULE）─────────────────────────────────────
+  function getScheduleChapters(date) {
+    return SCHEDULE[date] || [];
+  }
+  // 反查章節所在的 SCHEDULE 日期；找不到回 null（譬如未排程的補讀章節）
+  function findScheduleDate(ch) {
+    return Object.keys(SCHEDULE).find(d => getScheduleChapters(d).some(c => c === ch)) || null;
+  }
+  // 是否補讀：章節排定日期 < today（'YYYY-MM-DD'）
+  function isMakeupChapterOn(ch, today) {
+    const key = chapterKey(ch);
+    const scheduledDate = Object.keys(SCHEDULE).find(d =>
+      (SCHEDULE[d] || []).some(c => chapterKey(c) === key)
+    );
+    return scheduledDate ? scheduledDate < today : false;
+  }
+
+  // ── 進度（completed ＝ state.completed，{ [chapterKey]: 'YYYY-MM-DD' }）──
+  function isChapterDoneIn(ch, completed) {
+    return !!(completed || {})[chapterKey(ch)];
+  }
+  function bookProgress(book, completed) {
+    completed = completed || {};
+    // 分母一律走 entries（mergedActive 過渡機制 2026-09-01 D8 退役：24 卷 entries 早已補滿、merged 倍數廢除；
+    // BOOKS 殘留的 merged/mergedActive 欄位即使存在也被忽略）
+    const doneEntries = book.entries.filter(ch => completed[chapterKey(ch)]).length;
+    return { done: doneEntries, total: book.entries.length, complete: doneEntries >= book.entries.length };
+  }
+  // 預設章節挑選：合併日優先挑「第一個未完成」，全完成則回第一個（重讀模式）
+  function pickDefaultChapterFrom(chapters, completed) {
+    if (!chapters || chapters.length === 0) return null;
+    // v2.12 hotfix: 同 selectChapter 的型別寬鬆化處理
+    const undone = chapters.find(c => !isChapterDoneIn(c, completed) && getChapter(c));
+    if (undone) return undone;
+    const firstAvail = chapters.find(c => getChapter(c));
+    return firstAvail || null;
+  }
+  // 今日章節：今天排程有內容就挑；沒有就退回最近一個有內容的過去日期；再沒有就第一章
+  function todayChapterFor(today, completed) {
+    const todays = getScheduleChapters(today).filter(c => getChapter(c));
+    const pick = pickDefaultChapterFrom(todays, completed);
+    if (pick) return pick;
+    const availableDates = Object.keys(SCHEDULE)
+      .filter(d => d <= today && getScheduleChapters(d).some(c => getChapter(c)))
+      .sort();
+    if (availableDates.length > 0) {
+      const lastChapters = getScheduleChapters(availableDates[availableDates.length - 1])
+        .filter(c => getChapter(c));
+      return pickDefaultChapterFrom(lastChapters, completed) || CHAPTERS[0].chapter;
+    }
+    return CHAPTERS[0].chapter;
+  }
+
+  // ── 稱號（PR ③b 2026-08-29）：綁「完走卷數」的絕對累計里程碑，不綁比例（內容會一直加）、不綁等級。
+  //    稱號是第五個裝備部位（slot:'title'），解鎖後入袋、衣櫃可換；desc 經文皆過 CUNP1 逐字核對。
+  //    終點 66 卷＝整本聖經（教會一年約 24 卷，約 2.5–3 年）。
+  const TITLE_LADDER = [
+    { books: 1,  emoji: '🥾', name: '啟程者',   desc: '「你要離開本地、本族、父家，往我所要指示你的地去。」', ref: '創 12:1' },
+    { books: 3,  emoji: '🏕️', name: '客旅',     desc: '「承認自己在世上是客旅，是寄居的。」', ref: '來 11:13' },
+    { books: 6,  emoji: '🤝', name: '同行者',   desc: '「耶穌親自就近他們，和他們同行」', ref: '路 24:15' },
+    { books: 10, emoji: '📖', name: '門徒',     desc: '「你們若常常遵守我的道，就真是我的門徒」', ref: '約 8:31' },
+    { books: 15, emoji: '🕊️', name: '見證人',   desc: '「直到地極，作我的見證。」', ref: '徒 1:8' },
+    { books: 20, emoji: '✉️', name: '使者',     desc: '「所以，我們作基督的使者」', ref: '林後 5:20' },
+    { books: 30, emoji: '🏰', name: '守望者',   desc: '「人子啊，我立你作以色列家守望的人」', ref: '結 3:17' },
+    { books: 45, emoji: '🐑', name: '牧者',     desc: '「務要牧養在你們中間神的群羊」', ref: '彼前 5:2' },
+    { books: 66, emoji: '📜', name: '走遍全書的人', desc: '「聖經都是神所默示的」', ref: '提後 3:16' },
+  ];
+  // 完走 n 卷應持有的稱號清單（累計、不歸零）
+  function titlesForBooks(n) {
+    return TITLE_LADDER.filter(t => t.books <= n).map(t => ({ ...t, slot: 'title', chapter: 'title' }));
+  }
+  // 從 prev 卷到 now 卷之間新解鎖的稱號（領獎畫面用）
+  function titlesUnlockedBetween(prev, now) {
+    return TITLE_LADDER.filter(t => t.books > prev && t.books <= now).map(t => ({ ...t, slot: 'title', chapter: 'title' }));
+  }
+  // 下一個里程碑（書卷頁「再 M 卷成為 X」）；已到頂回 null
+  function nextTitle(n) {
+    return TITLE_LADDER.find(t => t.books > n) || null;
+  }
+
+  // ── 完成一章的純計算（裝備／xp／升級／streak／合併日判定）────
+  function resolveItem(itemData, gender) {
+    if (!itemData) return null;
+    if (itemData.default) return itemData[gender] || itemData.default;
+    return itemData;
+  }
+  // XP 加點＋升級（封頂 100 即升級並回到 10）——completeDevotional 與 markAsRead 共用的單一正本
+  function applyXp(xp, level, delta) {
+    let nextXp = Math.min(xp + delta, 100);
+    let nextLevel = level;
+    if (nextXp >= 100) { nextLevel++; nextXp = 10; }
+    return { xp: nextXp, level: nextLevel };
+  }
+  function computeCompletion({ data, chapter, hasBonus, gender, xp, level, completed, dayChapters, today }) {
+    const newItem = { ...resolveItem(data.baseItem, gender), chapter };
+    const bonusItem = hasBonus ? { ...resolveItem(data.bonusItem, gender), chapter } : null;
+    // xp / 升級：有默想 +35、無 +20
+    const { xp: nextXp, level: nextLevel } = applyXp(xp, level, hasBonus ? 35 : 20);
+    // streak：合併日同日內若已完成另一章，第二章不重複 +streak（今日仍算一次靈修）
+    const sameDayOtherChapters = dayChapters.filter(c => c !== chapter);
+    const sameDayAlreadyDoneToday = sameDayOtherChapters.some(c => completed[chapterKey(c)] === today);
+    // 合併日完成第二章判定：本章 + 同日其他章全完成 + 該日章數 >= 2
+    const completedAfter = { ...completed, [chapterKey(chapter)]: today };
+    const isMergedDayAllDone = dayChapters.length >= 2
+      && dayChapters.every(c => completedAfter[chapterKey(c)]);
+    return {
+      newItem, bonusItem,
+      xp: nextXp, level: nextLevel,
+      streakInc: sameDayAlreadyDoneToday ? 0 : 1,
+      completedKey: chapterKey(chapter),
+      isMergedDayAllDone,
+    };
+  }
+
+  // ── 累積靈修天數（2026-08-27 PR ①：🔥「連續」→「累積」）──────
+  // 口徑：completed 各章記錄的完成日期去重後的天數；合併日兩章同日只算 1 天。
+  // 不因 streak 中斷歸零（ADR 0001 視覺成長三原則：累計成就不歸零）。
+  // 歷史最佳連續天數：completed 完成日期去重排序後的最長連續 run（終點儀式個人段用）
+  function bestStreak(completed) {
+    const dates = [...new Set(Object.values(completed || {}).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)))].sort();
+    let run = 0, best = 0, prev = null;
+    dates.forEach(d => {
+      run = (prev && (new Date(d) - new Date(prev) === 86400000)) ? run + 1 : 1;
+      if (run > best) best = run;
+      prev = d;
+    });
+    return best;
+  }
+  function totalDevotionDays(completed) {
+    const seen = new Set();
+    Object.values(completed || {}).forEach(d => { if (/^\d{4}-\d{2}-\d{2}$/.test(d)) seen.add(d); });
+    return seen.size;
+  }
+
+  // ── 身上裝備的經文（AI 看裝備，2026-08-27 PR ①）───────────────
+  // 回傳目前穿戴四件裝備的 desc 經文字串（去重、去空、最多 4 句），只給經文不給名稱／emoji。
+  // 穿戴狀態存的是 emoji（hat/body/item/bg），從背包 items 反查同 slot 同 emoji 的物件。
+  function equippedVerses({ hat, body, item, bg, title, items }) {
+    const worn = { hat, body, hand: item, bg, title };
+    const out = [];
+    (items || []).forEach(it => {
+      if (!it || !it.desc) return;
+      const wornVal = it.slot === 'title' ? it.name : it.emoji;   // 稱號以名稱比對（emoji 可能重複）
+      if (worn[it.slot] !== wornVal) return;
+      const d = String(it.desc).trim();
+      if (d && !out.includes(d)) out.push(d);
+    });
+    return out.slice(0, 4);
+  }
+
+  // ── 字串 ────────────────────────────────────────────────
+  function escapeHtmlMyMsg(s) {
+    return String(s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  // ── 章節類型（2026-09-11 內容輪換：docs/research-content-variety.md 建議 2、3）──
+  // type 欄位選填：'node'＝節點章（領獎畫面多一個里程標記）、'review'＝回顧章（情境題改成「本週哪一幕最貼近你」）。
+  // 缺欄或不認得的值一律當一般章，舊內容零感知。
+  const CHAPTER_TYPES = ['node', 'review'];
+  function chapterType(data) {
+    const t = data && data.type;
+    return CHAPTER_TYPES.includes(t) ? t : 'normal';
+  }
+  // 回顧章列出的那幾章：reviewOf 是章節 key 陣列，這裡查表換成 { key, emoji, label }；查不到的 key 略過。
+  // completed 傳進來只為了標「已完成」，不改任何 state。
+  function reviewChapters(data, completed) {
+    const keys = data && Array.isArray(data.reviewOf) ? data.reviewOf : [];
+    return keys.map(k => {
+      const ch = getChapter(k);
+      if (!ch) return null;
+      return { key: ch.chapter, emoji: ch.sceneEmoji || '📖', label: chapterLabel(ch.chapter), done: isChapterDoneIn(ch.chapter, completed || {}) };
+    }).filter(Boolean);
+  }
+  // 選項若帶 ref（指回某一章），回該章的場景 emoji，讓回顧章的四格看得出各指哪一幕；沒有 ref 回空字串。
+  function choiceEmoji(choice) {
+    const ch = choice && choice.ref ? getChapter(choice.ref) : null;
+    return ch && ch.sceneEmoji ? ch.sceneEmoji : '';
+  }
+
+  // ── 經文互動（2026-10-11 試驗；規格 docs/spec-scripture-interaction-2026-10-11.md）──
+  // interact 是獨立欄位、不佔 type：'order'＝把幾幕按經文順序排、'match'＝線索配對。只取代情境題那一格，默想／獎勵不動。
+  // 缺欄或不認得的 kind 一律 'none'，舊內容零感知。
+  const INTERACT_KINDS = ['order', 'match'];
+  function interactKind(data) {
+    const k = data && data.interact && data.interact.kind;
+    return INTERACT_KINDS.includes(k) ? k : 'none';
+  }
+  // 固定亂序：同一章所有玩家看到同一個順序（章節 key 當種子），測玩時才對得上話。
+  // FNV-1a 把字串變成種子 → mulberry32 出亂數 → Fisher-Yates 洗牌；
+  // 洗完若跟原序一模一樣（排序題一開場就排好了）就整列旋轉一格。不改傳入的陣列。
+  function seededShuffle(list, key) {
+    const str = String(key);
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+    let a = h >>> 0;
+    const rand = () => {
+      a = (a + 0x6D2B79F5) >>> 0;
+      let t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+    const out = list.slice();
+    for (let i = out.length - 1; i > 0; i--) {
+      const j = Math.floor(rand() * (i + 1));
+      [out[i], out[j]] = [out[j], out[i]];
+    }
+    if (out.length > 1 && out.every((v, i) => v === list[i])) out.push(out.shift());
+    return out;
+  }
+  // 畫面要的版面：排序題回亂序後的幕；配對題左右兩欄各自亂序（種子加後綴，兩欄不會是同一個排列）。
+  // pairs 沒有 id，這裡用索引補 p0、p1…，畫面點選與對照都靠它。
+  function interactLayout(data) {
+    const kind = interactKind(data);
+    if (kind === 'none') return null;
+    const it = data.interact;
+    if (kind === 'order') return { kind, items: seededShuffle(it.items || [], data.chapter) };
+    const pairs = (it.pairs || []).map((p, i) => ({ id: 'p' + i, l: p.l, r: p.r, ref: p.ref }));
+    const left = seededShuffle(pairs.map(p => ({ id: p.id, text: p.l })), String(data.chapter) + ':L');
+    const shuffled = seededShuffle(pairs.map(p => ({ id: p.id, text: p.r })), String(data.chapter) + ':R');
+    // 左右同一橫排剛好是一組＝直接看到答案（2026-10-21 code review 第 8 項；EXO16 原本 4 排有 2 排對上）。
+    // 右欄試每一種旋轉、取對上排數最少的：一定找得到 ≤1 排的（通常 0 排），仍是固定亂序。
+    const aligned = list => list.filter((x, i) => x.id === left[i].id).length;
+    let right = shuffled;
+    for (let k = 1; k < shuffled.length && aligned(right) > 0; k++) {
+      const rot = shuffled.slice(k).concat(shuffled.slice(0, k));
+      if (aligned(rot) < aligned(right)) right = rot;
+    }
+    // 轉一圈仍有對上（三組時某些亂序轉到哪都剩 1 排，2026-10-23 LEV20 碰到）→ 右欄倒過來再轉一圈。
+    // 只在上面找不到 0 排時才走，已是 0 排的章（EXO16 等）排法不變。
+    const reversed = shuffled.slice().reverse();
+    for (let k = 0; k < reversed.length && aligned(right) > 0; k++) {
+      const rot = reversed.slice(k).concat(reversed.slice(0, k));
+      if (aligned(rot) < aligned(right)) right = rot;
+    }
+    return { kind, pairs, left, right };
+  }
+  // 經文對照：玩家按下「這樣排／這樣連」後、已完成章重看、日記都用這一份。
+  // 依經文正確順序列出、每行附節數；只給事實，不打勾不打叉、不算幾個對。沒有 interact 回 null。
+  function interactSummary(data) {
+    const kind = interactKind(data);
+    if (kind === 'none') return null;
+    const it = data.interact;
+    if (kind === 'order') return { title: '📜 經文裡的一幕', lines: (it.items || []).map(x => ({ text: x.text, ref: x.ref })) };
+    return { title: '🔗 經文裡的線索', lines: (it.pairs || []).map(p => ({ text: `${p.l}　—　${p.r}`, ref: p.ref })) };
+  }
+
+  function itemIdentity(i) {
+    if (!i || typeof i !== 'object') return String(i);
+    return [i.chapter == null ? '' : String(i.chapter), i.slot || '', i.name || '', i.emoji || ''].join('|');
+  }

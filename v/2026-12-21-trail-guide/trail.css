@@ -1,0 +1,65 @@
+/* Keep the single help action available when the reader scrolls. */
+.noticeBar{position:relative;line-height:24px}
+.camp .mast,.journeyPage .nav{position:sticky;top:0;z-index:4}
+.camp .mast{padding:5px 12px;gap:6px}
+.brand{display:flex;gap:5px;align-items:center;white-space:nowrap}
+.camp .voice,.journeyPage [data-do=voice]{padding-inline:7px;border:1px solid #c9995d88;border-radius:22px;min-height:44px;color:#ffe7b6}
+#host .jr-header{display:block;padding-bottom:0}
+#host .jr-tools{position:sticky;top:0;z-index:5;padding:5px var(--jr-gutter);background:var(--jr-paper);border-bottom:1px solid var(--jr-edge)}
+#host .jr-tool{white-space:nowrap;min-height:44px;font-size:max(14px,var(--jr-small))}
+body:has(#panel[open]) #app :is([data-do=voice],[data-act=feedback]),body:has(#voiceBox[open]) :is(#panel,#app) :is([data-do=voice],[data-act=feedback]){visibility:hidden}
+html,dialog{scroll-padding-top:88px}
+dialog{overscroll-behavior:contain}
+.camp{padding-bottom:var(--bottom);min-height:calc(100svh - 24px - var(--top))}
+.camp .shelf{margin:14px var(--pad) 0;background:transparent;border-block-color:#dbb97950;padding:4px 0;gap:2px}
+.camp .shelf button{flex:1;font-size:max(15px,var(--small));white-space:nowrap;letter-spacing:.02em}
+.camp .shelf button:is(:first-child,:last-child){flex:1.22}
+.camp .shelf .ico{color:#ffcf8b}
+.trailFoot,.archive{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.trailFoot{padding:2px var(--pad) 10px;font-size:var(--small);color:#d7cab2}
+.trailFoot button{padding-inline:0;color:#f6d799}
+.archive button{flex:1;border:1px solid var(--line);font-size:max(16px,var(--small))}
+.cue{display:flex;gap:8px;align-items:center;color:var(--sea);background:#ca985b1c;padding:7px 10px;font-size:max(15px,var(--small));border-left:2px solid #bd8c50;line-height:1.5}
+.cue span{flex:1}
+.cue button{white-space:nowrap;font-size:max(14px,var(--small));padding:2px 4px;text-decoration:underline;text-underline-offset:4px}
+.midnight .cue{margin:6px var(--pad) -8px;padding:1px 0;background:none;color:#ffe0a6;border:0}
+.midnight .cue button{color:#e8e4dc}
+.atlasCover,.atlas button{position:relative;overflow:hidden;border-radius:8px;padding:0;background:#12363e;color:#fff6de;text-align:left}
+.atlasCover img,.atlas img{width:100%;height:100%;object-fit:cover}
+.atlasCover{height:clamp(95px,17svh,166px)}
+.atlasCover strong,.atlas span{position:absolute;inset:auto 0 0;padding:28px 12px 9px;background:linear-gradient(transparent,#041d29e8 65%);font:700 1.18rem/1.6 var(--serif);text-shadow:0 1px 3px #081620}
+.atlas{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.atlas button{aspect-ratio:1.52;width:100%;border:1px solid #c59f65}
+.atlas span{display:flex;justify-content:space-between;align-items:center;font-size:1rem;padding-inline:9px}
+.example summary{display:flex;gap:12px;align-items:center;color:var(--sea);min-height:54px}
+.artFull{position:relative}
+.artFull.missingArt .point,.artFull:has(.panorama[hidden]) .point{display:none}
+.point{width:48px;height:48px;border-radius:50%;position:absolute;transform:translate(-50%,-50%);padding:0}
+.point span{width:32px;height:32px;border-radius:50%;background:#132e3ef0;box-shadow:0 0 0 4px #ffd78966,0 2px 9px #102b35;color:#fff0c4;border:2px solid #ffdc94;font:700 18px/28px var(--serif);text-align:center}
+.point[aria-pressed=true] span{color:#122933;background:#fadd9d;border-color:#fff8de;box-shadow:0 0 0 4px #243e4ec7,0 0 20px #ffcb67}
+.find p{font:500 1.02rem/1.8 var(--serif)}
+#voiceBox fieldset{padding:0;border:0;margin:8px 0 18px;min-width:0}
+#voiceBox legend{font-weight:650;color:var(--sea);padding:0 0 5px}
+#voiceBox .opt{border:1px solid var(--line);font-size:max(16px,var(--small));margin:0 7px 7px 0;padding:6px 11px}
+#voiceBox [aria-pressed=true]{background:var(--sea);color:var(--paper)}
+#voiceBox [aria-pressed=true]:before{content:'✓'}
+#voiceBox small:not([hidden]){display:block}
+#voiceBox textarea{font-size:max(16px,1rem)}
+#voiceBox #warn{color:var(--umber);font-weight:700}
+@media(max-width:370px){
+ .camp .mast{padding-inline:5px;gap:3px}
+ .mast .crest{display:none}
+ .camp .voice{padding-inline:5px}
+ .camp .shelf button{font-size:15px}
+ .atlas{gap:8px}
+ .atlas span{font-size:17px}
+ .midnight .cue{gap:5px}
+ #host .jr-tools{gap:5px;padding-inline:8px}
+ #host .jr-tool{padding-inline:4px}
+}
+@media(max-width:719px) and (max-height:700px){.camp .landscape{max-height:40svh}.camp .destination p{margin-bottom:6px}}
+@media(min-width:720px){.camp{grid-template-rows:auto auto;align-content:start}.camp .landscape{grid-row:2}.camp .midnight{padding-top:0}.camp .mast{padding-inline:22px}}
+/* On narrow screens the previous 249px floor forced a 374px wide figure. */
+#host .jr-figure:not(.jr-banner){width:100%;min-height:0}
+.night :is(.moodLine,.nav,.deskView,.leafView){color:#fff2d4}
+.portraitScene div.equipped{display:flex;align-items:center;gap:6px;min-height:44px}

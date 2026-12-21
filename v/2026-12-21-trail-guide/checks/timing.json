@@ -1,0 +1,352 @@
+{
+  "online": false,
+  "trials": [
+    {
+      "id": "old",
+      "w": 390,
+      "h": 844,
+      "ms": 258,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "new",
+      "w": 390,
+      "h": 844,
+      "ms": 215,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 611.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "new",
+      "w": 390,
+      "h": 844,
+      "ms": 166,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 611.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "old",
+      "w": 390,
+      "h": 844,
+      "ms": 147,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "old",
+      "w": 390,
+      "h": 844,
+      "ms": 167,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "new",
+      "w": 390,
+      "h": 844,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 611.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "new",
+      "w": 390,
+      "h": 844,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 611.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "old",
+      "w": 390,
+      "h": 844,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "old",
+      "w": 390,
+      "h": 844,
+      "ms": 147,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "new",
+      "w": 390,
+      "h": 844,
+      "ms": 148,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 611.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "old",
+      "w": 360,
+      "h": 740,
+      "ms": 249,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "new",
+      "w": 360,
+      "h": 740,
+      "ms": 198,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 567.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "new",
+      "w": 360,
+      "h": 740,
+      "ms": 148,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 567.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "old",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "old",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "new",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 567.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "new",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 567.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 14
+    },
+    {
+      "id": "old",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "old",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 22
+    },
+    {
+      "id": "new",
+      "w": 360,
+      "h": 740,
+      "ms": 148,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 567.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 14
+    }
+  ],
+  "summary": [
+    {
+      "id": "old",
+      "w": 390,
+      "h": 844,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 612.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 22,
+      "min": 147,
+      "max": 258
+    },
+    {
+      "id": "new",
+      "w": 390,
+      "h": 844,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 19.5,
+        "y": 611.078125,
+        "width": 351,
+        "height": 58
+      },
+      "buttons": 14,
+      "min": 148,
+      "max": 215
+    },
+    {
+      "id": "old",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 568.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 22,
+      "min": 149,
+      "max": 249
+    },
+    {
+      "id": "new",
+      "w": 360,
+      "h": 740,
+      "ms": 149,
+      "whole": true,
+      "btn": {
+        "x": 18,
+        "y": 567.921875,
+        "width": 324,
+        "height": 58
+      },
+      "buttons": 14,
+      "min": 148,
+      "max": 198
+    }
+  ],
+  "browser": "159.0.8154.108"
+}

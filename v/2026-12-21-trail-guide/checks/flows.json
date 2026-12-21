@@ -1,0 +1,492 @@
+{
+  "help": [
+    {
+      "name": "首頁",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 239.484375,
+        "y": 30,
+        "width": 72,
+        "height": 44
+      }
+    },
+    {
+      "name": "設定",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 243,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "字級",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 496.5,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "章畫",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 244.15625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "閱讀頁首",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 230.375,
+        "y": 164.21875,
+        "width": 136.234375,
+        "height": 44
+      }
+    },
+    {
+      "name": "閱讀頁尾",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 230.375,
+        "y": 5,
+        "width": 136.234375,
+        "height": 44
+      }
+    },
+    {
+      "name": "情境",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 171.25,
+        "y": 30,
+        "width": 75.046875,
+        "height": 44
+      }
+    },
+    {
+      "name": "情境回應",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 171.25,
+        "y": 30,
+        "width": 75.046875,
+        "height": 44
+      }
+    },
+    {
+      "name": "默想",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 171.25,
+        "y": 30,
+        "width": 75.046875,
+        "height": 44
+      }
+    },
+    {
+      "name": "成就儀式",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 7,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "完成與領裝備",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 186,
+        "y": 30,
+        "width": 75.046875,
+        "height": 44
+      }
+    },
+    {
+      "name": "指南",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 114.4375,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "重看 today",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 334.78125,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "重看 art",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 364.65625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "重看 reward",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 334.78125,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "重看 gear",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 334.78125,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "重看 people",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 334.78125,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "重看 path",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 364.65625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "默想草稿",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 171.25,
+        "y": 30,
+        "width": 75.046875,
+        "height": 44
+      }
+    },
+    {
+      "name": "物品出處",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 326.90625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "旅程回顧",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 312.5,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "重遊",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "單篇手記",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 87.203125,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "旅人",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "書卷",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "日曆",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "進度",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 233.96875,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "成就",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "人物冊",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 330.625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "人物故事",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 236.5,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "衣櫃",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "祝福",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "手記列表",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 260.953125,
+        "y": 40.765625,
+        "width": 67.046875,
+        "height": 46
+      }
+    },
+    {
+      "name": "完整翻頁",
+      "steps": 1,
+      "visible": 1,
+      "returned": true,
+      "b": {
+        "x": 171.25,
+        "y": 29,
+        "width": 75.046875,
+        "height": 46
+      }
+    }
+  ],
+  "checks": [
+    "略過全部，無教學完成民20，默想留白，初次裝備與累計天數正確",
+    "略過後逐項重看六課及重新開啟",
+    "樣品不發獎，首次獎勵可查出處，衣櫃未解鎖，手記主動翻開才顯示",
+    "已解鎖換裝、人物故事、進度、日曆、手記、祝福皆可到達",
+    "四張章畫共九個觀察點，從圖進入同章",
+    "完整及快速翻頁中求助、減少動態直讀"
+  ],
+  "targets": [],
+  "screens": [
+    "new",
+    "settings",
+    "skip",
+    "verse",
+    "reader-end",
+    "finish-skip",
+    "index",
+    "lesson-art",
+    "lesson-reward",
+    "lesson-gear",
+    "lesson-people",
+    "lesson-path",
+    "sample",
+    "loot",
+    "locked",
+    "traveler",
+    "people",
+    "person",
+    "wardrobe",
+    "NUM20-look",
+    "NUM20-detail",
+    "NUM21-look",
+    "NUM21-detail",
+    "NUM9-look",
+    "NUM9-detail",
+    "NUM26-look",
+    "NUM26-detail"
+  ],
+  "requests": [
+    "",
+    "frame.js",
+    "preview.html",
+    "home.css",
+    "trail.css",
+    "icons.js",
+    "catalog.js",
+    "rules.js",
+    "achievements.js",
+    "model.js",
+    "book.js",
+    "home.js",
+    "collection.js",
+    "guide.js",
+    "voice.js",
+    "flow.js",
+    "img/reader/num20-rock.webp",
+    "ui/reader/reader.css",
+    "ui/reader/cloud.css",
+    "ui/reader/reader.js",
+    "ui/reader/scenes.js",
+    "ui/reader/verses.js",
+    "books/NUM.js",
+    "art/hero.webp",
+    "art/pin20.webp",
+    "art/bronze.webp",
+    "art/blessing.webp",
+    "art/offer.webp",
+    "art/water.webp",
+    "art/seal-heart.svg",
+    "img/reader/num9-cloud-camp.webp",
+    "art/traveler.webp",
+    "art/valley.webp",
+    "art/camp.webp",
+    "art/march.webp",
+    "art/pin19.webp",
+    "art/cloud.webp",
+    "img/reader/num9-cloud-pillar.webp",
+    "img/reader/num9-cloud-journey.webp",
+    "img/reader/num26-census.webp"
+  ]
+}
