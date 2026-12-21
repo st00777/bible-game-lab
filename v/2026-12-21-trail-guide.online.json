@@ -1,0 +1,1462 @@
+{
+  "revision": "f4e6567",
+  "date": "2026-12-21",
+  "site": {
+    "filesMatched": 170,
+    "compareImagesDecoded": 46,
+    "previousAB": true,
+    "latest": true
+  },
+  "edges": [
+    {
+      "screen": "intro",
+      "width": 320,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "lesson",
+      "width": 320,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "settings",
+      "width": 320,
+      "issues": [],
+      "buttons": 8
+    },
+    {
+      "screen": "sim",
+      "width": 320,
+      "issues": [],
+      "buttons": 18
+    },
+    {
+      "screen": "people",
+      "width": 320,
+      "issues": [],
+      "buttons": 59
+    },
+    {
+      "screen": "path",
+      "width": 320,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "gear",
+      "width": 320,
+      "issues": [],
+      "buttons": 22
+    },
+    {
+      "screen": "traveler",
+      "width": 320,
+      "issues": [],
+      "buttons": 7
+    },
+    {
+      "screen": "painting:NUM20",
+      "width": 320,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "voice",
+      "width": 320,
+      "issues": [],
+      "buttons": 15
+    },
+    {
+      "screen": "read",
+      "width": 320,
+      "issues": [],
+      "buttons": 11
+    },
+    {
+      "screen": "question",
+      "width": 320,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "reflection",
+      "width": 320,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "completion",
+      "width": 320,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "intro",
+      "width": 360,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "lesson",
+      "width": 360,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "settings",
+      "width": 360,
+      "issues": [],
+      "buttons": 8
+    },
+    {
+      "screen": "sim",
+      "width": 360,
+      "issues": [],
+      "buttons": 18
+    },
+    {
+      "screen": "people",
+      "width": 360,
+      "issues": [],
+      "buttons": 59
+    },
+    {
+      "screen": "path",
+      "width": 360,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "gear",
+      "width": 360,
+      "issues": [],
+      "buttons": 22
+    },
+    {
+      "screen": "traveler",
+      "width": 360,
+      "issues": [],
+      "buttons": 7
+    },
+    {
+      "screen": "painting:NUM20",
+      "width": 360,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "voice",
+      "width": 360,
+      "issues": [],
+      "buttons": 15
+    },
+    {
+      "screen": "read",
+      "width": 360,
+      "issues": [],
+      "buttons": 11
+    },
+    {
+      "screen": "question",
+      "width": 360,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "reflection",
+      "width": 360,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "completion",
+      "width": 360,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "intro",
+      "width": 390,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "lesson",
+      "width": 390,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "settings",
+      "width": 390,
+      "issues": [],
+      "buttons": 8
+    },
+    {
+      "screen": "sim",
+      "width": 390,
+      "issues": [],
+      "buttons": 18
+    },
+    {
+      "screen": "people",
+      "width": 390,
+      "issues": [],
+      "buttons": 59
+    },
+    {
+      "screen": "path",
+      "width": 390,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "gear",
+      "width": 390,
+      "issues": [],
+      "buttons": 22
+    },
+    {
+      "screen": "traveler",
+      "width": 390,
+      "issues": [],
+      "buttons": 7
+    },
+    {
+      "screen": "painting:NUM20",
+      "width": 390,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "voice",
+      "width": 390,
+      "issues": [],
+      "buttons": 15
+    },
+    {
+      "screen": "read",
+      "width": 390,
+      "issues": [],
+      "buttons": 11
+    },
+    {
+      "screen": "question",
+      "width": 390,
+      "issues": [],
+      "buttons": 9
+    },
+    {
+      "screen": "reflection",
+      "width": 390,
+      "issues": [],
+      "buttons": 5
+    },
+    {
+      "screen": "completion",
+      "width": 390,
+      "issues": [],
+      "buttons": 9
+    }
+  ],
+  "feedback": [
+    [
+      "mood",
+      "平靜",
+      "有動力",
+      "有點累",
+      "經文太難",
+      "其他"
+    ],
+    [
+      "identity",
+      "匿名填寫",
+      "具名留言"
+    ],
+    [
+      "reply",
+      "我想收到回覆",
+      "不用回覆"
+    ],
+    [
+      "category",
+      "靈性感受",
+      "遊戲體驗",
+      "我的異象",
+      "其他"
+    ],
+    "初始未選，四項依序檢核",
+    "訪客具名提示，改匿名鎖定不用回覆，300 字上限、匿名不入列表",
+    "模擬會員具名、未讀轉已讀、跳脫文字、追問、已結案唯讀",
+    "重整清空，訪客與會員入口分開"
+  ],
+  "flows": {
+    "help": [
+      {
+        "name": "首頁",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 239.484375,
+          "y": 30,
+          "width": 72,
+          "height": 44
+        }
+      },
+      {
+        "name": "設定",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 243,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "字級",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 496.5,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "章畫",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 244.15625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "閱讀頁首",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 230.375,
+          "y": 164.21875,
+          "width": 136.234375,
+          "height": 44
+        }
+      },
+      {
+        "name": "閱讀頁尾",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 230.375,
+          "y": 5,
+          "width": 136.234375,
+          "height": 44
+        }
+      },
+      {
+        "name": "情境",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 171.25,
+          "y": 30,
+          "width": 75.046875,
+          "height": 44
+        }
+      },
+      {
+        "name": "情境回應",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 171.25,
+          "y": 30,
+          "width": 75.046875,
+          "height": 44
+        }
+      },
+      {
+        "name": "默想",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 171.25,
+          "y": 30,
+          "width": 75.046875,
+          "height": 44
+        }
+      },
+      {
+        "name": "成就儀式",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 7,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "完成與領裝備",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 186,
+          "y": 30,
+          "width": 75.046875,
+          "height": 44
+        }
+      },
+      {
+        "name": "指南",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 114.4375,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "重看 today",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 334.78125,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "重看 art",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 364.65625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "重看 reward",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 334.78125,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "重看 gear",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 334.78125,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "重看 people",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 334.78125,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "重看 path",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 364.65625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "默想草稿",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 171.25,
+          "y": 30,
+          "width": 75.046875,
+          "height": 44
+        }
+      },
+      {
+        "name": "物品出處",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 326.90625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "旅程回顧",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 312.5,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "重遊",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "單篇手記",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 87.203125,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "旅人",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "書卷",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "日曆",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "進度",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 233.96875,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "成就",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "人物冊",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 330.625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "人物故事",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 236.5,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "衣櫃",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "祝福",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "手記列表",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 260.953125,
+          "y": 40.765625,
+          "width": 67.046875,
+          "height": 46
+        }
+      },
+      {
+        "name": "完整翻頁",
+        "steps": 1,
+        "visible": 1,
+        "returned": true,
+        "b": {
+          "x": 171.25,
+          "y": 29,
+          "width": 75.046875,
+          "height": 46
+        }
+      }
+    ],
+    "checks": [
+      "略過全部，無教學完成民20，默想留白，初次裝備與累計天數正確",
+      "略過後逐項重看六課及重新開啟",
+      "樣品不發獎，首次獎勵可查出處，衣櫃未解鎖，手記主動翻開才顯示",
+      "已解鎖換裝、人物故事、進度、日曆、手記、祝福皆可到達",
+      "四張章畫共九個觀察點，從圖進入同章",
+      "完整及快速翻頁中求助、減少動態直讀"
+    ],
+    "targets": [],
+    "screens": [
+      "new",
+      "settings",
+      "skip",
+      "verse",
+      "reader-end",
+      "finish-skip",
+      "index",
+      "lesson-art",
+      "lesson-reward",
+      "lesson-gear",
+      "lesson-people",
+      "lesson-path",
+      "sample",
+      "loot",
+      "locked",
+      "traveler",
+      "people",
+      "person",
+      "wardrobe",
+      "NUM20-look",
+      "NUM20-detail",
+      "NUM21-look",
+      "NUM21-detail",
+      "NUM9-look",
+      "NUM9-detail",
+      "NUM26-look",
+      "NUM26-detail"
+    ],
+    "requests": [
+      "",
+      "frame.js",
+      "preview.html",
+      "home.css",
+      "trail.css",
+      "icons.js",
+      "catalog.js",
+      "rules.js",
+      "achievements.js",
+      "model.js",
+      "book.js",
+      "home.js",
+      "collection.js",
+      "guide.js",
+      "voice.js",
+      "flow.js",
+      "img/reader/num20-rock.webp",
+      "ui/reader/reader.css",
+      "ui/reader/cloud.css",
+      "ui/reader/reader.js",
+      "ui/reader/scenes.js",
+      "ui/reader/verses.js",
+      "books/NUM.js",
+      "art/hero.webp",
+      "art/pin20.webp",
+      "art/bronze.webp",
+      "art/blessing.webp",
+      "art/offer.webp",
+      "art/water.webp",
+      "art/seal-heart.svg",
+      "img/reader/num9-cloud-camp.webp",
+      "art/traveler.webp",
+      "art/valley.webp",
+      "art/camp.webp",
+      "art/march.webp",
+      "art/pin19.webp",
+      "art/cloud.webp",
+      "img/reader/num9-cloud-pillar.webp",
+      "img/reader/num9-cloud-journey.webp",
+      "img/reader/num26-census.webp"
+    ]
+  },
+  "matrix": {
+    "layouts": 36,
+    "issues": [],
+    "states": {
+      "Bfirst": {
+        "count": 0,
+        "n": 0,
+        "day": "2027-01-01",
+        "title": "NUM20",
+        "msg": false,
+        "variant": "B",
+        "storage": [
+          true,
+          true,
+          true
+        ],
+        "origin": "null"
+      },
+      "B7": {
+        "count": 7,
+        "n": 8,
+        "old": "NUM14",
+        "day": "2027-01-01",
+        "last": "2026-12-31",
+        "title": "NUM20",
+        "msg": false,
+        "variant": "B",
+        "storage": [
+          true,
+          true,
+          true
+        ],
+        "origin": "null"
+      },
+      "B30": {
+        "count": 30,
+        "n": 32,
+        "old": "NUM9",
+        "day": "2027-01-01",
+        "last": "2026-12-31",
+        "title": "NUM20",
+        "msg": false,
+        "variant": "B",
+        "storage": [
+          true,
+          true,
+          true
+        ],
+        "origin": "null"
+      },
+      "Breturn": {
+        "count": 30,
+        "n": 34,
+        "old": "EXO38",
+        "day": "2027-01-01",
+        "last": "2026-11-17",
+        "title": "NUM20",
+        "msg": false,
+        "variant": "B",
+        "storage": [
+          true,
+          true,
+          true
+        ],
+        "origin": "null"
+      }
+    },
+    "samples": [],
+    "requests": [
+      "",
+      "frame.js",
+      "preview.html",
+      "home.css",
+      "trail.css",
+      "icons.js",
+      "catalog.js",
+      "rules.js",
+      "achievements.js",
+      "model.js",
+      "book.js",
+      "home.js",
+      "collection.js",
+      "guide.js",
+      "voice.js",
+      "flow.js",
+      "img/reader/num20-rock.webp",
+      "art/seal-heart.svg",
+      "art/pin9.webp",
+      "art/seal-tool.svg"
+    ]
+  },
+  "measure": [
+    {
+      "v": "B",
+      "key": "NUM20",
+      "files": [
+        "img/reader/num20-rock.webp"
+      ]
+    },
+    {
+      "v": "B",
+      "key": "NUM21",
+      "files": [
+        "art/bronze.webp"
+      ]
+    },
+    {
+      "v": "B",
+      "key": "NUM9",
+      "files": [
+        "art/cloud.webp",
+        "img/reader/num9-cloud-pillar.webp"
+      ]
+    },
+    {
+      "v": "B",
+      "key": "NUM26",
+      "files": [
+        "img/reader/num26-census.webp"
+      ]
+    }
+  ],
+  "states": {
+    "screens": [
+      {
+        "name": "B-day-360-sm",
+        "issues": []
+      },
+      {
+        "name": "B-day-360-md",
+        "issues": []
+      },
+      {
+        "name": "B-day-360-lg",
+        "issues": []
+      },
+      {
+        "name": "B-day-390-sm",
+        "issues": []
+      },
+      {
+        "name": "B-day-390-md",
+        "issues": []
+      },
+      {
+        "name": "B-day-390-lg",
+        "issues": []
+      },
+      {
+        "name": "B-night-360-sm",
+        "issues": []
+      },
+      {
+        "name": "B-night-360-md",
+        "issues": []
+      },
+      {
+        "name": "B-night-360-lg",
+        "issues": []
+      },
+      {
+        "name": "B-night-390-sm",
+        "issues": []
+      },
+      {
+        "name": "B-night-390-md",
+        "issues": []
+      },
+      {
+        "name": "B-night-390-lg",
+        "issues": []
+      },
+      {
+        "name": "B-night-read",
+        "issues": []
+      },
+      {
+        "name": "B-state-first",
+        "issues": []
+      },
+      {
+        "name": "B-account-first",
+        "issues": []
+      },
+      {
+        "name": "B-locked",
+        "issues": []
+      },
+      {
+        "name": "B-state-7",
+        "issues": []
+      },
+      {
+        "name": "B-state-30",
+        "issues": []
+      },
+      {
+        "name": "B-account-30",
+        "issues": []
+      },
+      {
+        "name": "B-state-return",
+        "issues": []
+      },
+      {
+        "name": "B-returned",
+        "issues": []
+      },
+      {
+        "name": "B-state-done",
+        "issues": []
+      },
+      {
+        "name": "B-state-all",
+        "issues": []
+      },
+      {
+        "name": "B-fullgear",
+        "issues": []
+      },
+      {
+        "name": "B-state-volume",
+        "issues": []
+      },
+      {
+        "name": "B-volume",
+        "issues": []
+      }
+    ],
+    "metrics": []
+  },
+  "timing": {
+    "online": true,
+    "trials": [
+      {
+        "id": "old",
+        "w": 390,
+        "h": 844,
+        "ms": 5062,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 612.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "new",
+        "w": 390,
+        "h": 844,
+        "ms": 1080,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 611.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "new",
+        "w": 390,
+        "h": 844,
+        "ms": 1082,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 611.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "old",
+        "w": 390,
+        "h": 844,
+        "ms": 1063,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 612.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "old",
+        "w": 390,
+        "h": 844,
+        "ms": 1083,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 612.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "new",
+        "w": 390,
+        "h": 844,
+        "ms": 1081,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 611.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "new",
+        "w": 390,
+        "h": 844,
+        "ms": 1063,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 611.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "old",
+        "w": 390,
+        "h": 844,
+        "ms": 1067,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 612.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "old",
+        "w": 390,
+        "h": 844,
+        "ms": 1065,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 612.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "new",
+        "w": 390,
+        "h": 844,
+        "ms": 1080,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 611.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "old",
+        "w": 360,
+        "h": 740,
+        "ms": 1489,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 568.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "new",
+        "w": 360,
+        "h": 740,
+        "ms": 1064,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 567.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "new",
+        "w": 360,
+        "h": 740,
+        "ms": 1066,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 567.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "old",
+        "w": 360,
+        "h": 740,
+        "ms": 1065,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 568.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "old",
+        "w": 360,
+        "h": 740,
+        "ms": 1064,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 568.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "new",
+        "w": 360,
+        "h": 740,
+        "ms": 1064,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 567.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "new",
+        "w": 360,
+        "h": 740,
+        "ms": 1066,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 567.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 14
+      },
+      {
+        "id": "old",
+        "w": 360,
+        "h": 740,
+        "ms": 1064,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 568.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "old",
+        "w": 360,
+        "h": 740,
+        "ms": 1065,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 568.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 22
+      },
+      {
+        "id": "new",
+        "w": 360,
+        "h": 740,
+        "ms": 1049,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 567.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 14
+      }
+    ],
+    "summary": [
+      {
+        "id": "old",
+        "w": 390,
+        "h": 844,
+        "ms": 1067,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 612.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 22,
+        "min": 1063,
+        "max": 5062
+      },
+      {
+        "id": "new",
+        "w": 390,
+        "h": 844,
+        "ms": 1080,
+        "whole": true,
+        "btn": {
+          "x": 19.5,
+          "y": 611.078125,
+          "width": 351,
+          "height": 58
+        },
+        "buttons": 14,
+        "min": 1063,
+        "max": 1082
+      },
+      {
+        "id": "old",
+        "w": 360,
+        "h": 740,
+        "ms": 1065,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 568.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 22,
+        "min": 1064,
+        "max": 1489
+      },
+      {
+        "id": "new",
+        "w": 360,
+        "h": 740,
+        "ms": 1064,
+        "whole": true,
+        "btn": {
+          "x": 18,
+          "y": 567.921875,
+          "width": 324,
+          "height": 58
+        },
+        "buttons": 14,
+        "min": 1049,
+        "max": 1066
+      }
+    ],
+    "browser": "159.0.8154.108"
+  },
+  "week": {
+    "B": [
+      {
+        "date": "2027-01-01",
+        "key": "NUM20",
+        "days": 1,
+        "lit": true,
+        "entitled": false,
+        "earned": 1,
+        "items": 2,
+        "xp": 20,
+        "level": 1
+      },
+      {
+        "date": "2027-01-01",
+        "key": "NUM21",
+        "days": 1,
+        "lit": true,
+        "entitled": false,
+        "earned": 1,
+        "items": 3,
+        "xp": 40,
+        "level": 1
+      },
+      {
+        "date": "2027-01-02",
+        "key": "NUM22",
+        "days": 2,
+        "lit": true,
+        "entitled": false,
+        "earned": 1,
+        "items": 4,
+        "xp": 60,
+        "level": 1
+      },
+      {
+        "date": "2027-01-03",
+        "key": "NUM23",
+        "days": 3,
+        "lit": true,
+        "entitled": true,
+        "earned": 2,
+        "items": 5,
+        "xp": 80,
+        "level": 1
+      },
+      {
+        "date": "2027-01-04",
+        "key": "NUM24",
+        "days": 4,
+        "lit": true,
+        "entitled": true,
+        "earned": 3,
+        "items": 6,
+        "xp": 10,
+        "level": 2
+      },
+      {
+        "date": "2027-01-05",
+        "key": "NUM25",
+        "days": 5,
+        "lit": true,
+        "entitled": true,
+        "earned": 3,
+        "items": 7,
+        "xp": 30,
+        "level": 2
+      },
+      {
+        "date": "2027-01-06",
+        "key": "NUM26",
+        "days": 6,
+        "lit": true,
+        "entitled": true,
+        "earned": 3,
+        "items": 8,
+        "xp": 50,
+        "level": 2
+      },
+      {
+        "date": "2027-01-07",
+        "key": "NUM27",
+        "days": 7,
+        "lit": true,
+        "entitled": true,
+        "earned": 4,
+        "items": 9,
+        "xp": 70,
+        "level": 2
+      }
+    ]
+  }
+}
