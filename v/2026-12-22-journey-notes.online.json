@@ -1,0 +1,2797 @@
+{
+  "checked": "2026-12-22T00:25:06+08:00",
+  "version": "2026-12-22-journey-notes",
+  "revision": "9f56c56ea5995ca3e22716def980bdd03030fe1c",
+  "site": {
+    "index": true,
+    "latest": true,
+    "report": true,
+    "exampleImages": 30,
+    "publicFilesSHA256": 223
+  },
+  "scope": "獨立實驗站 Chrome 觸控模擬，只允許實驗站 GET。未驗真機、真人或正式服務。",
+  "checks": {
+    "regression": [
+      {
+        "topic": "today",
+        "step": "手動指定課程",
+        "mode": "cue"
+      },
+      {
+        "topic": "today",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "today",
+        "step": "完成後直接返回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "完成後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "today",
+        "step": "重看中略過",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "略過後跨章",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "再次閱讀",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "略過後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "today",
+        "step": "再次結束",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "手動指定課程",
+        "mode": "cue"
+      },
+      {
+        "topic": "art",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "art",
+        "step": "完成後直接返回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "完成後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "art",
+        "step": "重看中略過",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "略過後跨章",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "再進同功能",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "略過後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "art",
+        "step": "再次結束",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "手動指定課程",
+        "mode": "cue"
+      },
+      {
+        "topic": "gear",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "gear",
+        "step": "完成後直接返回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "完成後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "gear",
+        "step": "重看中略過",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "略過後跨章",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "再進同功能",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "略過後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "gear",
+        "step": "再次結束",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "手動指定課程",
+        "mode": "cue"
+      },
+      {
+        "topic": "people",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "people",
+        "step": "完成後直接返回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "完成後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "people",
+        "step": "重看中略過",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "略過後跨章",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "再進同功能",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "略過後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "people",
+        "step": "再次結束",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "手動指定課程",
+        "mode": "cue"
+      },
+      {
+        "topic": "path",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "path",
+        "step": "完成後直接返回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "完成後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "path",
+        "step": "重看中略過",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "略過後跨章",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "再進同功能",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "略過後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "path",
+        "step": "再次結束",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "手動指定課程",
+        "mode": "cue"
+      },
+      {
+        "topic": "reward",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "reward",
+        "step": "完成後直接返回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "完成後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "reward",
+        "step": "重看中略過",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "略過後跨章",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "再次閱讀",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "略過後重看",
+        "mode": "cue"
+      },
+      {
+        "topic": "reward",
+        "step": "再次結束",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "金句",
+        "mode": "cue"
+      },
+      {
+        "topic": "today",
+        "step": "返回已確認的選項",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "首次出現",
+        "mode": "cue"
+      },
+      {
+        "topic": "reward",
+        "step": "關閉已領裝備",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "再看同一件",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "完成後首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "第二章閱讀",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "第二章情境",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "第二章默想",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "第二章領取",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "兩章完成",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "在金句略過",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "收起回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "第二章閱讀",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "第二章情境",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "第二章默想",
+        "mode": "quiet"
+      },
+      {
+        "topic": "reward",
+        "step": "已略過仍正常領取",
+        "mode": "quiet"
+      },
+      {
+        "topic": "all",
+        "step": "選單略過全部",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "全部略過後進入章畫",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "art",
+        "step": "一般試玩完成後回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "跨章再訪",
+        "mode": "quiet"
+      },
+      {
+        "topic": "art",
+        "step": "第二次回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "gear",
+        "step": "一般試玩完成後回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "跨章再訪",
+        "mode": "quiet"
+      },
+      {
+        "topic": "gear",
+        "step": "第二次回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "people",
+        "step": "一般試玩完成後回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "跨章再訪",
+        "mode": "quiet"
+      },
+      {
+        "topic": "people",
+        "step": "第二次回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "完成",
+        "mode": "result"
+      },
+      {
+        "topic": "path",
+        "step": "一般試玩完成後回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "跨章再訪",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "第二次回首頁",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "上一步回到旅程列表",
+        "mode": "quiet"
+      },
+      {
+        "topic": "path",
+        "step": "再開旅站",
+        "mode": "quiet"
+      },
+      {
+        "topic": "today",
+        "step": "讀到一半收起",
+        "mode": "quiet"
+      }
+    ],
+    "narrow": {
+      "rows": [
+        {
+          "name": "start",
+          "w": 320,
+          "h": 568,
+          "top": 390,
+          "guideY": 260,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "proceed",
+          "w": 320,
+          "h": 568,
+          "top": 405,
+          "guideY": 275,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "confirm",
+          "w": 320,
+          "h": 568,
+          "top": 405,
+          "guideY": 275,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "response",
+          "w": 320,
+          "h": 568,
+          "top": 472,
+          "guideY": 342,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "note",
+          "w": 320,
+          "h": 568,
+          "top": 405,
+          "guideY": 275,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "ceremony",
+          "w": 320,
+          "h": 568,
+          "top": 459,
+          "guideY": 329,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "loot",
+          "w": 320,
+          "h": 568,
+          "top": 283,
+          "guideY": 153,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "openArt",
+          "w": 320,
+          "h": 568,
+          "top": 277,
+          "guideY": 174,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "art",
+          "w": 320,
+          "h": 568,
+          "top": 222,
+          "guideY": 299,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "gear",
+          "w": 320,
+          "h": 568,
+          "top": 463,
+          "guideY": 333,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "slot",
+          "w": 320,
+          "h": 568,
+          "top": 107,
+          "guideY": 191,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "piece",
+          "w": 320,
+          "h": 568,
+          "top": 166,
+          "guideY": 278,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "wear",
+          "w": 320,
+          "h": 568,
+          "top": 389,
+          "guideY": 286,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "person",
+          "w": 320,
+          "h": 568,
+          "top": 281,
+          "guideY": 151,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "story",
+          "w": 320,
+          "h": 568,
+          "top": 364,
+          "guideY": 234,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "path",
+          "w": 320,
+          "h": 568,
+          "top": 308,
+          "guideY": 178,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "start",
+          "w": 360,
+          "h": 740,
+          "top": 500,
+          "guideY": 397,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "proceed",
+          "w": 360,
+          "h": 740,
+          "top": 577,
+          "guideY": 447,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "confirm",
+          "w": 360,
+          "h": 740,
+          "top": 578,
+          "guideY": 448,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "response",
+          "w": 360,
+          "h": 740,
+          "top": 595,
+          "guideY": 492,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "note",
+          "w": 360,
+          "h": 740,
+          "top": 577,
+          "guideY": 447,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "ceremony",
+          "w": 360,
+          "h": 740,
+          "top": 603,
+          "guideY": 500,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "loot",
+          "w": 360,
+          "h": 740,
+          "top": 599,
+          "guideY": 469,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "openArt",
+          "w": 360,
+          "h": 740,
+          "top": 378,
+          "guideY": 275,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "art",
+          "w": 360,
+          "h": 740,
+          "top": 253,
+          "guideY": 330,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "gear",
+          "w": 360,
+          "h": 740,
+          "top": 589,
+          "guideY": 486,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "slot",
+          "w": 360,
+          "h": 740,
+          "top": 114,
+          "guideY": 197,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "piece",
+          "w": 360,
+          "h": 740,
+          "top": 172,
+          "guideY": 285,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "wear",
+          "w": 360,
+          "h": 740,
+          "top": 561,
+          "guideY": 458,
+          "guideH": 74,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "person",
+          "w": 360,
+          "h": 740,
+          "top": 453,
+          "guideY": 323,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "story",
+          "w": 360,
+          "h": 740,
+          "top": 536,
+          "guideY": 406,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "path",
+          "w": 360,
+          "h": 740,
+          "top": 332,
+          "guideY": 202,
+          "guideH": 101,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "start",
+          "w": 390,
+          "h": 844,
+          "top": 530,
+          "guideY": 395,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "proceed",
+          "w": 390,
+          "h": 844,
+          "top": 682,
+          "guideY": 547,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "confirm",
+          "w": 390,
+          "h": 844,
+          "top": 682,
+          "guideY": 547,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "response",
+          "w": 390,
+          "h": 844,
+          "top": 595,
+          "guideY": 490,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "note",
+          "w": 390,
+          "h": 844,
+          "top": 681,
+          "guideY": 546,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "ceremony",
+          "w": 390,
+          "h": 844,
+          "top": 634,
+          "guideY": 499,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "loot",
+          "w": 390,
+          "h": 844,
+          "top": 612,
+          "guideY": 477,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "openArt",
+          "w": 390,
+          "h": 844,
+          "top": 408,
+          "guideY": 303,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "art",
+          "w": 390,
+          "h": 844,
+          "top": 293,
+          "guideY": 370,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "gear",
+          "w": 390,
+          "h": 844,
+          "top": 619,
+          "guideY": 484,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "slot",
+          "w": 390,
+          "h": 844,
+          "top": 118,
+          "guideY": 202,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "piece",
+          "w": 390,
+          "h": 844,
+          "top": 177,
+          "guideY": 289,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "wear",
+          "w": 390,
+          "h": 844,
+          "top": 665,
+          "guideY": 560,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "person",
+          "w": 390,
+          "h": 844,
+          "top": 557,
+          "guideY": 422,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "story",
+          "w": 390,
+          "h": 844,
+          "top": 640,
+          "guideY": 505,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "path",
+          "w": 390,
+          "h": 844,
+          "top": 348,
+          "guideY": 213,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "start",
+          "w": 768,
+          "h": 1024,
+          "top": 171,
+          "guideY": 260,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "proceed",
+          "w": 768,
+          "h": 1024,
+          "top": 861,
+          "guideY": 726,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "confirm",
+          "w": 768,
+          "h": 1024,
+          "top": 793,
+          "guideY": 658,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "response",
+          "w": 768,
+          "h": 1024,
+          "top": 513,
+          "guideY": 408,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "note",
+          "w": 768,
+          "h": 1024,
+          "top": 800,
+          "guideY": 665,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "ceremony",
+          "w": 768,
+          "h": 1024,
+          "top": 688,
+          "guideY": 553,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "loot",
+          "w": 768,
+          "h": 1024,
+          "top": 646,
+          "guideY": 511,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "openArt",
+          "w": 768,
+          "h": 1024,
+          "top": 387,
+          "guideY": 282,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "art",
+          "w": 768,
+          "h": 1024,
+          "top": 387,
+          "guideY": 464,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "gear",
+          "w": 768,
+          "h": 1024,
+          "top": 260,
+          "guideY": 125,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "slot",
+          "w": 768,
+          "h": 1024,
+          "top": 135,
+          "guideY": 219,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "piece",
+          "w": 768,
+          "h": 1024,
+          "top": 194,
+          "guideY": 306,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "wear",
+          "w": 768,
+          "h": 1024,
+          "top": 568,
+          "guideY": 463,
+          "guideH": 76,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "person",
+          "w": 768,
+          "h": 1024,
+          "top": 527,
+          "guideY": 392,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "story",
+          "w": 768,
+          "h": 1024,
+          "top": 667,
+          "guideY": 532,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "path",
+          "w": 768,
+          "h": 1024,
+          "top": 428,
+          "guideY": 293,
+          "guideH": 106,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "start",
+          "w": 568,
+          "h": 320,
+          "top": 148,
+          "guideY": 72,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "proceed",
+          "w": 568,
+          "h": 320,
+          "top": 157,
+          "guideY": 81,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "confirm",
+          "w": 568,
+          "h": 320,
+          "top": 157,
+          "guideY": 81,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "response",
+          "w": 568,
+          "h": 320,
+          "top": 224,
+          "guideY": 148,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "note",
+          "w": 568,
+          "h": 320,
+          "top": 158,
+          "guideY": 82,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "ceremony",
+          "w": 568,
+          "h": 320,
+          "top": 212,
+          "guideY": 136,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "loot",
+          "w": 568,
+          "h": 320,
+          "top": 165,
+          "guideY": 89,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "openArt",
+          "w": 568,
+          "h": 320,
+          "top": 227,
+          "guideY": 151,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "art",
+          "w": 568,
+          "h": 320,
+          "top": 190,
+          "guideY": 114,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "gear",
+          "w": 568,
+          "h": 320,
+          "top": 174,
+          "guideY": 98,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "slot",
+          "w": 568,
+          "h": 320,
+          "top": 97,
+          "guideY": 174,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "piece",
+          "w": 568,
+          "h": 320,
+          "top": 156,
+          "guideY": 260,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "wear",
+          "w": 568,
+          "h": 320,
+          "top": 149,
+          "guideY": 229,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "person",
+          "w": 568,
+          "h": 320,
+          "top": 134,
+          "guideY": 240,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "story",
+          "w": 568,
+          "h": 320,
+          "top": 134,
+          "guideY": 240,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        },
+        {
+          "name": "path",
+          "w": 568,
+          "h": 320,
+          "top": 116,
+          "guideY": 254,
+          "guideH": 54,
+          "help": true,
+          "back": true,
+          "skip": true,
+          "lit": true,
+          "target": true,
+          "overlap": false,
+          "overflow": false
+        }
+      ],
+      "issues": []
+    },
+    "guide": {
+      "targets": [
+        {
+          "name": "start",
+          "w": 390,
+          "tip": "點這裡，讀今天的經文。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 530,
+            "w": 351,
+            "h": 60,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 444,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 433,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "proceed",
+          "w": 390,
+          "tip": "往下看，經文怎麼連到生活？",
+          "hidden": false,
+          "target": {
+            "x": 23,
+            "y": 689,
+            "w": 343,
+            "h": 49,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 590,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 566,
+            "w": 360,
+            "h": 94,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "confirm",
+          "w": 390,
+          "tip": "可以改選，確認後看回應。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 686,
+            "w": 351,
+            "h": 58,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 600,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 589,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "respond",
+          "w": 390,
+          "tip": "帶著回應，往下默想。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 575,
+            "w": 351,
+            "h": 58,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 489,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 478,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "finish",
+          "w": 390,
+          "tip": "想寫就寫，也能留白完成。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 809,
+            "w": 351,
+            "h": 58,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 723,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 712,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "milestone",
+          "w": 390,
+          "tip": "成就記下你走過的一步。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 623,
+            "w": 351,
+            "h": 52,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 537,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 526,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "loot",
+          "w": 390,
+          "tip": "點裝備，看它來自哪一節。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 563,
+            "w": 351,
+            "h": 76,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 477,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 466,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "art",
+          "w": 390,
+          "tip": "走進經文裡的場景。",
+          "hidden": false,
+          "target": {
+            "x": 260,
+            "y": 408,
+            "w": 111,
+            "h": 44,
+            "hit": true
+          },
+          "skip": {
+            "x": 327,
+            "y": 322,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 22,
+            "y": 311,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "spots",
+          "w": 390,
+          "tip": "點數字，找經文裡的細節。",
+          "hidden": false,
+          "target": {
+            "x": 226,
+            "y": 293,
+            "w": 48,
+            "h": 48,
+            "hit": true
+          },
+          "skip": {
+            "x": 327,
+            "y": 381,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 22,
+            "y": 370,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "gear",
+          "w": 390,
+          "tip": "打開衣櫃，找讀經獎勵。",
+          "hidden": false,
+          "target": {
+            "x": 116,
+            "y": 619,
+            "w": 78,
+            "h": 84,
+            "hit": true
+          },
+          "skip": {
+            "x": 313,
+            "y": 533,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 8,
+            "y": 522,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "slot",
+          "w": 390,
+          "tip": "展開「頭飾」。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 118,
+            "w": 351,
+            "h": 50,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 208,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 197,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "piece",
+          "w": 390,
+          "tip": "點「摩西的哀求」查看。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 172,
+            "w": 351,
+            "h": 76,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 287,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 276,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "wear",
+          "w": 390,
+          "tip": "穿上這章的記號。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 673,
+            "w": 351,
+            "h": 58,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 587,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 576,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "people",
+          "w": 390,
+          "tip": "翻開人物冊，找經文裡的人。",
+          "hidden": false,
+          "target": {
+            "x": 196,
+            "y": 619,
+            "w": 78,
+            "h": 84,
+            "hit": true
+          },
+          "skip": {
+            "x": 327,
+            "y": 520,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 22,
+            "y": 496,
+            "w": 360,
+            "h": 94,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "person",
+          "w": 390,
+          "tip": "選一個人，看看他的故事。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 578,
+            "w": 351,
+            "h": 77,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 492,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 481,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "origin",
+          "w": 390,
+          "tip": "點這裡，重讀他出場的經文。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 656,
+            "w": 351,
+            "h": 77,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 557,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 533,
+            "w": 360,
+            "h": 94,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "path",
+          "w": 390,
+          "tip": "打開旅程，重讀那天的經文。",
+          "hidden": false,
+          "target": {
+            "x": 276,
+            "y": 619,
+            "w": 95,
+            "h": 84,
+            "hit": true
+          },
+          "skip": {
+            "x": 327,
+            "y": 520,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 22,
+            "y": 496,
+            "w": 360,
+            "h": 94,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "stop",
+          "w": 390,
+          "tip": "選一站，看當天的經文和裝備。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 348,
+            "w": 351,
+            "h": 108,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 249,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 225,
+            "w": 360,
+            "h": 94,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "reward",
+          "w": 390,
+          "tip": "想寫就寫，也能留白完成。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 686,
+            "w": 351,
+            "h": 58,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 600,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 589,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "sample",
+          "w": 390,
+          "tip": "點裝備，看它來自哪一節。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 563,
+            "w": 351,
+            "h": 76,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 477,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 466,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        },
+        {
+          "name": "review",
+          "w": 390,
+          "tip": "點這裡，讀今天的經文。",
+          "hidden": false,
+          "target": {
+            "x": 20,
+            "y": 530,
+            "w": 351,
+            "h": 60,
+            "hit": true
+          },
+          "skip": {
+            "x": 320,
+            "y": 444,
+            "w": 46,
+            "h": 46,
+            "hit": true
+          },
+          "card": {
+            "x": 15,
+            "y": 433,
+            "w": 360,
+            "h": 68,
+            "hit": true
+          },
+          "motion": "direct",
+          "overflow": 0
+        }
+      ],
+      "replays": [
+        "art",
+        "gear",
+        "people",
+        "path",
+        "reward",
+        "today"
+      ],
+      "help": [
+        "start",
+        "reading",
+        "proceed",
+        "neutral",
+        "confirm",
+        "respond",
+        "finish",
+        "milestone",
+        "loot",
+        "received",
+        "art",
+        "spots",
+        "end-art",
+        "gear",
+        "slot",
+        "piece",
+        "wear",
+        "end-gear",
+        "people",
+        "person",
+        "origin",
+        "end-people",
+        "path",
+        "stop",
+        "end-path",
+        "reward",
+        "sample",
+        "end-reward",
+        "review",
+        "draft"
+      ],
+      "skips": [
+        "today",
+        "art",
+        "gear",
+        "people",
+        "path",
+        "reward"
+      ],
+      "issues": []
+    },
+    "space": [
+      {
+        "w": 360,
+        "h": 740,
+        "barH": 55,
+        "inside": true,
+        "hit": true,
+        "count": 1,
+        "overflow": 0,
+        "textEnd": 440,
+        "tipTop": 496,
+        "tipBottom": 563,
+        "buttonTop": 592,
+        "lit": true,
+        "shown": true
+      },
+      {
+        "w": 320,
+        "h": 568,
+        "barH": 55,
+        "inside": true,
+        "hit": true,
+        "count": 1,
+        "overflow": 0,
+        "textEnd": 307,
+        "tipTop": 329,
+        "tipBottom": 430,
+        "buttonTop": 459,
+        "lit": true,
+        "shown": true
+      },
+      {
+        "w": 390,
+        "h": 844,
+        "barH": 55,
+        "inside": true,
+        "hit": true,
+        "count": 1,
+        "overflow": 0,
+        "textEnd": 482,
+        "tipTop": 499,
+        "tipBottom": 605,
+        "buttonTop": 634,
+        "lit": true,
+        "shown": true
+      },
+      {
+        "w": 568,
+        "h": 320,
+        "barH": 55,
+        "inside": true,
+        "hit": true,
+        "count": 1,
+        "overflow": 0,
+        "textEnd": 60,
+        "tipTop": 136,
+        "tipBottom": 190,
+        "buttonTop": 212,
+        "lit": true,
+        "shown": true
+      },
+      {
+        "w": 768,
+        "h": 1024,
+        "barH": 55,
+        "inside": true,
+        "hit": true,
+        "count": 1,
+        "overflow": 0,
+        "textEnd": 536,
+        "tipTop": 553,
+        "tipBottom": 659,
+        "buttonTop": 688,
+        "lit": true,
+        "shown": true
+      }
+    ],
+    "recovery": [
+      "換裝點錯分頁、返回、重選與中途退出，未標完成",
+      "停留不前進，兩個觀察點都可完成，已完成可重玩",
+      "字級、收起、重進、草稿續寫、領取後略過不吞獎",
+      "第二章答到一半回首頁可續接，不被送到第一章",
+      "換裝練習不提前解鎖，不帶回示範裝備或 XP"
+    ],
+    "pair": {
+      "tested": [
+        "gear",
+        "art",
+        "people",
+        "path",
+        "reward",
+        "off",
+        "today"
+      ],
+      "err": [],
+      "oldNewStateRetained": true,
+      "widths": [
+        320,
+        360,
+        390,
+        820,
+        1024
+      ]
+    },
+    "returns": [
+      {
+        "w": 390,
+        "confirm": {
+          "x": 19.5,
+          "y": 721.5625,
+          "width": 351,
+          "height": 58
+        },
+        "returnLabel": "首頁 · 民21",
+        "markerBefore": {
+          "x": 100.796875,
+          "y": 220.4375,
+          "width": 48,
+          "height": 48
+        },
+        "after": [
+          {
+            "x": 100.796875,
+            "y": 220.4375,
+            "width": 48,
+            "height": 48
+          },
+          {
+            "x": 100.796875,
+            "y": 220.4375,
+            "width": 48,
+            "height": 48
+          }
+        ],
+        "practiceRestored": true
+      },
+      {
+        "w": 320,
+        "confirm": {
+          "x": 16,
+          "y": 446.21875,
+          "width": 288,
+          "height": 58
+        },
+        "returnLabel": "首頁 · 民21",
+        "markerBefore": {
+          "x": 78.390625,
+          "y": 162.03125,
+          "width": 48,
+          "height": 48
+        },
+        "after": [
+          {
+            "x": 78.390625,
+            "y": 162.03125,
+            "width": 48,
+            "height": 48
+          },
+          {
+            "x": 78.390625,
+            "y": 162.03125,
+            "width": 48,
+            "height": 48
+          }
+        ],
+        "practiceRestored": true
+      }
+    ],
+    "feedback": [
+      [
+        "mood",
+        "平靜",
+        "有動力",
+        "有點累",
+        "經文太難",
+        "其他"
+      ],
+      [
+        "identity",
+        "匿名填寫",
+        "具名留言"
+      ],
+      [
+        "reply",
+        "我想收到回覆",
+        "不用回覆"
+      ],
+      [
+        "category",
+        "靈性感受",
+        "遊戲體驗",
+        "我的異象",
+        "其他"
+      ],
+      "初始未選，四項依序檢核",
+      "訪客具名提示，改匿名鎖定不用回覆，300 字上限、匿名不入列表",
+      "模擬會員具名、未讀轉已讀、跳脫文字、追問、已結案唯讀",
+      "重整清空，訪客與會員入口分開"
+    ],
+    "edges": [
+      {
+        "screen": "intro",
+        "width": 320,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "lesson",
+        "width": 320,
+        "issues": [],
+        "buttons": 59
+      },
+      {
+        "screen": "settings",
+        "width": 320,
+        "issues": [],
+        "buttons": 8
+      },
+      {
+        "screen": "sim",
+        "width": 320,
+        "issues": [],
+        "buttons": 18
+      },
+      {
+        "screen": "people",
+        "width": 320,
+        "issues": [],
+        "buttons": 59
+      },
+      {
+        "screen": "path",
+        "width": 320,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "gear",
+        "width": 320,
+        "issues": [],
+        "buttons": 22
+      },
+      {
+        "screen": "traveler",
+        "width": 320,
+        "issues": [],
+        "buttons": 7
+      },
+      {
+        "screen": "painting:NUM20",
+        "width": 320,
+        "issues": [],
+        "buttons": 5
+      },
+      {
+        "screen": "voice",
+        "width": 320,
+        "issues": [],
+        "buttons": 15
+      },
+      {
+        "screen": "read",
+        "width": 320,
+        "issues": [],
+        "buttons": 11
+      },
+      {
+        "screen": "question",
+        "width": 320,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "reflection",
+        "width": 320,
+        "issues": [],
+        "buttons": 5
+      },
+      {
+        "screen": "completion",
+        "width": 320,
+        "issues": [],
+        "buttons": 10
+      },
+      {
+        "screen": "intro",
+        "width": 360,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "lesson",
+        "width": 360,
+        "issues": [],
+        "buttons": 59
+      },
+      {
+        "screen": "settings",
+        "width": 360,
+        "issues": [],
+        "buttons": 8
+      },
+      {
+        "screen": "sim",
+        "width": 360,
+        "issues": [],
+        "buttons": 18
+      },
+      {
+        "screen": "people",
+        "width": 360,
+        "issues": [],
+        "buttons": 59
+      },
+      {
+        "screen": "path",
+        "width": 360,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "gear",
+        "width": 360,
+        "issues": [],
+        "buttons": 22
+      },
+      {
+        "screen": "traveler",
+        "width": 360,
+        "issues": [],
+        "buttons": 7
+      },
+      {
+        "screen": "painting:NUM20",
+        "width": 360,
+        "issues": [],
+        "buttons": 5
+      },
+      {
+        "screen": "voice",
+        "width": 360,
+        "issues": [],
+        "buttons": 15
+      },
+      {
+        "screen": "read",
+        "width": 360,
+        "issues": [],
+        "buttons": 11
+      },
+      {
+        "screen": "question",
+        "width": 360,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "reflection",
+        "width": 360,
+        "issues": [],
+        "buttons": 5
+      },
+      {
+        "screen": "completion",
+        "width": 360,
+        "issues": [],
+        "buttons": 10
+      },
+      {
+        "screen": "intro",
+        "width": 390,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "lesson",
+        "width": 390,
+        "issues": [],
+        "buttons": 59
+      },
+      {
+        "screen": "settings",
+        "width": 390,
+        "issues": [],
+        "buttons": 8
+      },
+      {
+        "screen": "sim",
+        "width": 390,
+        "issues": [],
+        "buttons": 18
+      },
+      {
+        "screen": "people",
+        "width": 390,
+        "issues": [],
+        "buttons": 59
+      },
+      {
+        "screen": "path",
+        "width": 390,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "gear",
+        "width": 390,
+        "issues": [],
+        "buttons": 22
+      },
+      {
+        "screen": "traveler",
+        "width": 390,
+        "issues": [],
+        "buttons": 7
+      },
+      {
+        "screen": "painting:NUM20",
+        "width": 390,
+        "issues": [],
+        "buttons": 5
+      },
+      {
+        "screen": "voice",
+        "width": 390,
+        "issues": [],
+        "buttons": 15
+      },
+      {
+        "screen": "read",
+        "width": 390,
+        "issues": [],
+        "buttons": 11
+      },
+      {
+        "screen": "question",
+        "width": 390,
+        "issues": [],
+        "buttons": 9
+      },
+      {
+        "screen": "reflection",
+        "width": 390,
+        "issues": [],
+        "buttons": 5
+      },
+      {
+        "screen": "completion",
+        "width": 390,
+        "issues": [],
+        "buttons": 10
+      }
+    ]
+  }
+}
