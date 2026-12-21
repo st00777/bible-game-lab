@@ -1,0 +1,34 @@
+00.jpg start
+01.jpg tap 200 608
+02.jpg scroll 530
+03.jpg scroll 610
+04.jpg scroll 340
+05.jpg tap 173 705
+06.jpg tap 166 446
+07.jpg scroll 270
+08.jpg tap 195 725
+09.jpg tap 170 517
+10.jpg tap 154 681
+11.jpg tap 192 504
+12.jpg tap 235 450
+13.jpg tap 357 348
+14.jpg tap 70 56
+15.jpg snap
+16.jpg tap 199 494
+17.jpg tap 309 431
+18.jpg tap 250 449
+19.jpg tap 125 410
+20.jpg tap 362 304
+21.jpg tap 233 731
+22.jpg tap 152 607
+23.jpg tap 149 690
+24.jpg tap 313 64
+25.jpg tap 359 62
+26.jpg tap 356 63
+27.jpg tap 85 797
+28.jpg tap 259 553
+29.jpg tap 152 698
+30.jpg tap 68 139
+31.jpg tap 92 198
+32.jpg tap 169 697
+33.jpg tap 283 176

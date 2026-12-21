@@ -1,0 +1,662 @@
+{
+  "targets": [
+    {
+      "name": "start",
+      "w": 390,
+      "tip": "點這裡，開始讀經。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 530,
+        "w": 351,
+        "h": 60,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 444,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 433,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "proceed",
+      "w": 390,
+      "tip": "讀完後，點這裡進入情境。",
+      "hidden": false,
+      "target": {
+        "x": 23,
+        "y": 689,
+        "w": 343,
+        "h": 49,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 603,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 592,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "confirm",
+      "w": 390,
+      "tip": "還能改選。選好再確認。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 686,
+        "w": 351,
+        "h": 58,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 600,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 589,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "respond",
+      "w": 390,
+      "tip": "讀完回應，再往下走。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 575,
+        "w": 351,
+        "h": 58,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 489,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 478,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "finish",
+      "w": 390,
+      "tip": "可以留白。點這裡完成。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 771,
+        "w": 351,
+        "h": 58,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 685,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 674,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "milestone",
+      "w": 390,
+      "tip": "收下祝福，看看成果。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 481,
+        "w": 351,
+        "h": 52,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 395,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 384,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "loot",
+      "w": 390,
+      "tip": "已領到！點裝備看出處。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 563,
+        "w": 351,
+        "h": 76,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 477,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 466,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "art",
+      "w": 390,
+      "tip": "點這裡，走進章畫。",
+      "hidden": false,
+      "target": {
+        "x": 260,
+        "y": 408,
+        "w": 111,
+        "h": 44,
+        "hit": true
+      },
+      "skip": {
+        "x": 327,
+        "y": 322,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 22,
+        "y": 311,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "spots",
+      "w": 390,
+      "tip": "點亮一個數字，看線索。",
+      "hidden": false,
+      "target": {
+        "x": 226,
+        "y": 293,
+        "w": 48,
+        "h": 48,
+        "hit": true
+      },
+      "skip": {
+        "x": 327,
+        "y": 381,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 22,
+        "y": 370,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "gear",
+      "w": 390,
+      "tip": "打開衣櫃。",
+      "hidden": false,
+      "target": {
+        "x": 116,
+        "y": 619,
+        "w": 78,
+        "h": 84,
+        "hit": true
+      },
+      "skip": {
+        "x": 313,
+        "y": 533,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 8,
+        "y": 522,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "slot",
+      "w": 390,
+      "tip": "展開「頭飾」。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 118,
+        "w": 351,
+        "h": 50,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 208,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 197,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "piece",
+      "w": 390,
+      "tip": "點「摩西的哀求」查看。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 172,
+        "w": 351,
+        "h": 76,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 287,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 276,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "wear",
+      "w": 390,
+      "tip": "按下穿戴，再看裝備清單。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 673,
+        "w": 351,
+        "h": 58,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 587,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 576,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "people",
+      "w": 390,
+      "tip": "打開人物冊。",
+      "hidden": false,
+      "target": {
+        "x": 196,
+        "y": 619,
+        "w": 78,
+        "h": 84,
+        "hit": true
+      },
+      "skip": {
+        "x": 327,
+        "y": 533,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 22,
+        "y": 522,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "person",
+      "w": 390,
+      "tip": "選一位曾遇見的人。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 578,
+        "w": 351,
+        "h": 77,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 492,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 481,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "origin",
+      "w": 390,
+      "tip": "回到相遇的那一章。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 656,
+        "w": 351,
+        "h": 77,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 570,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 559,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "path",
+      "w": 390,
+      "tip": "打開走過的路。",
+      "hidden": false,
+      "target": {
+        "x": 276,
+        "y": 619,
+        "w": 95,
+        "h": 84,
+        "hit": true
+      },
+      "skip": {
+        "x": 327,
+        "y": 533,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 22,
+        "y": 522,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "stop",
+      "w": 390,
+      "tip": "選一站，重看那天的經文。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 348,
+        "w": 351,
+        "h": 108,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 262,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 251,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "reward",
+      "w": 390,
+      "tip": "可以留白。點這裡完成。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 771,
+        "w": 351,
+        "h": 58,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 685,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 674,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "sample",
+      "w": 390,
+      "tip": "已領到！點裝備看出處。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 563,
+        "w": 351,
+        "h": 76,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 477,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 466,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    },
+    {
+      "name": "review",
+      "w": 390,
+      "tip": "點這裡，開始讀經。",
+      "hidden": false,
+      "target": {
+        "x": 20,
+        "y": 530,
+        "w": 351,
+        "h": 60,
+        "hit": true
+      },
+      "skip": {
+        "x": 320,
+        "y": 444,
+        "w": 46,
+        "h": 46,
+        "hit": true
+      },
+      "card": {
+        "x": 15,
+        "y": 433,
+        "w": 360,
+        "h": 68,
+        "hit": true
+      },
+      "motion": "direct",
+      "overflow": 0
+    }
+  ],
+  "replays": [
+    "art",
+    "gear",
+    "people",
+    "path",
+    "reward",
+    "today"
+  ],
+  "help": [
+    "start",
+    "reading",
+    "proceed",
+    "neutral",
+    "confirm",
+    "respond",
+    "finish",
+    "milestone",
+    "loot",
+    "received",
+    "art",
+    "spots",
+    "end-art",
+    "gear",
+    "slot",
+    "piece",
+    "wear",
+    "end-gear",
+    "people",
+    "person",
+    "origin",
+    "end-people",
+    "path",
+    "stop",
+    "end-path",
+    "reward",
+    "sample",
+    "end-reward",
+    "review",
+    "draft"
+  ],
+  "skips": [
+    "today",
+    "art",
+    "gear",
+    "people",
+    "path",
+    "reward"
+  ],
+  "issues": []
+}

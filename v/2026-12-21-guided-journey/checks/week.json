@@ -1,0 +1,92 @@
+{
+  "B": [
+    {
+      "date": "2027-01-01",
+      "key": "NUM20",
+      "days": 1,
+      "lit": true,
+      "entitled": false,
+      "earned": 1,
+      "items": 2,
+      "xp": 20,
+      "level": 1
+    },
+    {
+      "date": "2027-01-01",
+      "key": "NUM21",
+      "days": 1,
+      "lit": true,
+      "entitled": false,
+      "earned": 1,
+      "items": 3,
+      "xp": 40,
+      "level": 1
+    },
+    {
+      "date": "2027-01-02",
+      "key": "NUM22",
+      "days": 2,
+      "lit": true,
+      "entitled": false,
+      "earned": 1,
+      "items": 4,
+      "xp": 60,
+      "level": 1
+    },
+    {
+      "date": "2027-01-03",
+      "key": "NUM23",
+      "days": 3,
+      "lit": true,
+      "entitled": true,
+      "earned": 2,
+      "items": 5,
+      "xp": 80,
+      "level": 1
+    },
+    {
+      "date": "2027-01-04",
+      "key": "NUM24",
+      "days": 4,
+      "lit": true,
+      "entitled": true,
+      "earned": 3,
+      "items": 6,
+      "xp": 10,
+      "level": 2
+    },
+    {
+      "date": "2027-01-05",
+      "key": "NUM25",
+      "days": 5,
+      "lit": true,
+      "entitled": true,
+      "earned": 3,
+      "items": 7,
+      "xp": 30,
+      "level": 2
+    },
+    {
+      "date": "2027-01-06",
+      "key": "NUM26",
+      "days": 6,
+      "lit": true,
+      "entitled": true,
+      "earned": 3,
+      "items": 8,
+      "xp": 50,
+      "level": 2
+    },
+    {
+      "date": "2027-01-07",
+      "key": "NUM27",
+      "days": 7,
+      "lit": true,
+      "entitled": true,
+      "earned": 4,
+      "items": 9,
+      "xp": 70,
+      "level": 2
+    }
+  ]
+}

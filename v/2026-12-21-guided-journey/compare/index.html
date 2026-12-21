@@ -1,0 +1,40 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; frame-src 'self'; script-src 'self'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>兩種帶路方式｜同題試玩</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#ffefd3;background:#061a24;font:16px/1.4 system-ui,sans-serif;height:100vh;height:100dvh;display:grid;grid-template-rows:auto 1fr;padding-top:env(safe-area-inset-top,0px)}
+header{background:#12333f;border-bottom:1px solid #a78d5b;display:flex;align-items:center;justify-content:center;gap:12px;padding:6px 14px}
+header b{font:700 19px/1.4 "Songti TC",serif;letter-spacing:.1em}
+nav{display:flex;background:#051e28;padding:3px;border-radius:9px}
+button,a,select{font:inherit;touch-action:manipulation;min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 11px;border:0;background:transparent;color:inherit;text-decoration:none;cursor:pointer;border-radius:7px;white-space:nowrap}
+select{background:#0e2631;border:1px solid #8f927c;padding-inline:7px}
+[aria-pressed=true]{background:#f7d397;color:#102932;font-weight:700}
+header>a{color:#f6d598;text-decoration:underline;text-underline-offset:4px}
+main{min-height:0;display:flex;justify-content:center;gap:22px;padding:10px 18px 16px}
+section{width:min(47%,450px);display:flex;flex-direction:column;min-height:0}
+iframe{border:1px solid #42555d;border-radius:12px;width:100%;flex:1;min-height:0;background:#102832}
+h2{font-size:16px;margin:0 0 7px;font-weight:600;text-align:center;color:#fbd69a}
+nav{display:none}
+@media(max-width:829px){
+ nav{display:flex}
+ nav button{min-height:44px;padding:0 8px;font-size:15px}
+ main{padding:0}
+ iframe{border:0;border-radius:0}
+ section{width:100%}
+ section:not(.current),h2,header b{display:none}
+ header{padding:3px 5px;gap:5px;justify-content:space-between}
+ header>a{font-size:14px;padding:0 3px}
+ select{width:min(37vw,170px);font-size:16px}
+}
+@media(max-width:355px){nav button{padding:0 5px}select{width:32vw;padding:0 2px}}
+</style></head>
+<body><header><b>同題試玩</b>
+<select id="topic" aria-label="更換題目會重新載入兩版"><option value="today">首次靈修</option><option value="art">章畫探索</option><option value="reward">首次領裝備</option><option value="gear">換裝</option><option value="people">人物冊</option><option value="path">旅程回顧</option><option value="off">不看教學</option></select>
+<nav aria-label="切換版本，保留兩邊進度"><button data-side="old">舊版</button><button data-side="new">新版</button></nav>
+<button id="reset" title="重來這一題" aria-label="重來這一題">↻</button><a href="../checks/">說明</a>
+</header>
+<main><section id="old"><h2>舊版　沿途文字提示</h2><iframe title="舊版試玩" referrerpolicy="no-referrer"></iframe></section>
+<section id="new"><h2>新版　跟著旅人操作</h2><iframe title="新版試玩" referrerpolicy="no-referrer"></iframe></section></main>
+<script src="compare.js"></script></body></html>

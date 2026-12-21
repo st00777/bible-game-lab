@@ -2,12 +2,45 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-21-guided-journey",
+      "title": "靈修冒險・旅人帶路",
+      "stage": "第五階段 · B 版教學重作",
+      "date": "2026-12-21",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "從今天的章畫出發。旅人會指向下一個可做的動作，也可以略過，日後只練需要的那一段。打開新舊比較，兩邊都能玩。",
+      "links": [
+        {
+          "label": "開始試玩",
+          "href": "v/2026-12-21-guided-journey/",
+          "primary": true
+        },
+        {
+          "label": "新舊教學比較",
+          "href": "v/2026-12-21-guided-journey/compare/",
+          "primary": false
+        },
+        {
+          "label": "六段練習",
+          "href": "v/2026-12-21-guided-journey/?guide=index",
+          "primary": false
+        },
+        {
+          "label": "研究與驗證",
+          "href": "v/2026-12-21-guided-journey/checks/",
+          "primary": false
+        }
+      ],
+      "notes": "v/2026-12-21-guided-journey/試玩與驗證.md",
+      "deploy": "v/2026-12-21-guided-journey.DEPLOY.md"
+    },
+    {
       "id": "2026-12-21-trail-guide",
       "title": "靈修冒險・章畫與旅人指南",
       "stage": "第五階段 · B 版操作深化",
       "date": "2026-12-21",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "今天先讀一章。探索畫裡的細節，領到第一件裝備再看看它的出處。六項教學可分開試、略過或重看。原書桌與章畫仍保留在下一張卡片。",
       "links": [
         {
