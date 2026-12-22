@@ -1,0 +1,108 @@
+{
+  "version": "2026-12-23-seven-days-r3",
+  "sum": {
+    "pass": 0,
+    "fail": 0,
+    "broken": 18,
+    "obs": 0
+  },
+  "results": [
+    {
+      "id": "L01",
+      "rule": "資料對照 11-1、11-2／K28、K39：穿戴寫進正式欄位（手持是 item），存圖示；稱號存名稱",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L02",
+      "rule": "資料對照 11-3／K38：卸下＝寫回沒穿時的值，不刪欄位",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L03",
+      "rule": "資料對照 11-4：初始裝備只入袋不穿上，經驗值從 10",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L04",
+      "rule": "資料對照 11-5：旅程順序＝完成日，同一天照排程",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L05",
+      "rule": "資料對照 11-6：已得的退役成就仍看得到",
+      "err": "ReferenceError: act is not defined"
+    },
+    {
+      "id": "L06",
+      "rule": "資料對照 11-7：查無來源的舊裝備，不顯示背包裡的舊說明",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L07",
+      "rule": "資料對照 11-8：有完成日、沒有章節紀錄時，手記不出錯，仍看得到日期與經文",
+      "err": "ReferenceError: getChapter is not defined"
+    },
+    {
+      "id": "L08",
+      "rule": "資料對照 11-9／K24：手記不顯示心情、不提供「再寫一則」",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L09",
+      "rule": "資料對照 11-10：暱稱上限 12 字；建角色後不能改名",
+      "err": "ReferenceError: act is not defined"
+    },
+    {
+      "id": "L10",
+      "rule": "資料對照 11-11：閱讀次數在完成時才加，不是按下就加",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L11",
+      "rule": "資料對照 11-12：「歡迎回來」由最近完成日推導，不靠模擬情境代號",
+      "err": "ReferenceError: welcome is not defined"
+    },
+    {
+      "id": "L12",
+      "rule": "資料對照 11-13／K43：視窗用正式圖層，不用原生 showModal（會蓋住登入擋板與求助表單）",
+      "err": "ReferenceError: act is not defined"
+    },
+    {
+      "id": "L13",
+      "rule": "資料對照 11-14／K30：第一天從領獎畫面可以試穿（一般衣櫃入口照舊三天）",
+      "err": "ReferenceError: complete is not defined"
+    },
+    {
+      "id": "L14",
+      "rule": "契約 6.3 C：表單標題「曠野呼聲・求助與回饋」並說明不是即時服務",
+      "err": "ReferenceError: act is not defined"
+    },
+    {
+      "id": "L15",
+      "rule": "觀察（K30；整合時沿用正式成就視窗即可）：解鎖成就的畫面有沒有經文",
+      "err": "ReferenceError: celebrate is not defined"
+    },
+    {
+      "id": "L16",
+      "rule": "觀察（正式版也一樣，待辦第 1 項）：當天沒有排程時，把別天的章寫成「今日」",
+      "err": "ReferenceError: s is not defined"
+    },
+    {
+      "id": "L17",
+      "rule": "契約 4.4／K40：手機儲存只准碰 jr1: 開頭的鍵（從載入起記錄每次讀寫）",
+      "err": "ReferenceError: act is not defined"
+    },
+    {
+      "id": "L18",
+      "rule": "資料對照 8.2、11-1：同圖不同件（徒 26、羅 11 兩頂 👑）都找得到，不猜是哪一頂",
+      "err": "ReferenceError: getChapter is not defined"
+    }
+  ],
+  "audit": {
+    "buttons": 0,
+    "small": [],
+    "tiny": 0,
+    "overflow": 0,
+    "noAlt": 0
+  }
+}

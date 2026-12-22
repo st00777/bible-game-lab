@@ -1,0 +1,111 @@
+{
+  "online": false,
+  "probes": [
+    {
+      "id": "L01",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L02",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L03",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L04",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L05",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L06",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L07",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L08",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L09",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L10",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L11",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L12",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L13",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L14",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L15",
+      "status": "observation",
+      "ok": "use-existing-achievement-window"
+    },
+    {
+      "id": "L16",
+      "status": "observation",
+      "ok": "fallback-labelled"
+    },
+    {
+      "id": "L17",
+      "status": "pass",
+      "ok": true
+    },
+    {
+      "id": "L18",
+      "status": "pass",
+      "ok": true
+    }
+  ],
+  "players": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "errors": [],
+  "audit": {
+    "buttons": 22,
+    "small": [],
+    "tiny": 0,
+    "overflow": 0,
+    "noAlt": 0
+  }
+}
