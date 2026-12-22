@@ -21,6 +21,11 @@
           "primary": false
         },
         {
+          "label": "原排程 · 民 18–26",
+          "href": "v/2026-12-23-seven-days/?schedule=on&day=1",
+          "primary": false
+        },
+        {
           "label": "試舊玩家的衣櫃",
           "href": "v/2026-12-23-seven-days/?who=E&view=wardrobe",
           "primary": false
@@ -37,11 +42,11 @@
         },
         {
           "label": "試玩與驗證",
-          "href": "v/2026-12-23-seven-days/checks/",
+          "href": "docs/phase7/",
           "primary": false
         }
       ],
-      "notes": "v/2026-12-23-seven-days/NOTES.md",
+      "notes": "docs/phase7/README.md",
       "deploy": "v/2026-12-23-seven-days.DEPLOY.md"
     },
     {

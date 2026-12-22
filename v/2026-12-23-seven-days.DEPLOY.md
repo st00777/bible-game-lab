@@ -1,6 +1,6 @@
 # 七日同行 · 第七階段獨立實驗紀錄
 
-[固定試玩網址](https://st00777.github.io/bible-game-lab/v/2026-12-23-seven-days/) ｜ [畫面與檢查](https://st00777.github.io/bible-game-lab/v/2026-12-23-seven-days/checks/) ｜ [試玩說明](2026-12-23-seven-days/NOTES.md) ｜ [與正式契約的差異](2026-12-23-seven-days/CONTRACT.md) ｜ [逐檔指紋](2026-12-23-seven-days.files.sha256)
+[固定試玩網址](https://st00777.github.io/bible-game-lab/v/2026-12-23-seven-days/) ｜ [畫面與檢查](https://st00777.github.io/bible-game-lab/docs/phase7/) ｜ [試玩說明](../docs/phase7/README.md) ｜ [與正式契約的差異](2026-12-23-seven-days/CONTRACT.md) ｜ [逐檔指紋](2026-12-23-seven-days.files.sha256)
 
 ## 交付範圍
 
@@ -41,4 +41,15 @@ node verify/perf.cjs
 
 ## 真機與長期
 
-尚待實際 iPhone、Android、LINE、讀屏、鍵盤、外頁返回及真實行動網路。長期累積與回歸均為合成狀態。實際留存、玩家理解、長輩使用、量產工時及原主程式接入後的行為均未驗。詳見[真機清單](2026-12-23-seven-days/NOTES.md#真機檢查)。
+尚待實際 iPhone、Android、LINE、讀屏、鍵盤、外頁返回及真實行動網路。長期累積與回歸均為合成狀態。實際留存、玩家理解、長輩使用、量產工時及原主程式接入後的行為均未驗。詳見[真機清單](../docs/phase7/README.md#真機檢查)。
+
+## 獨立站公開驗證 · 2026 年 12 月 23 日
+
+[最新試玩指南與畫面](https://st00777.github.io/bible-game-lab/docs/phase7/) ｜ [試玩步驟與真機清單](../docs/phase7/README.md)
+
+**原排程勘誤**　封存的 NOTES 與 checks 初稿漏列民 18。原排程起點為 2026/12/31 民 18、19，隔日為民 20、21，最後五天是民 22 至 26。遊戲實作自始依 CC 的 SCHEDULE。勘誤另存 docs/phase7，總入口指向這份指南，原版本不覆蓋。
+
+- 首次發布 cccf12c 的 74 份版本檔、96 份歷版引用檔、總入口、最新版、版本清單與指紋清單，共 [174 份比對一致](../docs/phase7/online/check.json)。後續只更新站外說明與實驗目錄的指南連結。版本內檔案未改。
+- 從總入口卡片及 latest 進新版，實際點直接閱讀並等到導讀和回應入口。[跨卷選讀](../docs/phase7/online/week.json)和[原排程](../docs/phase7/online/calendar.json)各走完七天九章，依序核對日期、累計、舊計數與各章獎勵，手動存檔後重開，回顧皆有九章。原排程另測 360 寬、減少動態、兩個連續合併日。第一次測試預期從民 19 起，實得民 18，改正驗證預期後從頭走完。兩份 play 陣列每列依序為章鍵、日數、舊計數、累計章、閱讀次數、本章收藏件數與已領標記。
+- [閱讀及旅人](../docs/phase7/online/more.json)涵蓋 A 九章均啟動 3D、B 導覽與快翻、六位 CC 合成玩家和 15 組尺寸字級。另以網址進入 E 的衣櫃、7、30、100、300 日與久別玩家，確認兩頂王冠、天數、歡迎文字與衣櫃。
+- [求助](../docs/phase7/online/spaces.json)在 66 組畫面與寬度各開三次再返回。[邊界測試](../docs/phase7/online/edge.json)包含擋圖、讀章失敗重試、書桌失敗、減動、閱讀加分、模擬回應失敗、隱私、換人和排程。[存檔測試](../docs/phase7/online/storage.json)涵蓋拒絕儲存、截斷資料、其他鍵值與封存截圖頁。全程用全新測試環境，沒有操作正式站或個人帳號。
