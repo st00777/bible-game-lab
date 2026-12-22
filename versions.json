@@ -2,12 +2,65 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-23-seven-days-r2",
+      "title": "七日同行 · 第二版",
+      "stage": "第七階段 · 完整靈修體驗整合",
+      "author": "叩叩（Codex）",
+      "date": "2026-12-23",
+      "latest": true,
+      "summary": "海邊出發，從七天九章走到日常生活。第三天的雲彩可以停住、升起，文字導讀也能切換。與初版分開存檔。請只填虛構內容。",
+      "links": [
+        {
+          "label": "從第一天開始",
+          "href": "v/2026-12-23-seven-days-r2/",
+          "primary": true
+        },
+        {
+          "label": "看七日路線",
+          "href": "v/2026-12-23-seven-days-r2/?view=week",
+          "primary": false
+        },
+        {
+          "label": "試第三天的雲彩",
+          "href": "v/2026-12-23-seven-days-r2/?day=3",
+          "primary": false
+        },
+        {
+          "label": "原排程 · 民 18–26",
+          "href": "v/2026-12-23-seven-days-r2/?schedule=on&day=1",
+          "primary": false
+        },
+        {
+          "label": "試舊玩家的衣櫃",
+          "href": "v/2026-12-23-seven-days-r2/?who=E&view=wardrobe",
+          "primary": false
+        },
+        {
+          "label": "選擇旅人",
+          "href": "v/2026-12-23-seven-days-r2/?view=players",
+          "primary": false
+        },
+        {
+          "label": "A 立體書桌",
+          "href": "v/2026-12-23-seven-days-r2/?v=A",
+          "primary": false
+        },
+        {
+          "label": "試玩與驗證",
+          "href": "v/2026-12-23-seven-days-r2/checks/",
+          "primary": false
+        }
+      ],
+      "notes": "v/2026-12-23-seven-days-r2/NOTES.md",
+      "deploy": "v/2026-12-23-seven-days-r2.DEPLOY.md"
+    },
+    {
       "id": "2026-12-23-seven-days",
       "title": "七日同行",
       "stage": "第七階段 · 完整靈修體驗整合",
       "author": "叩叩（Codex）",
       "date": "2026-12-23",
-      "latest": true,
+      "latest": false,
       "summary": "從海中乾地到回家那一刻。七天九章，自己選擇翻頁或直讀，走過名冊、田角、書信與生活漫畫。首日就能試穿，也能翻回舊收藏的來源。獨立試玩，請只填虛構內容。",
       "links": [
         {

@@ -1,0 +1,327 @@
+[
+  {
+    "key": "EXO14",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "EXO14",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "EXO14",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "EXO14",
+    "field": "interact",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "EXO14",
+    "field": "interact",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "EXO14",
+    "field": "interact",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "LEV19",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "LEV19",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "LEV19",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM9",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM9",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM9",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM20",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM20",
+    "field": "base",
+    "verdict": "WARN_VERSE_FRAGMENT"
+  },
+  {
+    "key": "NUM20",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM21",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM21",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM21",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM26",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM26",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM26",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "ROM11",
+    "field": "verse",
+    "verdict": "WARN_VERSE_FRAGMENT"
+  },
+  {
+    "key": "ROM11",
+    "field": "base",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "ROM11",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "ROM12",
+    "field": "verse",
+    "verdict": "FAIL_PUNCT"
+  },
+  {
+    "key": "ROM12",
+    "field": "base",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "ROM12",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "COL3",
+    "field": "verse",
+    "verdict": "FAIL_PUNCT"
+  },
+  {
+    "key": "COL3",
+    "field": "base",
+    "verdict": "FAIL_PUNCT"
+  },
+  {
+    "key": "COL3",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "PHM1",
+    "field": "verse",
+    "verdict": "WARN_VERSE_FRAGMENT"
+  },
+  {
+    "key": "PHM1",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "PHM1",
+    "field": "bonus",
+    "verdict": "WARN_VERSE_FRAGMENT"
+  },
+  {
+    "key": "NUM18",
+    "field": "verse",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM18",
+    "field": "base",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM18",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM19",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM19",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM19",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM22",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM22",
+    "field": "base",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM22",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM23",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM23",
+    "field": "base",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM23",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM24",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM24",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM24",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM25",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM25",
+    "field": "base",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "NUM25",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "ROM2",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "ROM2",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "ROM2",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "26",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "26",
+    "field": "base",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "26",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:moses.sea",
+    "field": "character",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:moses.sea",
+    "field": "character",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:aaron.robe",
+    "field": "character",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:miriam.end",
+    "field": "character",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:balaam.donkey",
+    "field": "character",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "CHAR:balaam.donkey",
+    "field": "character",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:balaam.oracle",
+    "field": "character",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "CHAR:balaam.oracle",
+    "field": "character",
+    "verdict": "PASS_SENTENCE"
+  }
+]

@@ -1,0 +1,875 @@
+{
+  "shell": {
+    "bytes": 421639,
+    "gzip": 144570
+  },
+  "sea": {
+    "bytes": 691901,
+    "gzip": 414953
+  },
+  "plans": [
+    {
+      "chapter": "EXO14",
+      "additional": [],
+      "method": "過海的次序",
+      "alt": "海水分向兩旁，人群沿海中乾地前行",
+      "plate": "../2026-12-22-traveler/atelier/sea.webp",
+      "bytes": 226570,
+      "anchors": [
+        "stand",
+        27,
+        96,
+        58,
+        23,
+        "moon",
+        "path"
+      ]
+    },
+    {
+      "chapter": "LEV19",
+      "additional": [],
+      "method": "田地圖解",
+      "alt": "收割的人身旁，還有一角直立的麥穗",
+      "plate": "../2026-12-22-traveler/atelier/field.webp",
+      "bytes": 166254,
+      "anchors": [
+        "stand",
+        19,
+        97,
+        54,
+        12,
+        "sun",
+        "path"
+      ]
+    },
+    {
+      "chapter": "NUM9",
+      "additional": [
+        "../2026-12-22-traveler/img/reader/num9-cloud-pillar.webp",
+        "../2026-12-22-traveler/img/reader/num9-cloud-camp.webp",
+        "../2026-12-22-traveler/art/march.webp"
+      ],
+      "method": "安營與起行",
+      "alt": "營地與帳幕上的雲彩",
+      "plate": "../2026-12-22-traveler/atelier/cloud.webp",
+      "bytes": 57544,
+      "anchors": [
+        "sit",
+        28,
+        87,
+        40,
+        37,
+        "dusk",
+        "ledge"
+      ]
+    },
+    {
+      "chapter": "NUM20",
+      "additional": [],
+      "method": "前後對讀",
+      "alt": "山間的磐石與水，旁邊有牲畜和人群",
+      "plate": "../2026-12-22-traveler/atelier/rock.webp",
+      "bytes": 113980,
+      "anchors": [
+        "sit",
+        20,
+        84,
+        39,
+        9,
+        "dusk",
+        "ledge"
+      ]
+    },
+    {
+      "chapter": "NUM21",
+      "additional": [],
+      "method": "行程圖",
+      "alt": "山坡上有銅蛇，四周有人朝它望去",
+      "plate": "../2026-12-22-traveler/atelier/bronze.webp",
+      "bytes": 116948,
+      "anchors": [
+        "stand",
+        18,
+        94,
+        66,
+        6,
+        "sun",
+        "slope"
+      ]
+    },
+    {
+      "chapter": "NUM26",
+      "additional": [],
+      "method": "名冊與分地",
+      "alt": "記錄名冊的人和遠方的土地",
+      "plate": "../2026-12-22-traveler/atelier/census.webp",
+      "bytes": 140088,
+      "anchors": [
+        "stand",
+        14,
+        99,
+        60,
+        8,
+        "sun",
+        "path"
+      ]
+    },
+    {
+      "chapter": "ROM11",
+      "additional": [],
+      "method": "橄欖樹比喻",
+      "alt": "地上盤根的橄欖樹，右側枝條有嫁接示意",
+      "plate": "art/olive-tree.webp",
+      "bytes": 186542,
+      "anchors": [
+        "stand",
+        20,
+        94,
+        49,
+        22,
+        "sun",
+        "path"
+      ]
+    },
+    {
+      "chapter": "ROM12",
+      "additional": [],
+      "method": "書信脈絡",
+      "alt": "圍坐讀信、分餅的想像畫面",
+      "plate": "../2026-12-22-traveler/atelier/letter.webp",
+      "bytes": 136154,
+      "anchors": [
+        "sit",
+        14,
+        96,
+        45,
+        7,
+        "ember",
+        "ledge"
+      ]
+    },
+    {
+      "chapter": "COL3",
+      "additional": [
+        "../2026-12-22-traveler/art/home-0.webp",
+        "../2026-12-22-traveler/art/home-1.webp"
+      ],
+      "method": "三格生活漫畫",
+      "alt": "現代情境改編，背著包站在廚房門前",
+      "plate": "../2026-12-22-traveler/art/home-2.webp",
+      "bytes": 54854,
+      "anchors": null
+    }
+  ],
+  "forms": {
+    "token": 204,
+    "linen": 60,
+    "march": 95,
+    "lamp": 1,
+    "tablets": 1,
+    "scroll": 2,
+    "sea": 2,
+    "olive": 4,
+    "balance": 1,
+    "crown": 1,
+    "tree": 1,
+    "gold": 2,
+    "barley": 1,
+    "sword": 1,
+    "pine": 1,
+    "cloud": 1,
+    "camp": 2,
+    "valley": 1,
+    "blue": 2,
+    "staff": 1,
+    "plum": 1,
+    "turban": 2,
+    "sunflower": 1,
+    "straw": 1,
+    "blessing": 1
+  },
+  "contrast": [
+    [
+      "183b40",
+      "fff9e9",
+      11.49
+    ],
+    [
+      "485d59",
+      "fff9e9",
+      6.69
+    ],
+    [
+      "87512a",
+      "fff9e9",
+      6.17
+    ],
+    [
+      "195751",
+      "fff7dc",
+      7.76
+    ],
+    [
+      "485d59",
+      "f4ebd2",
+      5.92
+    ],
+    [
+      "87512a",
+      "f4ebd2",
+      5.45
+    ],
+    [
+      "fff3d7",
+      "12313a",
+      12.48
+    ],
+    [
+      "d2d9c9",
+      "1c4045",
+      7.76
+    ],
+    [
+      "ffd493",
+      "1c4045",
+      8.08
+    ],
+    [
+      "143336",
+      "f5d198",
+      9.29
+    ],
+    [
+      "fff5d9",
+      "0e3040",
+      12.75
+    ],
+    [
+      "f8d599",
+      "0e3040",
+      9.88
+    ]
+  ],
+  "files": {
+    "app.js": {
+      "bytes": 17953,
+      "gzip": 7894,
+      "sha256": "1a4a13d2fde61c7b6f52e50d549458e6431a010d68825560153c9be7a25e773b"
+    },
+    "art.js": {
+      "bytes": 5980,
+      "gzip": 2855,
+      "sha256": "b54e3bd14265553023076a40ede69749b8a706f37435c28a759b8ec40e88f4e8"
+    },
+    "care.js": {
+      "bytes": 3680,
+      "gzip": 1978,
+      "sha256": "f7a66223db68524fdde360b508a46269d95d8b4dda7bbef7f4c176b4b364c1ba"
+    },
+    "chapters.js": {
+      "bytes": 15638,
+      "gzip": 7908,
+      "sha256": "4c39f9709823f90c7fe19fcae0611df87cfdd159e8924d4904c88eaee67f6708"
+    },
+    "collection.js": {
+      "bytes": 12038,
+      "gzip": 5137,
+      "sha256": "56721064b03a43208d20204e79beb526248474eb77f46abcc138ab47a790c9d3"
+    },
+    "frame.js": {
+      "bytes": 2158,
+      "gzip": 1284,
+      "sha256": "ff6ea051e60cde9001decc783c1de3fe9f00efdf4d2136be7b82ad0232eda232"
+    },
+    "index.html": {
+      "bytes": 1041,
+      "gzip": 621,
+      "sha256": "f6a56555354492f4d7a7b69964376801a57a88dd3290e0117485e8566849c0be"
+    },
+    "journal.css": {
+      "bytes": 17022,
+      "gzip": 5662,
+      "sha256": "e5ce6fc9f245e5a364d204b13f66619e9a89d9e427d2175da1ecea32eb843e40"
+    },
+    "journey.html": {
+      "bytes": 1678,
+      "gzip": 779,
+      "sha256": "8463a8afa31c961f6939434a0f0e4f1f680884d127d15f2720c781542bbc2745"
+    },
+    "leaves.css": {
+      "bytes": 11869,
+      "gzip": 3860,
+      "sha256": "a460c71b58b177ac1ebf3afb3f0429eb306655a01caa66d98f683ce99231262c"
+    },
+    "leaves.js": {
+      "bytes": 13795,
+      "gzip": 5503,
+      "sha256": "002030898ee095efe141af01773f98bcba877a537ab61575413bd84ec605f984"
+    },
+    "model.js": {
+      "bytes": 9525,
+      "gzip": 4112,
+      "sha256": "59519630c57ac11d869b4e28f75c5af3584597fcacf0c73746df5cfefa1cb9d3"
+    },
+    "projection.js": {
+      "bytes": 7469,
+      "gzip": 2275,
+      "sha256": "1b0d03d4879bdfd3b95b0a7f7e4b8ac6b906d426db1e50faa22eecbc96777466"
+    },
+    "art/balance.svg": {
+      "bytes": 749,
+      "gzip": 394,
+      "sha256": "0c954a393569d07c83e2ce3cc99b981ddbc389dd78df499cf14e616faf39b8dd"
+    },
+    "art/crown.svg": {
+      "bytes": 1406,
+      "gzip": 598,
+      "sha256": "3beddba25ecd3156755178c81c12b81b8c128ac4a0ad6e93075c403bb9f15fdb"
+    },
+    "art/mirror.svg": {
+      "bytes": 1121,
+      "gzip": 503,
+      "sha256": "2cb1475800f5486dded1f6780fbf42091b6e6475916650d8a183ed8d30d08738"
+    },
+    "art/olive-tree.webp": {
+      "bytes": 186542,
+      "gzip": 186620,
+      "sha256": "fc41b4cef324c21b8b5405708e15adcb01565adf85de73e5c9c42602eb2ebdd3"
+    },
+    "art/sunflower.svg": {
+      "bytes": 1233,
+      "gzip": 518,
+      "sha256": "80eb28f202273107e17fc18d94199354a6def1f69fb264b16119d7246c6267fb"
+    },
+    "art/tile-0.webp": {
+      "bytes": 5580,
+      "gzip": 5603,
+      "sha256": "2616405b543d4d3cbaabd52fdd84136b4aef69d70c7a5818743927efef9d6b8b"
+    },
+    "art/tile-1.webp": {
+      "bytes": 5242,
+      "gzip": 5265,
+      "sha256": "e398e77dee7ca40a7e0b494527ad99ca19f8531f365becdb8c1f10eb820a7d3c"
+    },
+    "art/tile-2.webp": {
+      "bytes": 5088,
+      "gzip": 5111,
+      "sha256": "b879766a9ee45ab48a5583f864a52caa6c066efdc9e577a58dc4490575eebc9f"
+    },
+    "art/tile-3.webp": {
+      "bytes": 6252,
+      "gzip": 6275,
+      "sha256": "9be37a1ebb68f937219e48bc8ebe8ad51599344d11c9788526fdb03912f012c9"
+    },
+    "art/tile-4.webp": {
+      "bytes": 6440,
+      "gzip": 6463,
+      "sha256": "583a6b06d41233dd50ef1e3883b75a18fd5c9f9977bed8a74542afb8b93f6eac"
+    },
+    "art/tile-5.webp": {
+      "bytes": 4160,
+      "gzip": 4183,
+      "sha256": "20746ed915f2c3902ba54231beb9ac19ff6d0bba0d029e581291878ac2021af5"
+    },
+    "art/tile-6.webp": {
+      "bytes": 4640,
+      "gzip": 4663,
+      "sha256": "462c19297e3d8596c3de8d3ee36c581e6409e34c565222444e0bea501f45a290"
+    },
+    "art/tile-7.webp": {
+      "bytes": 6586,
+      "gzip": 6609,
+      "sha256": "78edada32a0e42dada9301039dd2369f2646faee0beb7ed3382138bbd4a78aec"
+    },
+    "art/tile-8.webp": {
+      "bytes": 5274,
+      "gzip": 5297,
+      "sha256": "765b6d4e33c320c5bd45dd3274fe5f696826c48cc36b3c65d953f00287c54c80"
+    },
+    "img/reader/num9-cloud-pillar.webp": {
+      "bytes": 40530,
+      "gzip": 40563,
+      "sha256": "5b364c74345dc7c407cf884c1fe7e4c444a3ab564566ca8cc8102d66b16074a7"
+    },
+    "../2026-12-22-traveler/icons.js": {
+      "bytes": 3177,
+      "gzip": 1682,
+      "sha256": "3d5c0b748cc498f31ded751c89b090b6dc8c2563c7e515812f274c5e191fa4ca"
+    },
+    "../2026-12-22-traveler/rules.js": {
+      "bytes": 18716,
+      "gzip": 7820,
+      "sha256": "3c0d43ff0d1d1612e85349886265552f01eca186677d46a9e040f27b93841651"
+    },
+    "../2026-12-22-traveler/achievements.js": {
+      "bytes": 5245,
+      "gzip": 1647,
+      "sha256": "b56ba09bea089cfd150cb0ec967ab38425647599e63938c1819c23f81c321c42"
+    },
+    "../2026-12-22-traveler/desk.js": {
+      "bytes": 509182,
+      "gzip": 131038,
+      "sha256": "28d862de2fe7d20a851456fc5b4625c17b2b28d5803d033672736c5f8f61fe68"
+    },
+    "../2026-12-22-journey-notes/catalog.js": {
+      "bytes": 274655,
+      "gzip": 83553,
+      "sha256": "e9cb2d5f8b1f230770cc69ba63aa7f04d4d21643a0c49ec076b880bfe939f22a"
+    },
+    "../2026-12-20-phase4-reading/art/letter.webp": {
+      "bytes": 198738,
+      "gzip": 198821,
+      "sha256": "6defaa8eb46aa3d21db64413a5b65d1e785f5527145266964f97edc27bc8f6a3"
+    },
+    "../2026-12-22-journey-notes/books/ACT.js": {
+      "bytes": 62614,
+      "gzip": 22222,
+      "sha256": "12da02046e19eed184d5dd8d97def0156f8fbb075338d7d31e1b686e001079b9"
+    },
+    "../2026-12-22-journey-notes/books/ROM.js": {
+      "bytes": 57875,
+      "gzip": 19681,
+      "sha256": "7d20b43aab2c0345387ec392df81bd9b59305b182be31aa1e31e354609df45fd"
+    },
+    "../2026-12-22-journey-notes/books/COR1.js": {
+      "bytes": 60607,
+      "gzip": 19612,
+      "sha256": "0b97f46b9c7cc0e14b5cc39fd52784d01f011a52a4c3223bb4c8d6f9cb063462"
+    },
+    "../2026-12-22-journey-notes/books/COR2.js": {
+      "bytes": 48907,
+      "gzip": 15970,
+      "sha256": "ea0c00cd892d61e430a0b0e4dd8041e170ae9cad34f8aeb2be258901c219dce1"
+    },
+    "../2026-12-22-journey-notes/books/GAL.js": {
+      "bytes": 24307,
+      "gzip": 9604,
+      "sha256": "a63af1e17dfa0357ece6df126c70fd3ede92f9bfeae17d71a79fbc40c243bb3c"
+    },
+    "../2026-12-22-journey-notes/books/EPH.js": {
+      "bytes": 32063,
+      "gzip": 12377,
+      "sha256": "cc4b95338c400049cf3ae7cf676b149728d028fe0a9f87044d775589b940856f"
+    },
+    "../2026-12-22-journey-notes/books/PHP.js": {
+      "bytes": 22259,
+      "gzip": 8904,
+      "sha256": "74cc499ef5198bb366c53eb114acfe1d7f65d2ce40d8dc43229b3fdbdb6867e0"
+    },
+    "../2026-12-22-journey-notes/books/COL.js": {
+      "bytes": 18036,
+      "gzip": 8027,
+      "sha256": "5c773abba7c0e68b5f24d2064fbfd2fe0e57e7149286d1cf73a1b8105cf9e4b9"
+    },
+    "../2026-12-22-journey-notes/books/TH1.js": {
+      "bytes": 25120,
+      "gzip": 10238,
+      "sha256": "ede1196eb9432744297f97617038bf582268fb34c106e362f030535cc9f5ac36"
+    },
+    "../2026-12-22-journey-notes/books/TH2.js": {
+      "bytes": 15508,
+      "gzip": 6387,
+      "sha256": "5b6ec8098f17365bd07b460bd6a6bc692f69217162a56d07e44ccf5b6464ca62"
+    },
+    "../2026-12-22-journey-notes/books/TIM1.js": {
+      "bytes": 28148,
+      "gzip": 11187,
+      "sha256": "018faca1f6056aa491db863cb0acc6176eb912e9307dd854f7c5cac4073c7f01"
+    },
+    "../2026-12-22-journey-notes/books/TIM2.js": {
+      "bytes": 19885,
+      "gzip": 8006,
+      "sha256": "e400f7c18d3db3b8ae0b40b6a3bf957615ae96396594df35d53a6cc98c4f0d35"
+    },
+    "../2026-12-22-journey-notes/books/TIT.js": {
+      "bytes": 15932,
+      "gzip": 6780,
+      "sha256": "166951a279338b524404547d654c71edd1a2830edc43e325b204229196780519"
+    },
+    "../2026-12-22-journey-notes/books/PHM.js": {
+      "bytes": 6779,
+      "gzip": 3244,
+      "sha256": "6086557d7ae7fc62d5efea502fcb48a93ff4592f725e1cb40e5cdfa5660f398c"
+    },
+    "../2026-12-22-journey-notes/books/HEB.js": {
+      "bytes": 64636,
+      "gzip": 23639,
+      "sha256": "274d545b889d206fb381c001c740f88318ab03b2603ac95226397bab9909e138"
+    },
+    "../2026-12-22-journey-notes/books/JAS.js": {
+      "bytes": 25583,
+      "gzip": 10048,
+      "sha256": "ae50a385608d744fa72e8bbf49f42cccb91cc79bea9623c6ea771b2fd0779686"
+    },
+    "../2026-12-22-journey-notes/books/PE1.js": {
+      "bytes": 28340,
+      "gzip": 10418,
+      "sha256": "eca86cc10c84acbfb37479958e1543270cac0d6c4d643e40bf4095959f345955"
+    },
+    "../2026-12-22-journey-notes/books/PE2.js": {
+      "bytes": 17632,
+      "gzip": 6885,
+      "sha256": "5f3558f5fbae049249242e6f2296da01fc59acda8331c6c9cb4747fc707017c9"
+    },
+    "../2026-12-22-journey-notes/books/JN1.js": {
+      "bytes": 25017,
+      "gzip": 8895,
+      "sha256": "0ad697f2baa1749b805e3104b04953a7f7642287d6f4db8389f20f87fecdf2db"
+    },
+    "../2026-12-22-journey-notes/books/JN2.js": {
+      "bytes": 4901,
+      "gzip": 2378,
+      "sha256": "9a7a64b384f1eea242b3740badc3fa9fe90184f53a6ce168063547764e996960"
+    },
+    "../2026-12-22-journey-notes/books/JN3.js": {
+      "bytes": 4959,
+      "gzip": 2325,
+      "sha256": "7e7c971e5997f6cf833bd7c7054e8f41b381951917607e6e5dbd7647afacc188"
+    },
+    "../2026-12-22-journey-notes/books/JUD.js": {
+      "bytes": 5518,
+      "gzip": 2556,
+      "sha256": "7fe90abdac70b74a395f77759ea723eaeed0d6d9d9646d2111f4e007fc4bd88c"
+    },
+    "../2026-12-22-journey-notes/books/REV.js": {
+      "bytes": 86213,
+      "gzip": 30586,
+      "sha256": "be7c80d7d537e7fdd71f4685dd8f0b618889ffdb07ef0e7c26083d8545ec7ea3"
+    },
+    "../2026-12-22-journey-notes/books/GEN.js": {
+      "bytes": 289465,
+      "gzip": 98268,
+      "sha256": "4f42be1f6a9e737df1e8fd44f70edd7c7e48822ac5602b25a27b1d17df212871"
+    },
+    "../2026-12-22-journey-notes/books/EXO.js": {
+      "bytes": 279677,
+      "gzip": 90446,
+      "sha256": "8664fdc886e6112abdf3dae953e1b603978608b931ee723b07cc9f56f3b34422"
+    },
+    "../2026-12-22-journey-notes/books/LEV.js": {
+      "bytes": 164325,
+      "gzip": 50894,
+      "sha256": "8b7357c5c00c51f96f8aa73602257d74368765c314a1232c44f9834b5966633f"
+    },
+    "../2026-12-22-journey-notes/books/NUM.js": {
+      "bytes": 184673,
+      "gzip": 59107,
+      "sha256": "95a666c276fdecf804b4f097803503cdac7c26b76ea41bb7c0b628872342d9a0"
+    },
+    "../2026-12-22-traveler/art/avatar.webp": {
+      "bytes": 17144,
+      "gzip": 17172,
+      "sha256": "0a7bf5940fda62b8be9fab64f5973ec5b19c14a3790dd9b2355bd2a34d5c4abe"
+    },
+    "../2026-12-22-traveler/art/home-0.webp": {
+      "bytes": 76498,
+      "gzip": 76541,
+      "sha256": "8f0eab37787d7d580756d05bba1055154ae2f310d0173c9358d4942f8a74a63f"
+    },
+    "../2026-12-22-traveler/art/home-1.webp": {
+      "bytes": 75390,
+      "gzip": 75433,
+      "sha256": "bd95ee194492a97d0c0040138e7a805b4ec4f6ddbc963267603c91a428bcb730"
+    },
+    "../2026-12-22-traveler/art/home-2.webp": {
+      "bytes": 54854,
+      "gzip": 54892,
+      "sha256": "6484d48188501bac3db108d0c6e1f1a08f893db198f5af6b401daa6e95c81737"
+    },
+    "../2026-12-22-traveler/art/march.webp": {
+      "bytes": 127690,
+      "gzip": 127748,
+      "sha256": "51e969ca184f2564c90fe1e6165fdb050dbc52a33018873b9cc8fe6b06441e90"
+    },
+    "../2026-12-22-traveler/art/pin10.webp": {
+      "bytes": 10082,
+      "gzip": 10105,
+      "sha256": "77716487be72607493fb3329ea2b8d46a11bda514509d733d5c85e60f88af3d8"
+    },
+    "../2026-12-22-traveler/art/pin13.webp": {
+      "bytes": 10668,
+      "gzip": 10691,
+      "sha256": "4df6946f628cea9d36663a2ffaa3a1beb8d7516ae0f96c5d042507dc9d7537a7"
+    },
+    "../2026-12-22-traveler/art/pin18.webp": {
+      "bytes": 9908,
+      "gzip": 9931,
+      "sha256": "c0ca72f3ee2ca36a01fc3b55e6a3e216f07db2187ac0800d527e8779ca259096"
+    },
+    "../2026-12-22-traveler/art/pin19.webp": {
+      "bytes": 9398,
+      "gzip": 9421,
+      "sha256": "083a7ec0d3079e57d9c84bee20ff141b6c575f3542ccc8021270bbc996dcd869"
+    },
+    "../2026-12-22-traveler/art/pin20.webp": {
+      "bytes": 10454,
+      "gzip": 10477,
+      "sha256": "a2f29d58a212602a82cda81a8975a1acc3ff62deb4447d6a508b8cd0ccf1a211"
+    },
+    "../2026-12-22-traveler/art/pin21.webp": {
+      "bytes": 8270,
+      "gzip": 8293,
+      "sha256": "4f0892c96274d2d022bbd71bff44ef6e5304e4b6f8240274d08efafb78b25fca"
+    },
+    "../2026-12-22-traveler/art/pin26.webp": {
+      "bytes": 9844,
+      "gzip": 9867,
+      "sha256": "2ba513c25ca207843a11a818c78105d3df60bff7011c0f8568c539f75fb0a2dd"
+    },
+    "../2026-12-22-traveler/art/pin5.webp": {
+      "bytes": 9730,
+      "gzip": 9753,
+      "sha256": "074a7f0156a2b2e4ab5c2ea46119afbb2bf8da4827885894757c3f1ecbb3d16f"
+    },
+    "../2026-12-22-traveler/art/pin6.webp": {
+      "bytes": 10752,
+      "gzip": 10775,
+      "sha256": "bbcf33209ac4d0966e44d4daf0fce7bea7fb959a2be9fc45abd918570ecbc910"
+    },
+    "../2026-12-22-traveler/art/pin9.webp": {
+      "bytes": 10582,
+      "gzip": 10605,
+      "sha256": "200c0a32e0a75728641c079e47bbf28883969a9e6c6bc389293d808cfe1fc14c"
+    },
+    "../2026-12-22-traveler/art/room.webp": {
+      "bytes": 60256,
+      "gzip": 60294,
+      "sha256": "76cddd0a0eb9f1b45ad77074d408318a804db6eb35f4faad8b9b445eba5c3e84"
+    },
+    "../2026-12-22-traveler/art/seal-book.svg": {
+      "bytes": 3726,
+      "gzip": 723,
+      "sha256": "f82304dee0e38750809e7526721a5cc446486f0eab27d1e60e5c2987bd5c16a4"
+    },
+    "../2026-12-22-traveler/art/seal-bowl.svg": {
+      "bytes": 3720,
+      "gzip": 731,
+      "sha256": "1fc8b61adf475c541c8c1a436170e2c79dd0dee26540fc806c256a5f9c66189e"
+    },
+    "../2026-12-22-traveler/art/seal-branch.svg": {
+      "bytes": 3786,
+      "gzip": 741,
+      "sha256": "06fed0d98b17cc955a2120821f9ca8e098bf70e89f4b16f31e76c6b3b1cb27e4"
+    },
+    "../2026-12-22-traveler/art/seal-censer.svg": {
+      "bytes": 3744,
+      "gzip": 741,
+      "sha256": "5bd6c46ebd5ca8334d0afe69acf21e1e1f178e70ff481da5cee4c4eac525031d"
+    },
+    "../2026-12-22-traveler/art/seal-flame.svg": {
+      "bytes": 3728,
+      "gzip": 726,
+      "sha256": "1caa76dc0373a8ae2875f3b0aa42ca3454d5cd6663ec3dd53deab57ea2e9cc2c"
+    },
+    "../2026-12-22-traveler/art/seal-heart.svg": {
+      "bytes": 3654,
+      "gzip": 713,
+      "sha256": "89efc6c8aee99c029fea9a9bd4153fd3e295ed7e30e54b8f17fa100cb01e8936"
+    },
+    "../2026-12-22-traveler/art/seal-hills.svg": {
+      "bytes": 3710,
+      "gzip": 727,
+      "sha256": "dd5922a3d8519746f58ef2a3638f839b67436ef251f0e4c6da65ea41ce10e905"
+    },
+    "../2026-12-22-traveler/art/seal-loom.svg": {
+      "bytes": 3676,
+      "gzip": 725,
+      "sha256": "db393d9a86f7e4fa0c8ab571b6844b039615b7d82bec7e46fb0620a329110e04"
+    },
+    "../2026-12-22-traveler/art/seal-rod.svg": {
+      "bytes": 3760,
+      "gzip": 740,
+      "sha256": "605ecca9e5e403bbbc76d2e2a333b9d1d1f97f8c2fab0d0887e28bf4bc2b1b9d"
+    },
+    "../2026-12-22-traveler/art/seal-star.svg": {
+      "bytes": 3740,
+      "gzip": 728,
+      "sha256": "ae2528fddb829e3b904aadf3ab6e49424a127043f8aef9ca7ac044d0ba7ce9f6"
+    },
+    "../2026-12-22-traveler/art/seal-tent.svg": {
+      "bytes": 3636,
+      "gzip": 700,
+      "sha256": "b8ecc885cef570e1837e78f50e350daa888f89e6b86e86db4e7a42ad14942abb"
+    },
+    "../2026-12-22-traveler/art/seal-tool.svg": {
+      "bytes": 3658,
+      "gzip": 717,
+      "sha256": "6970a20c351b469fa5a0309a84acb204bd53214237ca36dcae6a19bde036a077"
+    },
+    "../2026-12-22-traveler/art/traveler.webp": {
+      "bytes": 132598,
+      "gzip": 132661,
+      "sha256": "f40d0b9376551512c6585452f00ba6bbd4aaa9b4487a7a906539ff9abc83bc64"
+    },
+    "../2026-12-22-traveler/img/reader/num20-rock.webp": {
+      "bytes": 225878,
+      "gzip": 225966,
+      "sha256": "f1a34a2594954a65cb0273f8fecaf9b6acbbcfff9aec54437145278cfbcf03f8"
+    },
+    "../2026-12-22-traveler/img/reader/num26-census.webp": {
+      "bytes": 224132,
+      "gzip": 224220,
+      "sha256": "0b8a5fa23ac9b94dcdc226a5183e0ddd80d7779940e9686059842b813f6c0b23"
+    },
+    "../2026-12-22-traveler/img/reader/num9-cloud-camp.webp": {
+      "bytes": 108568,
+      "gzip": 108621,
+      "sha256": "2696a3102f1d2e9d1b8f937e9ddff03175447e9b73e9a88f65e7bc8bc0bf93bc"
+    },
+    "../2026-12-22-traveler/img/reader/num9-cloud-journey.webp": {
+      "bytes": 76372,
+      "gzip": 75985,
+      "sha256": "874180ea79598861ca8e1b4d7729350c9d117e7945355ab5876ad04b113c8579"
+    },
+    "../2026-12-22-traveler/img/reader/num9-cloud-pillar.webp": {
+      "bytes": 40530,
+      "gzip": 40563,
+      "sha256": "5b364c74345dc7c407cf884c1fe7e4c444a3ab564566ca8cc8102d66b16074a7"
+    },
+    "../2026-12-22-traveler/atelier/barley.webp": {
+      "bytes": 11628,
+      "gzip": 11651,
+      "sha256": "407037018ad070a5d5debc9bd4cbc0b8ed9b5cb04e050e15807d4c78dccd9c20"
+    },
+    "../2026-12-22-traveler/atelier/blessing.webp": {
+      "bytes": 76358,
+      "gzip": 76401,
+      "sha256": "f2249ab8781967c4efcc7466c0ce1cd4093877d17d2bd51f7ac00397674c26c7"
+    },
+    "../2026-12-22-traveler/atelier/bronze.webp": {
+      "bytes": 116948,
+      "gzip": 117006,
+      "sha256": "16cdfc4785127f741b2b0566f83fa2dd261b3d30e61c9571f204cd3fc614bce3"
+    },
+    "../2026-12-22-traveler/atelier/brook.webp": {
+      "bytes": 165430,
+      "gzip": 165503,
+      "sha256": "6c44411cc21302962206a1b8ef05778ad06761783d62a65a392bff120184a63e"
+    },
+    "../2026-12-22-traveler/atelier/camp.webp": {
+      "bytes": 83898,
+      "gzip": 83946,
+      "sha256": "982a1caa9bf1cd5b73e4a52af9a9f4d51d63c3a5639be830c4041d9b5127e684"
+    },
+    "../2026-12-22-traveler/atelier/census.webp": {
+      "bytes": 140088,
+      "gzip": 140151,
+      "sha256": "d239a437abd2c7a7514d89a4279c232134d690be74fb6c860983720c85073ff9"
+    },
+    "../2026-12-22-traveler/atelier/cloud.webp": {
+      "bytes": 57544,
+      "gzip": 57582,
+      "sha256": "104be88b46cf213743153888dfc1bec86ec49b39943723ed79cff1bf3af85770"
+    },
+    "../2026-12-22-traveler/atelier/field.webp": {
+      "bytes": 166254,
+      "gzip": 166327,
+      "sha256": "fc6292749e8cc9b90e269a6787088c24d09b40614889a781d1cb72845bdeaf40"
+    },
+    "../2026-12-22-traveler/atelier/hero.webp": {
+      "bytes": 72488,
+      "gzip": 72531,
+      "sha256": "a002a224bc0dfb40c0598fba5e40306d9f83bcacf1c8e4436469637f36f946d2"
+    },
+    "../2026-12-22-traveler/atelier/journal.webp": {
+      "bytes": 118190,
+      "gzip": 118248,
+      "sha256": "e795b4e070e2a372f46a57420305a53c154db005e53b5d53bd51039ff931d7e2"
+    },
+    "../2026-12-22-traveler/atelier/lamp.webp": {
+      "bytes": 13032,
+      "gzip": 13055,
+      "sha256": "68efcfe639d1c2a2fb9f1a631fc0280e7ca4651c301a8aee466cba1ecf4365e3"
+    },
+    "../2026-12-22-traveler/atelier/letter.webp": {
+      "bytes": 136154,
+      "gzip": 136217,
+      "sha256": "bcda201d5f53b20268fd962c066fe15a212cd7ae5f97a7e9fc5751011c220258"
+    },
+    "../2026-12-22-traveler/atelier/offer.webp": {
+      "bytes": 94680,
+      "gzip": 94728,
+      "sha256": "04b14462464c0b7234385fe4f7fb81662314db6f166061aba96b16ec66786d0d"
+    },
+    "../2026-12-22-traveler/atelier/olive.webp": {
+      "bytes": 11176,
+      "gzip": 11199,
+      "sha256": "df32d8d4c02ce9d727538f1ba76c6f8496bae348881596ecd339ee5f21566c07"
+    },
+    "../2026-12-22-traveler/atelier/pit.webp": {
+      "bytes": 154218,
+      "gzip": 154286,
+      "sha256": "2150f5e0d416b509529cc6d5c2a6168414cab62370afac849a1f62398574a224"
+    },
+    "../2026-12-22-traveler/atelier/rock.webp": {
+      "bytes": 113980,
+      "gzip": 114033,
+      "sha256": "20a23fc7325cb07746ac305d2b0052c054cabaabed6e78344844c73d2b09c5f1"
+    },
+    "../2026-12-22-traveler/atelier/scroll.webp": {
+      "bytes": 5874,
+      "gzip": 5897,
+      "sha256": "f1ba1807bfd319ded111da1e2e1688cd31889651adf39c18da6781fd367a7078"
+    },
+    "../2026-12-22-traveler/atelier/sea.webp": {
+      "bytes": 226570,
+      "gzip": 226658,
+      "sha256": "73b8356f4f7f73d0bf8b15870b4b0ab3aef173373d60fa9c590217fe3f081539"
+    },
+    "../2026-12-22-traveler/atelier/sit0.webp": {
+      "bytes": 34226,
+      "gzip": 34259,
+      "sha256": "731316a2a5ad31a00e393d664b30e14e127b30e234408495c8555f6fc50c3fb6"
+    },
+    "../2026-12-22-traveler/atelier/sit1.webp": {
+      "bytes": 31270,
+      "gzip": 31298,
+      "sha256": "63c61ec8f9d418e3aa7f74b74bb684cc8a4552854de555f914b457d924d22bcb"
+    },
+    "../2026-12-22-traveler/atelier/staff.svg": {
+      "bytes": 602,
+      "gzip": 359,
+      "sha256": "700aa29f755ce2763a20ed82bed3628fee782adc1454a7b65b6be29e5f3bfcf5"
+    },
+    "../2026-12-22-traveler/atelier/stand0.webp": {
+      "bytes": 43692,
+      "gzip": 43725,
+      "sha256": "c4fd9da1405cc3019909186bccd93e55709859860904627cc4000b68ada74933"
+    },
+    "../2026-12-22-traveler/atelier/stand1.webp": {
+      "bytes": 40076,
+      "gzip": 40109,
+      "sha256": "eed1cd63ef24811df1ca790ee3c129d04ee2c626a6012d39757c61099a7f10be"
+    },
+    "../2026-12-22-traveler/atelier/straw.webp": {
+      "bytes": 13810,
+      "gzip": 13833,
+      "sha256": "67c6b1c39816317eb3115357563906f701e13125ea79c0ad8ccf83324c2e14ce"
+    },
+    "../2026-12-22-traveler/atelier/sword.svg": {
+      "bytes": 461,
+      "gzip": 275,
+      "sha256": "687ab91f9fc7ed783562cfcdc6f34438c15a36847e120635b2adb1e164cdafc5"
+    },
+    "../2026-12-22-traveler/atelier/tablets.svg": {
+      "bytes": 401,
+      "gzip": 264,
+      "sha256": "dd57dcfd927a838d9ffb31ee20a418d3e11400ea3454cbd635ca89de4f1b3e78"
+    },
+    "../2026-12-22-traveler/atelier/turban.webp": {
+      "bytes": 12830,
+      "gzip": 12853,
+      "sha256": "77f7e3b817fef965962229ab2b5ab7f40f21b7a8de3a640cb79bdca8af75be0e"
+    },
+    "../2026-12-22-traveler/atelier/valley.webp": {
+      "bytes": 101452,
+      "gzip": 101505,
+      "sha256": "5c2159d9e5ff42315044ea0839daad33d133fe17d34529e788a2ba4acdd6762b"
+    },
+    "../2026-12-22-traveler/atelier/water.webp": {
+      "bytes": 76692,
+      "gzip": 76735,
+      "sha256": "f56abdd9d0b92c6e9135c3201b0aa5c499310a01126f75822aec22e92ed8474a"
+    }
+  }
+}
