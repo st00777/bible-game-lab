@@ -43,3 +43,11 @@ node verify/perf.cjs
 ### 待真機與長期
 
 手機 LINE、Safari、Android、讀屏、跨頁返回和鍵盤、實際長期留存、量產工時、正式主程式回退、真實登入與交易均未驗證。模擬求助不會送達。未取得擴大公開引用或正式整合授權。
+
+### 公開站確認 · 2026/12/23 · a7f4dc5
+
+從總入口及最新捷徑開啟，進入直接閱讀，金句、背景與下一步均可用。[逐檔比對](../docs/phase7/third/check.json)第三版 92 份、歷代共用 96 份，加上總入口、版本目錄、最新版與指紋清單，192 份一致。
+
+- [跨卷選讀](../docs/phase7/third/week.json)、[教會原排程](../docs/phase7/third/calendar.json)分別走完七天九章，存檔後重開，回顧與裝備保留。兩份記錄的 play 依序為章、累計完成日、舊計數、完成章數、閱讀次數、本章收藏件數、是否已領。
+- 在同一測試瀏覽器把第二版停在第 2 天，第三版無法載入前一版，改存第 5 天。重開各版回到 [2 和 5](../docs/phase7/third/separate.json)，其他鍵值不變。另驗[拒絕儲存、截斷資料與 26 張驗收頁圖片](../docs/phase7/third/storage.json)。
+- [內框對照](../docs/phase7/third/phase7.json)16 項通過、2 項觀察。另驗[求助 198 次](../docs/phase7/third/spaces.json)、[九種邊界情境](../docs/phase7/third/edge.json)及[雲彩四模式](../docs/phase7/third/cloud.json)。沒有操作真實玩家資料或正式服務。CC 原檢查器需另改探針，此結果不取代 CC 獨立複核。
