@@ -1,0 +1,58 @@
+{
+  "chrome": "159.0.8154.113",
+  "cpu": 4,
+  "rate": 131072,
+  "latency": 180,
+  "measurements": [
+    {
+      "slow": false,
+      "homeMs": 116,
+      "verseMs": 179,
+      "onTap": 63,
+      "guideMs": 271,
+      "blocks": [],
+      "bodyBytes": 971564,
+      "files": 20
+    },
+    {
+      "slow": false,
+      "homeMs": 99,
+      "verseMs": 189,
+      "onTap": 90,
+      "guideMs": 191,
+      "blocks": [],
+      "bodyBytes": 971564,
+      "files": 20
+    },
+    {
+      "slow": false,
+      "homeMs": 92,
+      "verseMs": 192,
+      "onTap": 100,
+      "guideMs": 215,
+      "blocks": [],
+      "bodyBytes": 971564,
+      "files": 20
+    },
+    {
+      "slow": true,
+      "homeMs": 4295,
+      "verseMs": 4373,
+      "onTap": 78,
+      "guideMs": 8666,
+      "blocks": [],
+      "bodyBytes": 971564,
+      "files": 20
+    },
+    {
+      "slow": true,
+      "homeMs": 4300,
+      "verseMs": 4372,
+      "onTap": 72,
+      "guideMs": 8657,
+      "blocks": [],
+      "bodyBytes": 971564,
+      "files": 20
+    }
+  ]
+}

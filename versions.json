@@ -2,12 +2,55 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-23-seven-days",
+      "title": "七日同行",
+      "stage": "第七階段 · 完整靈修體驗整合",
+      "author": "叩叩（Codex）",
+      "date": "2026-12-23",
+      "latest": true,
+      "summary": "從海中乾地到回家那一刻。七天九章，自己選擇翻頁或直讀，走過名冊、田角、書信與生活漫畫。首日就能試穿，也能翻回舊收藏的來源。獨立試玩，請只填虛構內容。",
+      "links": [
+        {
+          "label": "從第一天開始",
+          "href": "v/2026-12-23-seven-days/",
+          "primary": true
+        },
+        {
+          "label": "看七日路線",
+          "href": "v/2026-12-23-seven-days/?view=week",
+          "primary": false
+        },
+        {
+          "label": "試舊玩家的衣櫃",
+          "href": "v/2026-12-23-seven-days/?who=E&view=wardrobe",
+          "primary": false
+        },
+        {
+          "label": "選擇旅人",
+          "href": "v/2026-12-23-seven-days/?view=players",
+          "primary": false
+        },
+        {
+          "label": "A 立體書桌",
+          "href": "v/2026-12-23-seven-days/?v=A",
+          "primary": false
+        },
+        {
+          "label": "試玩與驗證",
+          "href": "v/2026-12-23-seven-days/checks/",
+          "primary": false
+        }
+      ],
+      "notes": "v/2026-12-23-seven-days/NOTES.md",
+      "deploy": "v/2026-12-23-seven-days.DEPLOY.md"
+    },
+    {
       "id": "2026-12-22-traveler",
       "title": "旅人的行囊・一路走來",
       "stage": "第六階段 · 分身、成長與章畫",
       "date": "2026-12-22",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "換上衣袍，提起一盞燈。看看同一身穿著如何走進田角、帳棚和過海的路，再從行囊裡翻出兩節有共同字詞的經文。書桌和章畫都能試玩，所有紀錄只留在本頁。",
       "links": [
         {

@@ -1,0 +1,140 @@
+[
+  {
+    "from": [
+      390,
+      844
+    ],
+    "to": [
+      320,
+      568
+    ],
+    "missed": "confirm",
+    "recovery": true,
+    "hits": [
+      "choice:D",
+      "choice:A",
+      "choice:B",
+      "choice:C",
+      "confirm"
+    ],
+    "ok": true
+  },
+  {
+    "from": [
+      390,
+      844
+    ],
+    "to": [
+      844,
+      390
+    ],
+    "missed": "C",
+    "recovery": true,
+    "hits": [
+      "choice:D",
+      "choice:A",
+      "choice:B",
+      "choice:C",
+      "confirm"
+    ],
+    "ok": true
+  },
+  {
+    "from": [
+      844,
+      390
+    ],
+    "to": [
+      390,
+      844
+    ],
+    "missed": "confirm",
+    "recovery": true,
+    "hits": [
+      "choice:D",
+      "choice:A",
+      "choice:B",
+      "choice:C",
+      "confirm"
+    ],
+    "ok": true
+  },
+  {
+    "from": [
+      360,
+      740
+    ],
+    "to": [
+      740,
+      360
+    ],
+    "missed": "B",
+    "recovery": true,
+    "hits": [
+      "choice:D",
+      "choice:A",
+      "choice:B",
+      "choice:C",
+      "confirm"
+    ],
+    "ok": true
+  },
+  {
+    "from": [
+      740,
+      360
+    ],
+    "to": [
+      360,
+      740
+    ],
+    "hits": [
+      "choice:D",
+      "choice:A",
+      "choice:B",
+      "choice:C",
+      "confirm"
+    ],
+    "ok": true
+  },
+  {
+    "from": [
+      320,
+      568
+    ],
+    "to": [
+      568,
+      320
+    ],
+    "missed": "B",
+    "recovery": true,
+    "hits": [
+      "choice:D",
+      "choice:A",
+      "choice:B",
+      "choice:C",
+      "confirm"
+    ],
+    "ok": true
+  },
+  {
+    "from": [
+      568,
+      320
+    ],
+    "to": [
+      320,
+      568
+    ],
+    "missed": "confirm",
+    "recovery": true,
+    "hits": [
+      "choice:D",
+      "choice:A",
+      "choice:B",
+      "choice:C",
+      "confirm"
+    ],
+    "ok": true
+  }
+]
