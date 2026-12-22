@@ -19,3 +19,12 @@
 ## 待真機與長期
 
 [逐項檢查](2026-12-23-seven-days-r2/NOTES.md#真機檢查)含 iPhone、Android、LINE、系統讀屏、轉向、鍵盤與外站返回。授權、正式整合載入預算、批量製作工時和真實長期回訪仍待驗證。
+
+## 公開站確認 · fd524ae
+
+2026/12/23 以全新隔離 Chrome 開啟實驗目錄和 latest，均可進入第二版。實際點擊直讀進入金句與導讀。正式站未操作。公開實測結果如下。
+
+- [178 份檔案逐一核對](../docs/phase7/second/check.json)。第二版 78、歷代共用 96、入口與清單 4，與本機指紋一致。
+- [跨卷](../docs/phase7/second/week.json)及[原排程](../docs/phase7/second/calendar.json)各七天九章，逐章完成領取，重開載入及回顧成功。另走舊玩家兩件王冠和舊鏡，7、30、100、300 天與久別旅人。
+- [民 9](../docs/phase7/second/cloud.json)四種模式均經停住、升起、停住再進情境，公開畫面確認山路上有一支隊伍。另驗 [9 種邊界情境](../docs/phase7/second/edge.json)與 [66 組畫面各三次求助](../docs/phase7/second/spaces.json)，未見未預期的連線或頁面例外。
+- [分版存讀](../docs/phase7/second/separate.json)在同一測試瀏覽器先將初版停在第二天。第二版讀不到該存檔，另存第五天，再從兩個網址各自載入，依序得到第二、第五天。旁邊的測試鍵值不變。[拒存與損壞檔](../docs/phase7/second/storage.json)也能回到閱讀，試玩與驗收頁 20 張圖片均能開啟，320、390、844 和 1280 寬無橫向溢出。
