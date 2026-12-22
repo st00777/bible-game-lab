@@ -1,0 +1,16 @@
+{
+  "group": "sea",
+  "sourceBytes": 3455288,
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "elapsedMs": 152,
+  "sizes": {
+    "sea": [
+      1200,
+      800,
+      226570
+    ]
+  }
+}

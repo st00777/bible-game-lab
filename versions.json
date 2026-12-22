@@ -2,12 +2,60 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-22-traveler",
+      "title": "旅人的行囊・一路走來",
+      "stage": "第六階段 · 分身、成長與章畫",
+      "date": "2026-12-22",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "換上衣袍，提起一盞燈。看看同一身穿著如何走進田角、帳棚和過海的路，再從行囊裡翻出兩節有共同字詞的經文。書桌和章畫都能試玩，所有紀錄只留在本頁。",
+      "links": [
+        {
+          "label": "走進章畫",
+          "href": "v/2026-12-22-traveler/?day=100",
+          "primary": true
+        },
+        {
+          "label": "直接換裝",
+          "href": "v/2026-12-22-traveler/?day=100&view=wear",
+          "primary": false
+        },
+        {
+          "label": "七段旅程",
+          "href": "v/2026-12-22-traveler/?view=growth",
+          "primary": false
+        },
+        {
+          "label": "六類章畫",
+          "href": "v/2026-12-22-traveler/?day=100&view=gallery",
+          "primary": false
+        },
+        {
+          "label": "三種畫法",
+          "href": "v/2026-12-22-traveler/?day=100&view=compare",
+          "primary": false
+        },
+        {
+          "label": "甲乙並排",
+          "href": "v/2026-12-22-traveler/compare/",
+          "primary": false
+        },
+        {
+          "label": "驗證報告",
+          "href": "v/2026-12-22-traveler/checks/",
+          "primary": false
+        }
+      ],
+      "notes": "v/2026-12-22-traveler/試玩與驗證.md",
+      "deploy": "v/2026-12-22-traveler.DEPLOY.md"
+    },
+    {
       "id": "2026-12-22-journey-notes",
       "title": "旅人帶路・讀經與旅程",
       "stage": "第五階段 · B 版互動教學精修",
       "date": "2026-12-22",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "完成或略過後，旅人會讓你自己走。金句、章畫和裝備旁多了一句話，說明它和今天的經文有什麼關係。想重溫時，可從旅人帶路挑一段。",
       "links": [
         {

@@ -1,0 +1,21 @@
+{
+  "group": "stand",
+  "sourceBytes": 1012344,
+  "sourceSize": [
+    1774,
+    887
+  ],
+  "elapsedMs": 136,
+  "sizes": {
+    "stand0": [
+      304,
+      528,
+      43692
+    ],
+    "stand1": [
+      304,
+      520,
+      40076
+    ]
+  }
+}

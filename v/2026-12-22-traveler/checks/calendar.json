@@ -1,0 +1,35 @@
+[
+  {
+    "w": 360,
+    "h": 740,
+    "hit": true,
+    "previousMonth": [
+      "12 月 31 日",
+      "12 月 30 日"
+    ],
+    "completion": "2026-12-30",
+    "helpReturn": true
+  },
+  {
+    "w": 320,
+    "h": 568,
+    "hit": true,
+    "previousMonth": [
+      "12 月 31 日",
+      "12 月 30 日"
+    ],
+    "completion": "2026-12-30",
+    "helpReturn": true
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "hit": true,
+    "previousMonth": [
+      "12 月 31 日",
+      "12 月 30 日"
+    ],
+    "completion": "2026-12-30",
+    "helpReturn": true
+  }
+]

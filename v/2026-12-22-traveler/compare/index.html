@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>兩種首頁 · 旅人的行囊</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; frame-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark;--sand:#ffe2ab;--ink:#081d26;--teal:#163b46;--plain:#f7f2e4;--line:#55727a;--k:1}
+*{box-sizing:border-box}body{margin:0;background:var(--ink);color:var(--plain);font:16px/1.5 "PingFang TC",system-ui,sans-serif;padding:env(safe-area-inset-top) 0 36px}main{max-width:1010px;margin:auto;padding:0 12px}h1{font:600 clamp(22px,4vw,32px) "Songti TC",serif;margin:14px 0;color:var(--sand)}header,nav,form,section{display:flex;align-items:center;gap:9px;flex-wrap:wrap}header{justify-content:space-between}a{color:var(--sand);display:inline-flex;align-items:center;min-height:44px}button,select{background:var(--teal);color:var(--plain);min-height:44px;min-width:44px;padding:6px 10px;border:1px solid var(--line);font:inherit;border-radius:8px;touch-action:manipulation}button[aria-pressed=true]{background:var(--sand);color:var(--ink);font-weight:bold}section{justify-content:center;flex-wrap:nowrap;gap:14px;align-items:start}figure{margin:0;width:min(100%,450px)}figcaption{color:var(--sand);text-align:center;padding:9px 0}iframe{width:100%;height:min(844px,85dvh);min-height:620px;border:0;display:block;background:var(--teal)}p{color:#d1dfdf;margin:10px 0;font-size:14px}nav{margin:8px 0;display:none}form{gap:6px}select{flex:1}label{display:flex;align-items:center;gap:5px}summary{cursor:pointer}footer{padding-top:14px;text-align:center}footer a{margin:0 10px}
+@media(max-width:805px){nav{display:flex}nav button{flex:1;padding-inline:2px}section[data-focus=A] .b,section[data-focus=B] .a{display:none}section[data-focus=pair] figure{width:calc(50% - 7px);overflow:hidden}section[data-focus=pair] .box{height:calc(844px * var(--k));pointer-events:none}section[data-focus=pair] iframe{width:390px;height:844px;transform:scale(var(--k));transform-origin:top left}section[data-focus=pair] figcaption{font-size:14px}iframe{height:84dvh}h1{font-size:22px}header{gap:4px}select{padding-inline:4px}}
+</style></head><body><main>
+<header><h1>同一位旅人，兩種首頁</h1><a href="../?day=100">獨立試玩</a></header>
+<form><select id="day" aria-label="選情境"><option value="first">首次來訪</option><option value="7">走了 7 天</option><option value="30">累積 30 天</option><option selected value="100">累積 100 天</option><option value="300">累積 300 天</option><option value="return">久別回來</option><option value="done">今天已讀</option><option value="volume">完卷當下 · 讀完一章</option><option value="book">完走一卷</option><option value="all">本批全讀完</option></select>
+<select id="chapter" aria-label="選今日章畫"><option value="NUM20">民 20 · 合併日</option><option value="NUM21">民 21 · 合併日</option><option value="NUM9">民 9 · 雲彩</option><option value="NUM26">民 26 · 名冊</option></select>
+<select id="size" aria-label="選字級"><option value="sm">小字</option><option value="md" selected>中字</option><option value="lg">大字</option></select>
+<select id="light" aria-label="選日夜"><option value="day">白天</option><option value="night">夜間</option></select>
+<select id="as" aria-label="選身分"><option value="guest">訪客</option><option value="member">登入示意</option></select>
+<button type="button" id="restart">重開</button></form>
+<p>兩邊從相同進度開始，各自可操作。變更上方條件會重開兩邊，切換檢視則保留操作。完卷與全讀完採用各自的模擬日期。</p>
+<nav><button data-side="pair" aria-pressed="true">並排縮圖</button><button data-side="A" aria-pressed="false">玩甲</button><button data-side="B" aria-pressed="false">玩乙</button></nav>
+<section data-focus="pair"><figure class="a"><figcaption>甲　書桌與相框</figcaption><div class="box"><iframe title="甲 書桌" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div></figure>
+<figure class="b"><figcaption>乙　走進章畫</figcaption><div class="box"><iframe title="乙 章畫" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe></div></figure></section>
+<footer><a href="../?view=compare&amp;day=100">三種畫法</a><a href="../?view=growth">七段旅程</a><a href="../checks/">驗證報告</a></footer>
+</main><script src="pair.js"></script></body></html>

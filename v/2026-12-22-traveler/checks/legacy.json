@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "slot": "hat",
+      "status": "shared",
+      "style": "turban",
+      "symbol": "🎵"
+    },
+    {
+      "slot": "body",
+      "status": "unique",
+      "origin": "NUM34",
+      "style": "plum"
+    },
+    {
+      "slot": "hand",
+      "status": "unique",
+      "origin": "NUM33",
+      "style": "token"
+    },
+    {
+      "slot": "bg",
+      "status": "unknown",
+      "style": "cloud",
+      "symbol": "🗺️＊"
+    },
+    {
+      "slot": "title",
+      "status": "unique",
+      "origin": "title",
+      "style": "使者"
+    }
+  ],
+  "originals": 384,
+  "retained": true
+}

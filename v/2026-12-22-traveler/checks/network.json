@@ -1,0 +1,21 @@
+{
+  "slow": {
+    "speed": {
+      "offline": false,
+      "latency": 180,
+      "downloadThroughput": 131072,
+      "uploadThroughput": 65536
+    },
+    "startMs": 829,
+    "verseMs": 931,
+    "readMs": 1111,
+    "pageLongTasks": [],
+    "frameLongTasks": [],
+    "reduced": true
+  },
+  "backdrop": "completed",
+  "body": "completed",
+  "hat": "completed",
+  "images": "completed",
+  "errors": []
+}

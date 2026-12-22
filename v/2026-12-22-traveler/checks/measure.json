@@ -1,0 +1,43 @@
+[
+  {
+    "v": "B",
+    "key": "NUM20",
+    "files": [
+      "art/avatar.webp",
+      "atelier/rock.webp",
+      "atelier/sit0.webp"
+    ],
+    "artBytes": 165350
+  },
+  {
+    "v": "B",
+    "key": "NUM21",
+    "files": [
+      "art/avatar.webp",
+      "atelier/bronze.webp",
+      "atelier/stand0.webp"
+    ],
+    "artBytes": 177784
+  },
+  {
+    "v": "B",
+    "key": "NUM9",
+    "files": [
+      "art/avatar.webp",
+      "atelier/cloud.webp",
+      "atelier/sit0.webp",
+      "img/reader/num9-cloud-pillar.webp"
+    ],
+    "artBytes": 149444
+  },
+  {
+    "v": "B",
+    "key": "NUM26",
+    "files": [
+      "art/avatar.webp",
+      "atelier/census.webp",
+      "atelier/stand0.webp"
+    ],
+    "artBytes": 200924
+  }
+]

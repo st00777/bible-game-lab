@@ -1,0 +1,254 @@
+[
+  {
+    "screen": "intro",
+    "width": 320,
+    "issues": [],
+    "buttons": 9
+  },
+  {
+    "screen": "lesson",
+    "width": 320,
+    "issues": [],
+    "buttons": 60
+  },
+  {
+    "screen": "settings",
+    "width": 320,
+    "issues": [],
+    "buttons": 8
+  },
+  {
+    "screen": "sim",
+    "width": 320,
+    "issues": [],
+    "buttons": 26
+  },
+  {
+    "screen": "people",
+    "width": 320,
+    "issues": [],
+    "buttons": 59
+  },
+  {
+    "screen": "path",
+    "width": 320,
+    "issues": [],
+    "buttons": 12
+  },
+  {
+    "screen": "gear",
+    "width": 320,
+    "issues": [],
+    "buttons": 23
+  },
+  {
+    "screen": "traveler",
+    "width": 320,
+    "issues": [],
+    "buttons": 10
+  },
+  {
+    "screen": "painting:NUM20",
+    "width": 320,
+    "issues": [],
+    "buttons": 5
+  },
+  {
+    "screen": "voice",
+    "width": 320,
+    "issues": [],
+    "buttons": 15
+  },
+  {
+    "screen": "read",
+    "width": 320,
+    "issues": [],
+    "buttons": 11
+  },
+  {
+    "screen": "question",
+    "width": 320,
+    "issues": [],
+    "buttons": 9
+  },
+  {
+    "screen": "reflection",
+    "width": 320,
+    "issues": [],
+    "buttons": 5
+  },
+  {
+    "screen": "completion",
+    "width": 320,
+    "issues": [],
+    "buttons": 10
+  },
+  {
+    "screen": "intro",
+    "width": 360,
+    "issues": [],
+    "buttons": 9
+  },
+  {
+    "screen": "lesson",
+    "width": 360,
+    "issues": [],
+    "buttons": 59
+  },
+  {
+    "screen": "settings",
+    "width": 360,
+    "issues": [],
+    "buttons": 8
+  },
+  {
+    "screen": "sim",
+    "width": 360,
+    "issues": [],
+    "buttons": 26
+  },
+  {
+    "screen": "people",
+    "width": 360,
+    "issues": [],
+    "buttons": 59
+  },
+  {
+    "screen": "path",
+    "width": 360,
+    "issues": [],
+    "buttons": 12
+  },
+  {
+    "screen": "gear",
+    "width": 360,
+    "issues": [],
+    "buttons": 23
+  },
+  {
+    "screen": "traveler",
+    "width": 360,
+    "issues": [],
+    "buttons": 10
+  },
+  {
+    "screen": "painting:NUM20",
+    "width": 360,
+    "issues": [],
+    "buttons": 5
+  },
+  {
+    "screen": "voice",
+    "width": 360,
+    "issues": [],
+    "buttons": 15
+  },
+  {
+    "screen": "read",
+    "width": 360,
+    "issues": [],
+    "buttons": 11
+  },
+  {
+    "screen": "question",
+    "width": 360,
+    "issues": [],
+    "buttons": 9
+  },
+  {
+    "screen": "reflection",
+    "width": 360,
+    "issues": [],
+    "buttons": 5
+  },
+  {
+    "screen": "completion",
+    "width": 360,
+    "issues": [],
+    "buttons": 10
+  },
+  {
+    "screen": "intro",
+    "width": 390,
+    "issues": [],
+    "buttons": 9
+  },
+  {
+    "screen": "lesson",
+    "width": 390,
+    "issues": [],
+    "buttons": 59
+  },
+  {
+    "screen": "settings",
+    "width": 390,
+    "issues": [],
+    "buttons": 8
+  },
+  {
+    "screen": "sim",
+    "width": 390,
+    "issues": [],
+    "buttons": 26
+  },
+  {
+    "screen": "people",
+    "width": 390,
+    "issues": [],
+    "buttons": 59
+  },
+  {
+    "screen": "path",
+    "width": 390,
+    "issues": [],
+    "buttons": 12
+  },
+  {
+    "screen": "gear",
+    "width": 390,
+    "issues": [],
+    "buttons": 23
+  },
+  {
+    "screen": "traveler",
+    "width": 390,
+    "issues": [],
+    "buttons": 10
+  },
+  {
+    "screen": "painting:NUM20",
+    "width": 390,
+    "issues": [],
+    "buttons": 5
+  },
+  {
+    "screen": "voice",
+    "width": 390,
+    "issues": [],
+    "buttons": 15
+  },
+  {
+    "screen": "read",
+    "width": 390,
+    "issues": [],
+    "buttons": 11
+  },
+  {
+    "screen": "question",
+    "width": 390,
+    "issues": [],
+    "buttons": 9
+  },
+  {
+    "screen": "reflection",
+    "width": 390,
+    "issues": [],
+    "buttons": 5
+  },
+  {
+    "screen": "completion",
+    "width": 390,
+    "issues": [],
+    "buttons": 10
+  }
+]

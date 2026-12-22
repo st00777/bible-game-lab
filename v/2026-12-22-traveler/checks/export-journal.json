@@ -1,0 +1,16 @@
+{
+  "group": "journal",
+  "sourceBytes": 3326286,
+  "sourceSize": [
+    1536,
+    1024
+  ],
+  "elapsedMs": 95,
+  "sizes": {
+    "journal": [
+      840,
+      560,
+      118190
+    ]
+  }
+}

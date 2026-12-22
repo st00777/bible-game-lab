@@ -1,0 +1,280 @@
+{
+  "screens": [
+    "gear-hat",
+    "gear-body",
+    "gear-hand",
+    "gear-bg",
+    "short",
+    "changed-home",
+    "echo",
+    "age-first",
+    "age-7",
+    "age-30",
+    "age-100",
+    "age-300",
+    "age-book",
+    "age-return",
+    "art-GEN37",
+    "art-NUM26",
+    "art-LEV19",
+    "art-ROM12",
+    "art-PSA23",
+    "art-EXO14",
+    "three",
+    "A-large-320",
+    "A-profile-320",
+    "A-outfit-320",
+    "A-gallery-320",
+    "A-growth-320",
+    "B-large-320",
+    "B-profile-320",
+    "B-outfit-320",
+    "B-gallery-320",
+    "B-growth-320",
+    "A-large-360",
+    "A-profile-360",
+    "A-outfit-360",
+    "A-gallery-360",
+    "A-growth-360",
+    "B-large-360",
+    "B-profile-360",
+    "B-outfit-360",
+    "B-gallery-360",
+    "B-growth-360",
+    "A-large-390",
+    "A-profile-390",
+    "A-outfit-390",
+    "A-gallery-390",
+    "A-growth-390",
+    "B-large-390",
+    "B-profile-390",
+    "B-outfit-390",
+    "B-gallery-390",
+    "B-growth-390",
+    "A-large-430",
+    "A-profile-430",
+    "A-outfit-430",
+    "A-gallery-430",
+    "A-growth-430",
+    "B-large-430",
+    "B-profile-430",
+    "B-outfit-430",
+    "B-gallery-430",
+    "B-growth-430",
+    "A-large-568",
+    "A-profile-568",
+    "A-outfit-568",
+    "A-gallery-568",
+    "A-growth-568",
+    "B-large-568",
+    "B-profile-568",
+    "B-outfit-568",
+    "B-gallery-568",
+    "B-growth-568",
+    "A-large-768",
+    "A-profile-768",
+    "A-outfit-768",
+    "A-gallery-768",
+    "A-growth-768",
+    "B-large-768",
+    "B-profile-768",
+    "B-outfit-768",
+    "B-gallery-768",
+    "B-growth-768"
+  ],
+  "gear": [
+    "初熟的新穗子、全藍的外袍、精金的燈盞、雲彩停住的地方",
+    "初熟的新穗子、常赦免的大慈愛、精金的燈盞、雲彩停住的地方",
+    "初熟的新穗子、常赦免的大慈愛、存在面前的杖、雲彩停住的地方",
+    "初熟的新穗子、常赦免的大慈愛、存在面前的杖、會幕門口"
+  ],
+  "ages": [
+    {
+      "days": 0,
+      "completed": 0,
+      "books": 0,
+      "count": 1,
+      "id": "first",
+      "bands": 0,
+      "echo": null
+    },
+    {
+      "days": 7,
+      "completed": 8,
+      "books": 0,
+      "count": 12,
+      "id": "7",
+      "first": "NUM12",
+      "last": "NUM19",
+      "bands": 1,
+      "echo": {
+        "left": "NUM19",
+        "right": "NUM12",
+        "word": ""
+      }
+    },
+    {
+      "days": 30,
+      "completed": 32,
+      "books": 0,
+      "count": 39,
+      "id": "30",
+      "first": "EXO32",
+      "last": "NUM19",
+      "bands": 2,
+      "echo": {
+        "left": "NUM19",
+        "right": "LEV12",
+        "word": "潔淨"
+      }
+    },
+    {
+      "days": 100,
+      "completed": 100,
+      "books": 2,
+      "count": 102,
+      "id": "100",
+      "first": "GEN37",
+      "last": "NUM19",
+      "bands": 3,
+      "echo": {
+        "left": "NUM19",
+        "right": "LEV12",
+        "word": "潔淨"
+      }
+    },
+    {
+      "days": 300,
+      "completed": 300,
+      "books": 26,
+      "count": 307,
+      "id": "300",
+      "first": "ACT10",
+      "last": "NUM23",
+      "bands": 4,
+      "echo": {
+        "left": "NUM23",
+        "right": "ACT10",
+        "word": ""
+      }
+    },
+    {
+      "days": 1,
+      "completed": 1,
+      "books": 1,
+      "count": 3,
+      "id": "book",
+      "first": "PHM1",
+      "last": "PHM1",
+      "bands": 0,
+      "echo": null
+    },
+    {
+      "days": 30,
+      "completed": 34,
+      "books": 0,
+      "count": 42,
+      "id": "return",
+      "first": "GEN34",
+      "last": "EXO38",
+      "bands": 2,
+      "echo": {
+        "left": "EXO38",
+        "right": "GEN34",
+        "word": ""
+      }
+    }
+  ],
+  "failures": [],
+  "comparison": [],
+  "ordinary": [
+    {
+      "date": "2027-01-01",
+      "days": 30,
+      "last": "NUM19",
+      "echo": {
+        "left": "NUM19",
+        "right": "LEV12",
+        "word": "潔淨"
+      },
+      "first": "EXO32"
+    },
+    {
+      "date": "2027-01-01",
+      "days": 31,
+      "last": "NUM20",
+      "echo": {
+        "left": "NUM20",
+        "right": "NUM17",
+        "word": "杖"
+      },
+      "first": "EXO32"
+    }
+  ],
+  "widths": [
+    [
+      320,
+      568
+    ],
+    [
+      360,
+      740
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      430,
+      844
+    ],
+    [
+      568,
+      320
+    ],
+    [
+      768,
+      844
+    ]
+  ],
+  "art": [
+    [
+      "GEN37",
+      "pit"
+    ],
+    [
+      "NUM26",
+      "census"
+    ],
+    [
+      "LEV19",
+      "field"
+    ],
+    [
+      "ROM12",
+      "letter"
+    ],
+    [
+      "PSA23",
+      "brook"
+    ],
+    [
+      "EXO14",
+      "sea"
+    ]
+  ],
+  "match": [
+    "首頁",
+    "章畫",
+    "衣櫃",
+    "旅程",
+    "重訪",
+    "閱讀"
+  ],
+  "boundaries": {
+    "safe": true,
+    "retained": true,
+    "sameDayCountDifferentChapter": true
+  },
+  "errors": []
+}

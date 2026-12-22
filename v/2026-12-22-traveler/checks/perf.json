@@ -1,0 +1,843 @@
+{
+  "samples": [
+    {
+      "variant": "B",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 218,
+      "painted": 246,
+      "verse": 352,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "old",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 144,
+      "painted": 173,
+      "verse": 243,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "A",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 483.0625,
+        "width": 324,
+        "height": 58
+      },
+      "ready": 91,
+      "painted": 128,
+      "verse": 192,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "A",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 483.0625,
+        "width": 324,
+        "height": 58
+      },
+      "ready": 87,
+      "painted": 118,
+      "verse": 186,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "old",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 78,
+      "painted": 113,
+      "verse": 176,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "B",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 75,
+      "painted": 102,
+      "verse": 166,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "B",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 72,
+      "painted": 118,
+      "verse": 184,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "old",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 71,
+      "painted": 115,
+      "verse": 178,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "A",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 483.0625,
+        "width": 324,
+        "height": 58
+      },
+      "ready": 79,
+      "painted": 120,
+      "verse": 188,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "A",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 483.0625,
+        "width": 324,
+        "height": 58
+      },
+      "ready": 87,
+      "painted": 129,
+      "verse": 195,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "old",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 86,
+      "painted": 115,
+      "verse": 179,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "B",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 74,
+      "painted": 101,
+      "verse": 164,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "B",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 75,
+      "painted": 102,
+      "verse": 166,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "old",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 76,
+      "painted": 118,
+      "verse": 182,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "A",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 483.0625,
+        "width": 324,
+        "height": 58
+      },
+      "ready": 91,
+      "painted": 139,
+      "verse": 197,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 87,
+      "painted": 108,
+      "verse": 171,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "old",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 77,
+      "painted": 119,
+      "verse": 187,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "A",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 507.65625,
+        "width": 351,
+        "height": 58
+      },
+      "ready": 91,
+      "painted": 130,
+      "verse": 194,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "A",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 507.65625,
+        "width": 351,
+        "height": 58
+      },
+      "ready": 79,
+      "painted": 118,
+      "verse": 182,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "old",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 79,
+      "painted": 133,
+      "verse": 198,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 80,
+      "painted": 117,
+      "verse": 181,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 74,
+      "painted": 101,
+      "verse": 164,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "old",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 78,
+      "painted": 118,
+      "verse": 182,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "A",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 507.65625,
+        "width": 351,
+        "height": 58
+      },
+      "ready": 81,
+      "painted": 118,
+      "verse": 184,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "A",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 507.65625,
+        "width": 351,
+        "height": 58
+      },
+      "ready": 81,
+      "painted": 115,
+      "verse": 179,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    },
+    {
+      "variant": "old",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 77,
+      "painted": 117,
+      "verse": 182,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 78,
+      "painted": 99,
+      "verse": 163,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 80,
+      "painted": 101,
+      "verse": 164,
+      "home": 646293,
+      "images": 165350,
+      "files": 24
+    },
+    {
+      "variant": "old",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 78,
+      "painted": 119,
+      "verse": 183,
+      "home": 684507,
+      "images": 243022,
+      "files": 20
+    },
+    {
+      "variant": "A",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 507.65625,
+        "width": 351,
+        "height": 58
+      },
+      "ready": 81,
+      "painted": 117,
+      "verse": 179,
+      "home": 860787,
+      "images": 379844,
+      "files": 26
+    }
+  ],
+  "summaries": [
+    {
+      "variant": "A",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 483.0625,
+        "width": 324,
+        "height": 58
+      },
+      "ready": 91,
+      "painted": 128,
+      "verse": 192,
+      "home": 860787,
+      "images": 379844,
+      "files": 26,
+      "min": 186,
+      "max": 197
+    },
+    {
+      "variant": "B",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 75,
+      "painted": 102,
+      "verse": 166,
+      "home": 646293,
+      "images": 165350,
+      "files": 24,
+      "min": 164,
+      "max": 352
+    },
+    {
+      "variant": "old",
+      "width": 360,
+      "height": 740,
+      "gear": "first",
+      "btn": {
+        "x": 18,
+        "y": 500,
+        "width": 324,
+        "height": 60
+      },
+      "ready": 86,
+      "painted": 115,
+      "verse": 179,
+      "home": 684507,
+      "images": 243022,
+      "files": 20,
+      "min": 176,
+      "max": 243
+    },
+    {
+      "variant": "A",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 507.65625,
+        "width": 351,
+        "height": 58
+      },
+      "ready": 79,
+      "painted": 118,
+      "verse": 182,
+      "home": 860787,
+      "images": 379844,
+      "files": 26,
+      "min": 179,
+      "max": 194
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 80,
+      "painted": 101,
+      "verse": 164,
+      "home": 646293,
+      "images": 165350,
+      "files": 24,
+      "min": 163,
+      "max": 181
+    },
+    {
+      "variant": "old",
+      "width": 390,
+      "height": 844,
+      "gear": "first",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 78,
+      "painted": 119,
+      "verse": 183,
+      "home": 684507,
+      "images": 243022,
+      "files": 20,
+      "min": 182,
+      "max": 198
+    }
+  ],
+  "load": [
+    {
+      "variant": "A",
+      "width": 390,
+      "height": 844,
+      "gear": "100",
+      "btn": {
+        "x": 19.5,
+        "y": 507.65625,
+        "width": 351,
+        "height": 58
+      },
+      "ready": 159,
+      "painted": 202,
+      "verse": 267,
+      "home": 829577,
+      "images": 348634,
+      "files": 30
+    },
+    {
+      "variant": "B",
+      "width": 390,
+      "height": 844,
+      "gear": "100",
+      "btn": {
+        "x": 19.5,
+        "y": 530,
+        "width": 351,
+        "height": 60
+      },
+      "ready": 185,
+      "painted": 217,
+      "verse": 281,
+      "home": 725629,
+      "images": 244686,
+      "files": 28
+    }
+  ],
+  "limits": {
+    "rate": 131072,
+    "latency": 180,
+    "cpu": 4
+  },
+  "browser": "159.0.8154.113",
+  "slow": {
+    "variant": "B",
+    "width": 390,
+    "height": 844,
+    "gear": "100",
+    "btn": {
+      "x": 19.5,
+      "y": 530,
+      "width": 351,
+      "height": 60
+    },
+    "ready": 7356,
+    "painted": 8929,
+    "verse": 11258,
+    "home": 725629,
+    "images": 244686,
+    "files": 28,
+    "longTasks": [],
+    "resources": [
+      [
+        "index.html",
+        1124
+      ],
+      [
+        "frame.js",
+        656
+      ],
+      [
+        "preview.html",
+        1710
+      ],
+      [
+        "home.css",
+        34770
+      ],
+      [
+        "trail.css",
+        4903
+      ],
+      [
+        "light.css",
+        9501
+      ],
+      [
+        "journey.css",
+        15723
+      ],
+      [
+        "icons.js",
+        3177
+      ],
+      [
+        "catalog.js",
+        274883
+      ],
+      [
+        "rules.js",
+        18716
+      ],
+      [
+        "achievements.js",
+        5245
+      ],
+      [
+        "model.js",
+        10775
+      ],
+      [
+        "book.js",
+        13910
+      ],
+      [
+        "home.js",
+        12700
+      ],
+      [
+        "collection.js",
+        13715
+      ],
+      [
+        "guide.js",
+        4771
+      ],
+      [
+        "voice.js",
+        5902
+      ],
+      [
+        "coach.js",
+        15068
+      ],
+      [
+        "world.js",
+        8350
+      ],
+      [
+        "atelier.js",
+        13635
+      ],
+      [
+        "flow.js",
+        11709
+      ],
+      [
+        "atelier/rock.webp",
+        113980
+      ],
+      [
+        "atelier/cloud.webp",
+        57544
+      ],
+      [
+        "atelier/sit0.webp",
+        34226
+      ],
+      [
+        "atelier/turban.webp",
+        12830
+      ],
+      [
+        "atelier/lamp.webp",
+        13032
+      ],
+      [
+        "art/seal-loom.svg",
+        3676
+      ],
+      [
+        "art/pin19.webp",
+        9398
+      ]
+    ]
+  }
+}

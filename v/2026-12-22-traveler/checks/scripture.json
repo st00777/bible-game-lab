@@ -1,0 +1,56 @@
+[
+  {
+    "chapter": "GEN37",
+    "n": 4,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "NUM26",
+    "n": 11,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "LEV19",
+    "n": 18,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "ROM12",
+    "n": 1,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "PSA23",
+    "n": 2,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "EXO14",
+    "n": 14,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "NUM9",
+    "n": 18,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "NUM20",
+    "n": 11,
+    "version": true,
+    "exact": true
+  },
+  {
+    "chapter": "NUM21",
+    "n": 9,
+    "version": true,
+    "exact": true
+  }
+]
