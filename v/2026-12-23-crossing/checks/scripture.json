@@ -1,0 +1,68 @@
+[
+  {
+    "key": "NUM19",
+    "field": "verse",
+    "ref": "民數記 19:19",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM19",
+    "field": "base",
+    "ref": null,
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM19",
+    "field": "bonus",
+    "ref": null,
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "NUM20",
+    "field": "verse",
+    "ref": "民數記 20:11",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM20",
+    "field": "base",
+    "ref": null,
+    "verdict": "WARN_VERSE_FRAGMENT"
+  },
+  {
+    "key": "NUM20",
+    "field": "bonus",
+    "ref": null,
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM21",
+    "field": "verse",
+    "ref": "民數記 21:9",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM21",
+    "field": "base",
+    "ref": null,
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM21",
+    "field": "bonus",
+    "ref": null,
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:aaron.robe",
+    "field": "character",
+    "ref": "民 20:25-29",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "CHAR:miriam.end",
+    "field": "character",
+    "ref": "民 20:1",
+    "verdict": "PASS_SENTENCE"
+  }
+]
