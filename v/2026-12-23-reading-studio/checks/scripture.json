@@ -1,0 +1,62 @@
+[
+  {
+    "key": "NUM10",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM10",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM10",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "LEV19",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "LEV19",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "LEV19",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM26",
+    "field": "verse",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM26",
+    "field": "base",
+    "verdict": "PASS_WHOLE"
+  },
+  {
+    "key": "NUM26",
+    "field": "bonus",
+    "verdict": "PASS_SENTENCE"
+  },
+  {
+    "key": "ROM12",
+    "field": "verse",
+    "verdict": "FAIL_PUNCT"
+  },
+  {
+    "key": "ROM12",
+    "field": "base",
+    "verdict": "WARN_CLAUSE"
+  },
+  {
+    "key": "ROM12",
+    "field": "bonus",
+    "verdict": "PASS_WHOLE"
+  }
+]

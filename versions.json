@@ -2,12 +2,65 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-23-reading-studio",
+      "title": "離開西奈 · 三種讀法",
+      "stage": "獨立實驗 · 圖文整合與內容精簡",
+      "author": "叩叩（Codex）",
+      "date": "2026-12-23",
+      "latest": true,
+      "summary": "民數記第 10 章，試讀現行文字、加上插畫與圖文整合三種版本。也能對照律法、名冊與書信。進度只留在這一頁，請用虛構範例。",
+      "links": [
+        {
+          "label": "開始試讀",
+          "href": "v/2026-12-23-reading-studio/",
+          "primary": true
+        },
+        {
+          "label": "A 現行文字",
+          "href": "v/2026-12-23-reading-studio/?mode=A",
+          "primary": false
+        },
+        {
+          "label": "B 加上插畫",
+          "href": "v/2026-12-23-reading-studio/?mode=B",
+          "primary": false
+        },
+        {
+          "label": "C 圖文整合",
+          "href": "v/2026-12-23-reading-studio/?mode=C",
+          "primary": false
+        },
+        {
+          "label": "律法 · 利 19",
+          "href": "v/2026-12-23-reading-studio/?chapter=LEV19",
+          "primary": false
+        },
+        {
+          "label": "名冊 · 民 26",
+          "href": "v/2026-12-23-reading-studio/?chapter=NUM26",
+          "primary": false
+        },
+        {
+          "label": "書信 · 羅 12",
+          "href": "v/2026-12-23-reading-studio/?chapter=ROM12",
+          "primary": false
+        },
+        {
+          "label": "比較與審稿",
+          "href": "v/2026-12-23-reading-studio/checks/",
+          "primary": false
+        }
+      ],
+      "notes": "v/2026-12-23-reading-studio/NOTES.md",
+      "deploy": "v/2026-12-23-reading-studio.DEPLOY.md"
+    },
+    {
       "id": "2026-12-23-seven-days-r4",
       "title": "七日同行 · 第四版",
       "stage": "第七階段 · 完整靈修體驗整合",
       "author": "叩叩（Codex）",
       "date": "2026-12-23",
-      "latest": true,
+      "latest": false,
       "summary": "從首頁的月曆選一天補讀，或用七日試玩走完跨卷九章。情境題確認後保留原回應，回顧可自行挑兩章並讀。各版進度分開，請只使用虛構內容。",
       "links": [
         {
