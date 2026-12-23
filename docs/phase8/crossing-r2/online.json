@@ -1,0 +1,25 @@
+{
+  "revision": "d79f390b368fdf3eb6a1019131b83c35b54ce4b6",
+  "site": "https://st00777.github.io/bible-game-lab/v/2026-12-23-crossing-r2/journey.html",
+  "integrity": {
+    "count": 148,
+    "previous": 96,
+    "all": 252,
+    "errors": []
+  },
+  "entry": "home / latest / same user / replay / 89 images ok",
+  "transition": [
+    "ok C",
+    "ok D",
+    "ok E",
+    "ok F",
+    "ok 300",
+    "ok visitor",
+    "ok A",
+    "通過 7 7 15"
+  ],
+  "flow": [
+    "PASS help/close/who:new/help/close/gender:m/create/startTour/direct/https://www.bible.com/zh-TW/bible/46/EXO.14.CUV/mark/question/sort:0/sort:1/sort:2/sort:3/sort:4/sort:5/compare/reflect/help/close/settings/size:lg/back/submit/claim/after:prize/home/traveler/closet/home/welcome/switchHome/players/who:E/switchHome/dismiss/calendar/pickDate:2026-12-31/home/traveler/awards/home/history/diary/entry:ROM2/home/week/day:3/choose:NUM21/direct/question/choice:A/choice:B/confirm/players/who:E/switchHome",
+    "{ errors: [], statuses: [], outside: [] }"
+  ]
+}
