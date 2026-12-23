@@ -1,0 +1,10 @@
+{
+  "online": false,
+  "modes": [
+    "art",
+    "reduced",
+    "text",
+    "missing"
+  ],
+  "errors": []
+}

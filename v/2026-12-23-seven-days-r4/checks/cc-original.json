@@ -1,0 +1,130 @@
+{
+  "version": "2026-12-23-seven-days-r4",
+  "tool": "check-lab-frame.js",
+  "sum": {
+    "pass": 16,
+    "fail": 0,
+    "obs": 2,
+    "broken": 0
+  },
+  "results": [
+    {
+      "id": "L01",
+      "ok": true
+    },
+    {
+      "id": "L02",
+      "ok": true
+    },
+    {
+      "id": "L03",
+      "ok": true
+    },
+    {
+      "id": "L04",
+      "ok": true
+    },
+    {
+      "id": "L05",
+      "ok": true
+    },
+    {
+      "id": "L06",
+      "ok": true
+    },
+    {
+      "id": "L07",
+      "ok": true
+    },
+    {
+      "id": "L08",
+      "ok": true
+    },
+    {
+      "id": "L09",
+      "ok": true
+    },
+    {
+      "id": "L10",
+      "ok": true
+    },
+    {
+      "id": "L11",
+      "ok": true
+    },
+    {
+      "id": "L12",
+      "ok": true
+    },
+    {
+      "id": "L13",
+      "ok": true
+    },
+    {
+      "id": "L14",
+      "ok": true
+    },
+    {
+      "id": "L15",
+      "ok": null
+    },
+    {
+      "id": "L16",
+      "ok": null
+    },
+    {
+      "id": "L17",
+      "ok": true
+    },
+    {
+      "id": "L18",
+      "ok": true
+    }
+  ],
+  "faultInjection": {
+    "folderOnly": "seven-days-r4",
+    "pass": 16,
+    "fail": 0,
+    "obs": 2,
+    "broken": 0,
+    "mutantsCaught": 16,
+    "mutants": 16,
+    "detected": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06",
+      "L07",
+      "L08",
+      "L09",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L17",
+      "L18"
+    ]
+  },
+  "earlierConcurrentRun": {
+    "pass": 15,
+    "fail": 1,
+    "obs": 2,
+    "broken": 0,
+    "mutantsCaught": 16,
+    "mutants": 16,
+    "failed": [
+      "L03"
+    ]
+  },
+  "extra": {
+    "tool": "check-lab-extra.js",
+    "players": 6,
+    "equipped": 634,
+    "tested": 635,
+    "exception": "NUM34",
+    "bookOfflineCompletion": false
+  }
+}
