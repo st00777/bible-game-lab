@@ -1,0 +1,48 @@
+{
+  "revision": "8e1c3068ea9a11af16bdda5b0450ef327f127bea",
+  "site": "https://st00777.github.io/bible-game-lab/v/2026-12-23-reading-studio-r2/",
+  "integrity": {
+    "count": 57,
+    "previous": 15,
+    "all": 83,
+    "errors": []
+  },
+  "entry": [
+    "lab / latest / C / D / transition online OK"
+  ],
+  "gallery": [
+    "gallery / replay / prize first / D no images / reset OK",
+    "clean 21"
+  ],
+  "branches": [
+    "{ passed: 128, checks: 64 } [",
+    "  [ 1013, 1013, 674, 674 ],",
+    "  [ 1012, 1012, 526, 526 ],",
+    "  [ 666, 666, 580, 580 ],",
+    "  [ 717, 717, 772, 772 ]",
+    "]",
+    "clean 28"
+  ],
+  "flow": [
+    "NUM10 C OK",
+    "NUM10 D OK",
+    "LEV19 C OK",
+    "LEV19 D OK",
+    "NUM26 C OK",
+    "NUM26 D OK",
+    "ROM12 C OK",
+    "ROM12 D OK",
+    "320 0",
+    "390 0",
+    "844 0",
+    "1280 0",
+    "800 dimensions, art + book recovery OK",
+    "clean 39"
+  ],
+  "equal": [
+    "branches.json",
+    "layout.json",
+    "evidence.json",
+    "displayed.json"
+  ]
+}
