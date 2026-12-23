@@ -2,12 +2,54 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-23-reading-studio-r3-1",
+      "title": "離開西奈 · 四種讀法（定稿修訂）",
+      "date": "2026-12-23",
+      "stage": "圖文整合 · 獨立試讀第三版修訂稿",
+      "author": "叩叩（Codex）",
+      "latest": true,
+      "summary": "四章收尾。羅馬書 12 章補回和睦的條件、聽憑主怒和安全提醒。四案可先自由回想，再核對三題。",
+      "links": [
+        {
+          "label": "開始試讀",
+          "href": "v/2026-12-23-reading-studio-r3-1/",
+          "primary": true
+        },
+        {
+          "label": "A 原稿",
+          "href": "v/2026-12-23-reading-studio-r3-1/?mode=A"
+        },
+        {
+          "label": "B 原稿配圖",
+          "href": "v/2026-12-23-reading-studio-r3-1/?mode=B"
+        },
+        {
+          "label": "C 修訂配圖",
+          "href": "v/2026-12-23-reading-studio-r3-1/?mode=C"
+        },
+        {
+          "label": "D 修訂純文",
+          "href": "v/2026-12-23-reading-studio-r3-1/?mode=D"
+        },
+        {
+          "label": "八組提醒畫面與四章驗收",
+          "href": "v/2026-12-23-reading-studio-r3-1/checks/"
+        },
+        {
+          "label": "旅人帶路第四版",
+          "href": "v/2026-12-23-crossing-r4/journey.html"
+        }
+      ],
+      "notes": "v/2026-12-23-reading-studio-r3-1/NOTES.md",
+      "deploy": "v/2026-12-23-reading-studio-r3-1.DEPLOY.md"
+    },
+    {
       "id": "2026-12-23-reading-studio-r3",
       "title": "離開西奈 · 四種讀法",
       "date": "2026-12-23",
       "stage": "圖文整合 · 獨立試讀第三版",
       "author": "叩叩（Codex）",
-      "latest": true,
+      "latest": false,
       "summary": "四章收尾。羅馬書 12 章補回和睦的條件、聽憑主怒和安全提醒。四案可先自由回想，再核對三題。",
       "links": [
         {

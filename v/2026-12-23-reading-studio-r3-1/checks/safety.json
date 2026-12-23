@@ -1,0 +1,62 @@
+{
+  "scripture": "若是能行，總要盡力與眾人和睦（18 節）。不要自己伸冤，寧可讓步，聽憑主怒，因為主說「伸冤在我，我必報應。」仇敵餓了，就給他吃，渴了，就給他喝（19–20 節）。",
+  "note": "如果有人正在傷害你，請先保護自己，找牧者或信任的人幫忙。",
+  "shots": [
+    {
+      "mode": "C",
+      "w": 320,
+      "size": "md",
+      "file": "ROM12-C-320-md.jpg",
+      "height": 405
+    },
+    {
+      "mode": "C",
+      "w": 320,
+      "size": "lg",
+      "file": "ROM12-C-320-lg.jpg",
+      "height": 563
+    },
+    {
+      "mode": "C",
+      "w": 390,
+      "size": "md",
+      "file": "ROM12-C-390-md.jpg",
+      "height": 374
+    },
+    {
+      "mode": "C",
+      "w": 390,
+      "size": "lg",
+      "file": "ROM12-C-390-lg.jpg",
+      "height": 490
+    },
+    {
+      "mode": "D",
+      "w": 320,
+      "size": "md",
+      "file": "ROM12-D-320-md.jpg",
+      "height": 365
+    },
+    {
+      "mode": "D",
+      "w": 320,
+      "size": "lg",
+      "file": "ROM12-D-320-lg.jpg",
+      "height": 518
+    },
+    {
+      "mode": "D",
+      "w": 390,
+      "size": "md",
+      "file": "ROM12-D-390-md.jpg",
+      "height": 331
+    },
+    {
+      "mode": "D",
+      "w": 390,
+      "size": "lg",
+      "file": "ROM12-D-390-lg.jpg",
+      "height": 441
+    }
+  ]
+}

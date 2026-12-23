@@ -1,0 +1,898 @@
+[
+  {
+    "k": "NUM10",
+    "letter": "A",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "A",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "A",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "A",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "A",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "A",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "A",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "A",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "B",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "B",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "B",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "B",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "B",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "B",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "B",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "B",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "C",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "C",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "C",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "C",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "C",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "C",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "C",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "C",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "D",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "D",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "D",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "D",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "D",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "D",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "D",
+    "write": true,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "D",
+    "write": true,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "A",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "A",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "A",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "A",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "A",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "A",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "A",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "A",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "B",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "B",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "B",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "B",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "B",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "B",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "B",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "B",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "C",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "C",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "C",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "C",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "C",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "C",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "C",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "C",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "D",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM10",
+    "letter": "D",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "D",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "LEV19",
+    "letter": "D",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "D",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "NUM26",
+    "letter": "D",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "D",
+    "write": false,
+    "pair": "AB",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "k": "ROM12",
+    "letter": "D",
+    "write": false,
+    "pair": "CD",
+    "samePerPage": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

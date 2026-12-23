@@ -1,0 +1,1702 @@
+{
+  "passed": 128,
+  "checks": 64,
+  "results": {
+    "NUM10A": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          211,
+          262,
+          121,
+          257,
+          16,
+          146
+        ],
+        "total": 1013
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          211,
+          262,
+          134,
+          257,
+          16,
+          146
+        ],
+        "total": 1026
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          211,
+          262,
+          133,
+          257,
+          16,
+          146
+        ],
+        "total": 1025
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          211,
+          262,
+          142,
+          257,
+          16,
+          146
+        ],
+        "total": 1034
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          211,
+          262,
+          121,
+          257,
+          0,
+          139
+        ],
+        "total": 990
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          211,
+          262,
+          134,
+          257,
+          0,
+          139
+        ],
+        "total": 1003
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          211,
+          262,
+          133,
+          257,
+          0,
+          139
+        ],
+        "total": 1002
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          211,
+          262,
+          142,
+          257,
+          0,
+          139
+        ],
+        "total": 1011
+      }
+    ],
+    "NUM10B": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          211,
+          262,
+          121,
+          257,
+          16,
+          146
+        ],
+        "total": 1013
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          211,
+          262,
+          134,
+          257,
+          16,
+          146
+        ],
+        "total": 1026
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          211,
+          262,
+          133,
+          257,
+          16,
+          146
+        ],
+        "total": 1025
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          211,
+          262,
+          142,
+          257,
+          16,
+          146
+        ],
+        "total": 1034
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          211,
+          262,
+          121,
+          257,
+          0,
+          139
+        ],
+        "total": 990
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          211,
+          262,
+          134,
+          257,
+          0,
+          139
+        ],
+        "total": 1003
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          211,
+          262,
+          133,
+          257,
+          0,
+          139
+        ],
+        "total": 1002
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          211,
+          262,
+          142,
+          257,
+          0,
+          139
+        ],
+        "total": 1011
+      }
+    ],
+    "NUM10C": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          16,
+          59
+        ],
+        "total": 770
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          519,
+          109,
+          22,
+          42,
+          16,
+          59
+        ],
+        "total": 767
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          16,
+          59
+        ],
+        "total": 770
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          519,
+          109,
+          35,
+          42,
+          16,
+          59
+        ],
+        "total": 780
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          0,
+          52
+        ],
+        "total": 747
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          519,
+          109,
+          22,
+          42,
+          0,
+          52
+        ],
+        "total": 744
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          0,
+          52
+        ],
+        "total": 747
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          519,
+          109,
+          35,
+          42,
+          0,
+          52
+        ],
+        "total": 757
+      }
+    ],
+    "NUM10D": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          16,
+          59
+        ],
+        "total": 770
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          519,
+          109,
+          22,
+          42,
+          16,
+          59
+        ],
+        "total": 767
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          16,
+          59
+        ],
+        "total": 770
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          519,
+          109,
+          35,
+          42,
+          16,
+          59
+        ],
+        "total": 780
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          0,
+          52
+        ],
+        "total": 747
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          519,
+          109,
+          22,
+          42,
+          0,
+          52
+        ],
+        "total": 744
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          519,
+          109,
+          25,
+          42,
+          0,
+          52
+        ],
+        "total": 747
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          519,
+          109,
+          35,
+          42,
+          0,
+          52
+        ],
+        "total": 757
+      }
+    ],
+    "LEV19A": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          239,
+          310,
+          162,
+          242,
+          19,
+          40
+        ],
+        "total": 1012
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          239,
+          310,
+          123,
+          242,
+          19,
+          40
+        ],
+        "total": 973
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          239,
+          310,
+          133,
+          242,
+          19,
+          40
+        ],
+        "total": 983
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          239,
+          310,
+          150,
+          242,
+          19,
+          40
+        ],
+        "total": 1000
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          239,
+          310,
+          162,
+          242,
+          0,
+          43
+        ],
+        "total": 996
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          239,
+          310,
+          123,
+          242,
+          0,
+          43
+        ],
+        "total": 957
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          239,
+          310,
+          133,
+          242,
+          0,
+          43
+        ],
+        "total": 967
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          239,
+          310,
+          150,
+          242,
+          0,
+          43
+        ],
+        "total": 984
+      }
+    ],
+    "LEV19B": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          239,
+          310,
+          162,
+          242,
+          19,
+          40
+        ],
+        "total": 1012
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          239,
+          310,
+          123,
+          242,
+          19,
+          40
+        ],
+        "total": 973
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          239,
+          310,
+          133,
+          242,
+          19,
+          40
+        ],
+        "total": 983
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          239,
+          310,
+          150,
+          242,
+          19,
+          40
+        ],
+        "total": 1000
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          239,
+          310,
+          162,
+          242,
+          0,
+          43
+        ],
+        "total": 996
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          239,
+          310,
+          123,
+          242,
+          0,
+          43
+        ],
+        "total": 957
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          239,
+          310,
+          133,
+          242,
+          0,
+          43
+        ],
+        "total": 967
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          239,
+          310,
+          150,
+          242,
+          0,
+          43
+        ],
+        "total": 984
+      }
+    ],
+    "LEV19C": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          330,
+          87,
+          21,
+          29,
+          19,
+          70
+        ],
+        "total": 556
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          330,
+          87,
+          18,
+          29,
+          19,
+          70
+        ],
+        "total": 553
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          330,
+          87,
+          41,
+          29,
+          19,
+          70
+        ],
+        "total": 576
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          330,
+          87,
+          29,
+          29,
+          19,
+          70
+        ],
+        "total": 564
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          330,
+          87,
+          21,
+          29,
+          0,
+          73
+        ],
+        "total": 540
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          330,
+          87,
+          18,
+          29,
+          0,
+          73
+        ],
+        "total": 537
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          330,
+          87,
+          41,
+          29,
+          0,
+          73
+        ],
+        "total": 560
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          330,
+          87,
+          29,
+          29,
+          0,
+          73
+        ],
+        "total": 548
+      }
+    ],
+    "LEV19D": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          330,
+          87,
+          21,
+          29,
+          19,
+          70
+        ],
+        "total": 556
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          330,
+          87,
+          18,
+          29,
+          19,
+          70
+        ],
+        "total": 553
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          330,
+          87,
+          41,
+          29,
+          19,
+          70
+        ],
+        "total": 576
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          330,
+          87,
+          29,
+          29,
+          19,
+          70
+        ],
+        "total": 564
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          330,
+          87,
+          21,
+          29,
+          0,
+          73
+        ],
+        "total": 540
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          330,
+          87,
+          18,
+          29,
+          0,
+          73
+        ],
+        "total": 537
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          330,
+          87,
+          41,
+          29,
+          0,
+          73
+        ],
+        "total": 560
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          330,
+          87,
+          29,
+          29,
+          0,
+          73
+        ],
+        "total": 548
+      }
+    ],
+    "NUM26A": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          174,
+          260,
+          90,
+          74,
+          23,
+          45
+        ],
+        "total": 666
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          174,
+          260,
+          80,
+          74,
+          23,
+          45
+        ],
+        "total": 656
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          174,
+          260,
+          88,
+          74,
+          23,
+          45
+        ],
+        "total": 664
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          174,
+          260,
+          99,
+          74,
+          23,
+          45
+        ],
+        "total": 675
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          174,
+          260,
+          90,
+          74,
+          0,
+          27
+        ],
+        "total": 625
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          174,
+          260,
+          80,
+          74,
+          0,
+          27
+        ],
+        "total": 615
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          174,
+          260,
+          88,
+          74,
+          0,
+          27
+        ],
+        "total": 623
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          174,
+          260,
+          99,
+          74,
+          0,
+          27
+        ],
+        "total": 634
+      }
+    ],
+    "NUM26B": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          174,
+          260,
+          90,
+          74,
+          23,
+          45
+        ],
+        "total": 666
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          174,
+          260,
+          80,
+          74,
+          23,
+          45
+        ],
+        "total": 656
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          174,
+          260,
+          88,
+          74,
+          23,
+          45
+        ],
+        "total": 664
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          174,
+          260,
+          99,
+          74,
+          23,
+          45
+        ],
+        "total": 675
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          174,
+          260,
+          90,
+          74,
+          0,
+          27
+        ],
+        "total": 625
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          174,
+          260,
+          80,
+          74,
+          0,
+          27
+        ],
+        "total": 615
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          174,
+          260,
+          88,
+          74,
+          0,
+          27
+        ],
+        "total": 623
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          174,
+          260,
+          99,
+          74,
+          0,
+          27
+        ],
+        "total": 634
+      }
+    ],
+    "NUM26C": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          322,
+          90,
+          35,
+          42,
+          23,
+          80
+        ],
+        "total": 592
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          322,
+          90,
+          25,
+          42,
+          23,
+          80
+        ],
+        "total": 582
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          322,
+          90,
+          20,
+          42,
+          23,
+          80
+        ],
+        "total": 577
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          322,
+          90,
+          18,
+          42,
+          23,
+          80
+        ],
+        "total": 575
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          322,
+          90,
+          35,
+          42,
+          0,
+          62
+        ],
+        "total": 551
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          322,
+          90,
+          25,
+          42,
+          0,
+          62
+        ],
+        "total": 541
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          322,
+          90,
+          20,
+          42,
+          0,
+          62
+        ],
+        "total": 536
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          322,
+          90,
+          18,
+          42,
+          0,
+          62
+        ],
+        "total": 534
+      }
+    ],
+    "NUM26D": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          322,
+          90,
+          35,
+          42,
+          23,
+          80
+        ],
+        "total": 592
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          322,
+          90,
+          25,
+          42,
+          23,
+          80
+        ],
+        "total": 582
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          322,
+          90,
+          20,
+          42,
+          23,
+          80
+        ],
+        "total": 577
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          322,
+          90,
+          18,
+          42,
+          23,
+          80
+        ],
+        "total": 575
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          322,
+          90,
+          35,
+          42,
+          0,
+          62
+        ],
+        "total": 551
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          322,
+          90,
+          25,
+          42,
+          0,
+          62
+        ],
+        "total": 541
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          322,
+          90,
+          20,
+          42,
+          0,
+          62
+        ],
+        "total": 536
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          322,
+          90,
+          18,
+          42,
+          0,
+          62
+        ],
+        "total": 534
+      }
+    ],
+    "ROM12A": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          206,
+          270,
+          78,
+          91,
+          20,
+          52
+        ],
+        "total": 717
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          206,
+          270,
+          70,
+          91,
+          20,
+          52
+        ],
+        "total": 709
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          206,
+          270,
+          58,
+          91,
+          20,
+          52
+        ],
+        "total": 697
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          206,
+          270,
+          90,
+          91,
+          20,
+          52
+        ],
+        "total": 729
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          206,
+          270,
+          78,
+          91,
+          0,
+          60
+        ],
+        "total": 705
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          206,
+          270,
+          70,
+          91,
+          0,
+          60
+        ],
+        "total": 697
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          206,
+          270,
+          58,
+          91,
+          0,
+          60
+        ],
+        "total": 685
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          206,
+          270,
+          90,
+          91,
+          0,
+          60
+        ],
+        "total": 717
+      }
+    ],
+    "ROM12B": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          206,
+          270,
+          78,
+          91,
+          20,
+          52
+        ],
+        "total": 717
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          206,
+          270,
+          70,
+          91,
+          20,
+          52
+        ],
+        "total": 709
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          206,
+          270,
+          58,
+          91,
+          20,
+          52
+        ],
+        "total": 697
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          206,
+          270,
+          90,
+          91,
+          20,
+          52
+        ],
+        "total": 729
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          206,
+          270,
+          78,
+          91,
+          0,
+          60
+        ],
+        "total": 705
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          206,
+          270,
+          70,
+          91,
+          0,
+          60
+        ],
+        "total": 697
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          206,
+          270,
+          58,
+          91,
+          0,
+          60
+        ],
+        "total": 685
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          206,
+          270,
+          90,
+          91,
+          0,
+          60
+        ],
+        "total": 717
+      }
+    ],
+    "ROM12C": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          533,
+          101,
+          21,
+          22,
+          20,
+          81
+        ],
+        "total": 778
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          533,
+          101,
+          28,
+          22,
+          20,
+          81
+        ],
+        "total": 785
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          533,
+          101,
+          16,
+          22,
+          20,
+          81
+        ],
+        "total": 773
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          533,
+          101,
+          42,
+          22,
+          20,
+          81
+        ],
+        "total": 799
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          533,
+          101,
+          21,
+          22,
+          0,
+          89
+        ],
+        "total": 766
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          533,
+          101,
+          28,
+          22,
+          0,
+          89
+        ],
+        "total": 773
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          533,
+          101,
+          16,
+          22,
+          0,
+          89
+        ],
+        "total": 761
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          533,
+          101,
+          42,
+          22,
+          0,
+          89
+        ],
+        "total": 787
+      }
+    ],
+    "ROM12D": [
+      {
+        "letter": "A",
+        "write": true,
+        "words": [
+          533,
+          101,
+          21,
+          22,
+          20,
+          81
+        ],
+        "total": 778
+      },
+      {
+        "letter": "B",
+        "write": true,
+        "words": [
+          533,
+          101,
+          28,
+          22,
+          20,
+          81
+        ],
+        "total": 785
+      },
+      {
+        "letter": "C",
+        "write": true,
+        "words": [
+          533,
+          101,
+          16,
+          22,
+          20,
+          81
+        ],
+        "total": 773
+      },
+      {
+        "letter": "D",
+        "write": true,
+        "words": [
+          533,
+          101,
+          42,
+          22,
+          20,
+          81
+        ],
+        "total": 799
+      },
+      {
+        "letter": "A",
+        "write": false,
+        "words": [
+          533,
+          101,
+          21,
+          22,
+          0,
+          89
+        ],
+        "total": 766
+      },
+      {
+        "letter": "B",
+        "write": false,
+        "words": [
+          533,
+          101,
+          28,
+          22,
+          0,
+          89
+        ],
+        "total": 773
+      },
+      {
+        "letter": "C",
+        "write": false,
+        "words": [
+          533,
+          101,
+          16,
+          22,
+          0,
+          89
+        ],
+        "total": 761
+      },
+      {
+        "letter": "D",
+        "write": false,
+        "words": [
+          533,
+          101,
+          42,
+          22,
+          0,
+          89
+        ],
+        "total": 787
+      }
+    ]
+  }
+}
