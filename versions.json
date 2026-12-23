@@ -2,12 +2,45 @@
   "_說明": "入口頁從這份清單產生卡片。新增版本：在 versions 陣列最前面加一筆，把舊的 latest 改成 false。不要改舊版本的 path。",
   "versions": [
     {
+      "id": "2026-12-23-crossing-r2",
+      "title": "七日同行 · 旅人帶路修訂版",
+      "stage": "第八階段 · 改版引導與設定",
+      "author": "叩叩（Codex）",
+      "date": "2026-12-23",
+      "latest": true,
+      "summary": "切換到新版，沿著四處提示找月曆、衣櫃與回顧。從設定試試字級、明天約定和帳號選項。只用合成身分，隨時可略過或重看。",
+      "links": [
+        {
+          "label": "開始切換",
+          "href": "v/2026-12-23-crossing-r2/journey.html",
+          "primary": true
+        },
+        {
+          "label": "有完成紀錄的訪客",
+          "href": "v/2026-12-23-crossing-r2/journey.html?view=welcome&who=visitor",
+          "primary": false
+        },
+        {
+          "label": "剛建角的 A",
+          "href": "v/2026-12-23-crossing-r2/journey.html?view=welcome&who=A",
+          "primary": false
+        },
+        {
+          "label": "七位旅人實測",
+          "href": "v/2026-12-23-crossing-r2/checks/",
+          "primary": false
+        }
+      ],
+      "notes": "v/2026-12-23-crossing-r2/HANDOFF.md",
+      "deploy": "v/2026-12-23-crossing-r2.DEPLOY.md"
+    },
+    {
       "id": "2026-12-23-crossing",
       "title": "七日同行 · 旅人帶路",
       "stage": "第八階段 · 既有玩家的新版過渡",
       "author": "叩叩（Codex）",
       "date": "2026-12-23",
-      "latest": true,
+      "latest": false,
       "summary": "從合成旅人 C 的進度出發，找回月曆、衣櫃和日記。可以略過，隨時從「帶我走」重看。登入和求助都用模擬資料。",
       "links": [
         {
