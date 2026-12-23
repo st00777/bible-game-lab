@@ -1,0 +1,168 @@
+{
+  "players": [
+    [
+      "A",
+      0,
+      0,
+      false
+    ],
+    [
+      "B",
+      1,
+      1,
+      false
+    ],
+    [
+      "C",
+      3,
+      4,
+      true
+    ],
+    [
+      "D",
+      1,
+      1,
+      false
+    ],
+    [
+      "E",
+      3,
+      3,
+      true
+    ],
+    [
+      "F",
+      1,
+      1,
+      false
+    ]
+  ],
+  "scripture": [
+    [
+      "EXO14",
+      14,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "LEV19",
+      18,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM9",
+      18,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM20",
+      11,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM21",
+      9,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM26",
+      11,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "ROM11",
+      18,
+      "exact",
+      "WARN_VERSE_FRAGMENT"
+    ],
+    [
+      "ROM12",
+      1,
+      "check",
+      "FAIL_PUNCT"
+    ],
+    [
+      "COL3",
+      14,
+      "check",
+      "FAIL_PUNCT"
+    ],
+    [
+      "NUM18",
+      20,
+      "partial",
+      "PASS_SENTENCE"
+    ],
+    [
+      "NUM19",
+      19,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM22",
+      31,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM23",
+      19,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM24",
+      5,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "NUM25",
+      3,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "PHM1",
+      16,
+      "partial",
+      "WARN_VERSE_FRAGMENT"
+    ],
+    [
+      "ROM2",
+      1,
+      "exact",
+      "PASS_WHOLE"
+    ],
+    [
+      "ACT26",
+      27,
+      "exact",
+      "PASS_WHOLE"
+    ]
+  ],
+  "drift": [],
+  "catalog": {
+    "chapters": 315,
+    "items": 630,
+    "looks": 390,
+    "bookCount": 27
+  },
+  "forms": {
+    "none": 304,
+    "order": 5,
+    "match": 6
+  },
+  "seven": {
+    "days": 7,
+    "chapters": 9,
+    "read": 9,
+    "reflections": 9
+  }
+}
