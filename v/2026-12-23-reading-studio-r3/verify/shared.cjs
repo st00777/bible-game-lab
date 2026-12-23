@@ -1,0 +1,5 @@
+const fs=require('node:fs'),crypto=require('node:crypto')
+const paths=new Set([...fs.readFileSync('index.html','utf8').matchAll(/(?:src|href)="(\.\.\/[^"]+\.(?:js|css))"/g)].map(x=>x[1]))
+for(const b of ['NUM','ROM','LEV'])paths.add('../2026-12-22-journey-notes/books/'+b+'.js')
+const files=Object.fromEntries([...paths].map(f=>[f,{sha256:crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex')}]))
+console.log(JSON.stringify({files},null,2))
