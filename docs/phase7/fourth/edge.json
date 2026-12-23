@@ -1,0 +1,17 @@
+{
+  "mode": "edge",
+  "online": true,
+  "errors": [],
+  "network": [],
+  "cases": [
+    "images",
+    "webgl",
+    "books",
+    "reduced",
+    "readXp",
+    "fallback",
+    "private",
+    "switch",
+    "original"
+  ]
+}

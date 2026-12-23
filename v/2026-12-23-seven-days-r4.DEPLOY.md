@@ -26,3 +26,30 @@
 ## 真機與長期
 
 iPhone Safari、Android、LINE、讀屏、真實行動網路、長期留存及真正服務均未驗。見 [手機檢查表](2026-12-23-seven-days-r4/NOTES.md)。
+
+## 公開站驗證 · 2026/12/23 · 4c5a871
+
+從 [總入口](https://st00777.github.io/bible-game-lab/)與 [最新版](https://st00777.github.io/bible-game-lab/latest/)實際開啟第四版，進入直讀，確認導讀與下一步可以操作。[逐檔核對](../docs/phase7/fourth/check.json)涵蓋本版 104 份、唯讀歷史資源 96 份、總入口、版本目錄、最新版與指紋清單，共 204 份，無差異。
+
+### 從獨立站入口操作
+
+- [本次修改](../docs/phase7/fourth/revision.json)驗證月曆直達、月份雙向切換、選日與返回、同日兩章、空白日、重讀、提前、確認後鎖定、切換旅人、並讀和共用裝備。7 種尺寸含 320 寬與 568 橫向，大字模式下求助聯絡提示打開即見。
+- [跨卷選讀](../docs/phase7/fourth/week.json)及[教會原排程](../docs/phase7/fourth/calendar.json)各走完七天九章並存讀。play 每列依序是章、累計完成日、舊計數、完成章數、閱讀次數、本章收藏件數及已領狀態。
+- [同瀏覽器分版](../docs/phase7/fourth/separate.json)先存第三版第 2 天，第四版沒有讀到它。第四版存第 5 天後，各自重開分別回到 2 與 5，旁邊的測試鍵未動。另驗[停用儲存、截斷進度及 30 張驗收頁圖片](../docs/phase7/fourth/storage.json)。
+- [內框對照](../docs/phase7/fourth/phase7.json)16 項通過、2 項觀察，另有[三種建角各五次](../docs/phase7/fourth/setup.json)、[68 組畫面及寬度各三次求助](../docs/phase7/fourth/spaces.json)、[9 種邊界情況](../docs/phase7/fourth/edge.json)及[民 9 圖解四模式](../docs/phase7/fourth/cloud.json)。以上皆用隔離瀏覽器與合成資料，不含真機。CC 的四項正式整合工作仍保留。
+
+### 本機重跑
+
+從第四版目錄執行 node verify/serve.cjs，另開終端，讓 Node 可載入 Playwright 並可使用 Chrome。QA_OUTPUT 指向站外的空目錄，避免覆蓋保留的結果。公開站重跑時將 SITE 設為第四版固定網址，保留結尾斜線。效能與轉向另在本機執行。
+
+```sh
+node verify/revision.cjs
+node verify/setup.cjs
+node verify/test.cjs week
+node verify/calendar.cjs
+node verify/test.cjs spaces
+node verify/test.cjs edge
+node verify/phase7.cjs
+node verify/cloud.cjs
+node verify/storage.cjs
+```
